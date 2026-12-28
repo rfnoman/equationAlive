@@ -13,3 +13,4 @@ wrangler.jsonc
 node_modules
 .wrangler
 no_page.txt
+.git
