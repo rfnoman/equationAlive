@@ -6,7 +6,7 @@ C = {
     "channel": "https://www.youtube.com/@EquationAlive",
     "tagline": "Equations, drawn to life.",
     "one": "equation", "anchor": "equations",           # what a page is: "equation" / "equations" (#equations on the home page)
-    "logo": "logo.png", "wordmark": "logo-sketch.png",
+    "logo": "logo.png", "wordmark": "logo-game.png",
     "hero": None,                                       # no hero drawing yet: a plain button
     "hero_note": "Pick an equation: put its pieces together, press Run and watch why it is true.",
     "search_hint": "Search: triangle, circle, pi…",

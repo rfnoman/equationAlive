@@ -6,6 +6,6 @@ The same system as Schematic Alive's site: each page lays out the pieces of one 
 - `seo.py`: search descriptions (`DESC`) and long-video links (`LONG`, `FULL`).
 - Shared kit, identical on all three sites, don't edit here alone: `build_index.py`, `assets/engine.js`, `assets/style.css`, `assets/home.css`, `assets/catalog.js`.
 - `python3 build_index.py` writes `index.html`, the nav on every page, `sitemap.xml`, `robots.txt`, each page's search block, `og.jpg` share images and `worker.js` (keeps a page closed until its video's release time). Don't edit those by hand.
-- Brand: `assets/logo.png` (channel icon), `assets/logo-sketch.png` (wordmark, made with the Remotion `Wordmark` composition in `tools/remotion`).
+- Brand (game look, 2026-12-28): `assets/logo.png` (the channel's profile picture, 128 px), `assets/logo-game.png` (the game's `logo-8bit.png` with clear space at the sides, 1736 × 528, the shape the shared home page expects), `assets/og-home.jpg` (share picture, cut from `brand/equation-alive-banner-v2.png`; `build_index.py` only makes one if it is missing).
 - Local server: `python3 -m http.server 8643 --directory site`.
 - Deploy: GitHub `rfnoman/equationAlive` → Cloudflare Worker "equationalive" → equationalive.com (not connected yet: see the skill, "Going live").
