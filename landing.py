@@ -10,7 +10,9 @@ URLS = ["play/"]                                  # also in the sitemap
 # The first world's places, in the journey's order (game/src/journey.ts): name, its question, the page's slug.
 # This repo is public: until a place's Short is out only its name is here, over big pixels (locked-N.webp). When it comes out, fill in
 # its question and slug from brand/site-places/places.md (channel folder) and copy place-N.webp to assets/landing/.
-PLACES = [("Triangles", "", ""), ("Circles", "", ""), ("Shadows", "", ""), ("Tiles", "", ""), ("Fences", "", ""), ("Boxes", "", "")]
+PLACES = [("Triangles", "Which way is shorter?", "pythagorean-theorem"), ("Circles", "One big pizza or two small?", "circle-area"),
+          ("Shadows", "How tall is that tree?", "tree-height"), ("Tiles", "Which tiles leave no gaps?", "tiles-no-gaps"),
+          ("Fences", "Same fence, biggest field?", "biggest-field"), ("Boxes", "Will the pole fit in the box?", "pole-in-box")]
 WORLDS = ["Number Meadow", "Algebra Town", "Trig Harbour", "Probability Fair", "Calculus River"]
 STEPS = [("walk", "Walk", "Take Tim round the town. Yellow arrows show the way to the next puzzle.", "Tim walking down a street, following yellow arrows"),
          ("watch", "Watch", "A one-minute video shows Tim's problem, and why the math solves it.", "A video of Tim in his street, with a play button"),

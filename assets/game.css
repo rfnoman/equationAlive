@@ -70,3 +70,11 @@ header h1 { font-family: var(--pix); font-weight: 400; } .bench { background: #f
 @media (max-width: 360px) { .bar .me span { display: none; } }
 @media (max-height: 520px) { .start { min-height: 0; height: 100svh; } .logo-box { padding-top: 84px; } .logo-box p, .logo-box small { display: none; } .logo-box h1 { margin-bottom: 14px; } .logo-box h1 img { width: min(420px, 62svh * 1.6); } .px-btn.big { font-size: 22px; padding: 12px 24px; } }
 @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } .cloud, .logo-box .px-btn { animation: none; } .c1 { left: 6%; } .c2 { left: 80%; } .c3 { left: 60%; } .c4 { left: 30%; } .c5 { left: 88%; } }
+
+/* the build-it pages: the drawing sits on a white card */
+.bench > svg { background: #fff; border-bottom: 4px solid var(--night); }
+.bench .panel { margin-top: 0; padding: 16px 18px 18px; }
+.controls button { border: 3px solid var(--night); border-radius: 0; } .controls .primary:not(:disabled) { background: var(--sun); color: var(--night); } .controls button:disabled { border-color: var(--gray-2); }
+.bench .mx { font-size: 30px; font-weight: 700; text-anchor: middle; fill: #000; stroke: #fff; stroke-width: 7px; stroke-linejoin: round; paint-order: stroke; white-space: pre; }
+.bench .mx.big { font-size: 40px; } .bench .mx.sub { font-size: 20px; letter-spacing: .04em; }
+#knob { cursor: grab; touch-action: none; outline: none; } #knob:focus-visible circle.solid { stroke: #2C68D8; stroke-width: 6; }

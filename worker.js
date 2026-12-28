@@ -1,8 +1,15 @@
 // Written by build_index.py: do not edit by hand.
 // Each page opens at its YouTube release time (GMT+6). Before that the page and its files answer 404,
 // except poster.jpg, which the home page shows blurred.
-const RELEASE = {};
-const TITLE = {};
+const RELEASE = {
+ "biggest-field": "2026-12-29T01:15:00+06:00",
+ "circle-area": "2026-12-29T01:10:00+06:00",
+ "pole-in-box": "2026-12-29T01:17:00+06:00",
+ "pythagorean-theorem": "2026-12-29T01:08:00+06:00",
+ "tiles-no-gaps": "2026-12-29T01:13:00+06:00",
+ "tree-height": "2026-12-29T01:12:00+06:00"
+};
+const TITLE = {"biggest-field": "Same Fence, Biggest Field?", "circle-area": "One Big Pizza or Two Small?", "pole-in-box": "Will the Pole Fit in the Box?", "pythagorean-theorem": "Which Way Is Shorter?", "tiles-no-gaps": "Which Tiles Leave No Gaps?", "tree-height": "How Tall Is That Tree?"};
 
 function closedPage(slug, t) {
   const day = new Date(t).toLocaleDateString('en-US', { month: 'long', day: 'numeric', year: 'numeric', timeZone: 'Asia/Dhaka' });

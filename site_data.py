@@ -21,8 +21,20 @@ C = {
 CATEGORIES = [("geometry", "Geometry"), ("algebra", "Algebra"), ("numbers", "Numbers"), ("calculus", "Calculus"),
               ("chance", "Probability"), ("other", "Other")]
 CATEGORY = {
+    "pythagorean-theorem": "geometry",
+    "circle-area": "geometry",
+    "tree-height": "geometry",
+    "tiles-no-gaps": "geometry",
+    "biggest-field": "geometry",
+    "pole-in-box": "geometry",
 }
 
 # YouTube publish time (GMT+6, the channel's Studio time): "<video ID>": "YYYY-MM-DDTHH:MM".
 RELEASES = {
+    "wcStzAGOqU4": "2026-12-29T01:08",   # pythagorean-theorem
+    "TzpddFSMSAY": "2026-12-29T01:10",   # circle-area
+    "qc9LAQfqsDg": "2026-12-29T01:12",   # tree-height
+    "caxQph0FUDY": "2026-12-29T01:13",   # tiles-no-gaps
+    "qJKsDqikMtg": "2026-12-29T01:15",   # biggest-field
+    "HFZQpElUgpE": "2026-12-29T01:17",   # pole-in-box
 }

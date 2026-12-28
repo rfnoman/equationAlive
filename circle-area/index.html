@@ -1,0 +1,314 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<!--seo-->
+<title>Why the Area of a Circle Is πr²: Animated, Step by Step | Equation Alive</title>
+<meta name="description" content="One 30 cm pizza or two 20 cm ones? Set a circle&#x27;s slices side by side, press Run and watch why its area is π r squared.">
+<link rel="canonical" href="https://equationalive.com/circle-area/">
+<meta name="robots" content="max-image-preview:large, max-video-preview:-1">
+<link rel="icon" href="../assets/logo.png">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Equation Alive">
+<meta property="og:title" content="Why the Area of a Circle Is πr²: build it, run it, watch it">
+<meta property="og:description" content="One 30 cm pizza or two 20 cm ones? Set a circle&#x27;s slices side by side, press Run and watch why its area is π r squared.">
+<meta property="og:url" content="https://equationalive.com/circle-area/">
+<meta property="og:image" content="https://equationalive.com/circle-area/og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "WebPage",
+   "@id": "https://equationalive.com/circle-area/",
+   "url": "https://equationalive.com/circle-area/",
+   "name": "Why the Area of a Circle Is πr²: Animated, Step by Step | Equation Alive",
+   "description": "One 30 cm pizza or two 20 cm ones? Set a circle's slices side by side, press Run and watch why its area is π r squared.",
+   "inLanguage": "en",
+   "primaryImageOfPage": "https://equationalive.com/circle-area/og.jpg",
+   "isPartOf": {
+    "@type": "WebSite",
+    "name": "Equation Alive",
+    "url": "https://equationalive.com/"
+   },
+   "breadcrumb": {
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+     {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "Equations",
+      "item": "https://equationalive.com/"
+     },
+     {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "Why the Area of a Circle Is πr²",
+      "item": "https://equationalive.com/circle-area/"
+     }
+    ]
+   }
+  },
+  {
+   "@type": "LearningResource",
+   "name": "Why the Area of a Circle Is πr²",
+   "description": "Cut a circle into slices and set them side by side. The thinner the slices, the closer they get to a rectangle one radius tall and half the edge wide, so the area is π r squared. One 30 cm pizza beats two 20 cm pizzas.",
+   "url": "https://equationalive.com/circle-area/",
+   "learningResourceType": "Interactive animation",
+   "educationalLevel": "Beginner",
+   "isAccessibleForFree": true,
+   "publisher": {
+    "@type": "Organization",
+    "name": "Equation Alive",
+    "url": "https://equationalive.com/",
+    "logo": "https://equationalive.com/assets/logo.png",
+    "sameAs": [
+     "https://www.youtube.com/@EquationAlive"
+    ]
+   }
+  },
+  {
+   "@type": "VideoObject",
+   "name": "One Big Pizza or Two Small?",
+   "description": "Cut a circle into slices and set them side by side. The thinner the slices, the closer they get to a rectangle one radius tall and half the edge wide, so the area is π r squared. One 30 cm pizza beats two 20 cm pizzas.",
+   "thumbnailUrl": [
+    "https://equationalive.com/circle-area/poster.jpg",
+    "https://equationalive.com/circle-area/og.jpg"
+   ],
+   "uploadDate": "2026-12-29T01:10:00+06:00",
+   "duration": "PT58S",
+   "embedUrl": "https://www.youtube.com/embed/TzpddFSMSAY",
+   "contentUrl": "https://www.youtube.com/shorts/TzpddFSMSAY",
+   "publisher": {
+    "@type": "Organization",
+    "name": "Equation Alive",
+    "url": "https://equationalive.com/",
+    "logo": "https://equationalive.com/assets/logo.png",
+    "sameAs": [
+     "https://www.youtube.com/@EquationAlive"
+    ]
+   }
+  }
+ ]
+}
+</script>
+<!--/seo-->
+<link rel="stylesheet" href="../assets/style.css?v=6c968727">
+<link rel="stylesheet" href="../assets/home.css?v=68edd1a8">
+<link rel="stylesheet" href="../assets/game.css?v=f666d99a">
+</head>
+<body>
+<!--nav--><nav class="bar" aria-label="Site"><a class="me" href="../"><img src="../assets/logo.png" alt="" width="40" height="40"><span>Equation Alive</span></a><a class="lnk" href="../#how">How to play</a><a class="lnk" href="../#places">Places</a><a class="lnk" href="https://www.youtube.com/@EquationAlive" target="_blank" rel="noopener">YouTube</a><a class="px-btn small" href="../play/#go"><i aria-hidden="true"></i>Play</a></nav><!--/nav-->
+<header>
+  <h1 class="halo">One Big Pizza or Two Small?</h1>
+  <p class="halo">Build it. Run it. Watch it prove itself.</p>
+</header>
+
+<main>
+  <section class="bench">
+    <svg id="bench" viewBox="0 0 1000 1100" aria-label="One Big Pizza or Two Small? Drag the pieces into place">
+      <g id="tray">
+        <rect class="tray-box" x="20" y="690" width="960" height="390" rx="14"/>
+        <text class="tray-text" x="44" y="726">PIECES</text>
+      </g>
+      <g id="context">
+        <circle class="ctx2" cx="230" cy="330" r="140"/>
+        <g id="circ"></g>
+        <g id="anim" data-f="row"></g>
+      </g>
+      <g id="ghosts"></g>
+      <g id="parts">
+        <g id="sA" data-f="row" class="slices"><path class="solid fill" d="M0 0 L-53.58 129.34 A140 140 0 0 0 53.58 129.34 Z" transform="translate(-26.79 -64.67)"/><path class="solid fill" d="M0 0 L-53.58 129.34 A140 140 0 0 0 53.58 129.34 Z" transform="translate(26.79 64.67) rotate(180)"/></g>
+        <g id="sB" data-f="row" class="slices"><path class="solid fill" d="M0 0 L-53.58 129.34 A140 140 0 0 0 53.58 129.34 Z" transform="translate(-26.79 -64.67)"/><path class="solid fill" d="M0 0 L-53.58 129.34 A140 140 0 0 0 53.58 129.34 Z" transform="translate(26.79 64.67) rotate(180)"/></g>
+        <g id="sC" data-f="row" class="slices"><path class="solid fill" d="M0 0 L-53.58 129.34 A140 140 0 0 0 53.58 129.34 Z" transform="translate(-26.79 -64.67)"/><path class="solid fill" d="M0 0 L-53.58 129.34 A140 140 0 0 0 53.58 129.34 Z" transform="translate(26.79 64.67) rotate(180)"/></g>
+        <g id="sD" data-f="row" class="slices"><path class="solid fill" d="M0 0 L-53.58 129.34 A140 140 0 0 0 53.58 129.34 Z" transform="translate(-26.79 -64.67)"/><path class="solid fill" d="M0 0 L-53.58 129.34 A140 140 0 0 0 53.58 129.34 Z" transform="translate(26.79 64.67) rotate(180)"/></g>
+        <g id="barR" data-f="r"><rect class="solid fill" x="-6" y="-70" width="12" height="140"/></g>
+        <g id="barE" data-f="edge"><rect class="solid fill" x="-219.9" y="-6" width="439.8" height="12"/></g>
+      </g>
+      <g id="over" pointer-events="none">
+        <text id="eq" class="mx big" x="500" y="96"></text>
+        <text id="lr" class="mx" x="428" y="341">r</text><text id="le" class="mx" x="725" y="484">half the edge = π r</text>
+        <text id="ln" class="mx" x="725" y="575"></text>
+        <g id="pz">
+          <g data-f="big"><circle class="solid fill" cx="230" cy="330" r="140"/></g>
+          <g data-f="small"><circle class="solid fill" cx="560" cy="330" r="93.33"/><circle class="solid fill" cx="790" cy="330" r="93.33"/></g>
+          <g id="wide"><path class="fine" d="M90 330 H370 M90 320 v20 M370 320 v20 M466.7 330 H653.3 M466.7 320 v20 M653.3 320 v20 M696.7 330 H883.3 M696.7 320 v20 M883.3 320 v20" style="stroke-width:3"/>
+            <text class="mx" x="230" y="312">30 cm</text><text class="mx" x="560" y="312">20 cm</text><text class="mx" x="790" y="312">20 cm</text></g>
+          <g id="w1"><text class="mx" x="230" y="341">15² = 225</text></g>
+          <g id="w2"><text class="mx" x="560" y="341">10² = 100</text><text class="mx" x="790" y="341">10² = 100</text></g>
+        </g>
+      </g>
+      <g id="slider" style="visibility:hidden">
+        <path id="track" class="ctx2" style="stroke-width:8"/>
+        <g id="knob" role="slider" tabindex="-1" aria-label="Number of slices" aria-valuemin="4" aria-valuemax="64"><g id="knobDot"><circle r="34" fill="transparent"/><circle class="solid" r="17" style="fill:#fff"/><path class="fine" d="M-4 -7 V7 M4 -7 V7"/></g></g>
+      </g>
+    </svg>
+
+    <div class="panel">
+      <div id="label" class="label"></div>
+      <div id="caption" class="caption"></div>
+      <div id="hint" class="hint"></div>
+      <div class="controls">
+        <button id="run" class="primary" disabled>Run</button>
+        <button id="help">Build it for me</button>
+      </div>
+    </div>
+  </section>
+
+  <aside class="side">
+    <div id="video" class="video"><div id="player"></div></div>
+    <a class="yt-link" href="https://www.youtube.com/shorts/TzpddFSMSAY" target="_blank" rel="noopener">Watch on YouTube: One Big Pizza or Two Small?</a>
+    <ol id="steps" class="steps"></ol>
+  </aside>
+</main>
+
+<!--explain--><section class="explain" data-name="One Big Pizza or Two Small?" data-duration="PT58S">
+  <h2>Why the Area of a Circle Is πr², step by step</h2>
+  <p class="summary">Cut a circle into slices and set them side by side. The thinner the slices, the closer they get to a rectangle one radius tall and half the edge wide, so the area is π r squared. One 30 cm pizza beats two 20 cm pizzas.</p>
+  <ol>
+    <li><b>The puzzle</b> Tim is hungry. One big pizza, or two small ones: which is more pizza? The big one is 30 centimetres wide. The small ones are 20 each.</li>
+    <li><b>Slices</b> So how much is in a circle? Tim cuts it into 8 slices, and sets them side by side. Now he tries 32 thin slices.</li>
+    <li><b>Rectangle</b> It’s almost a rectangle! It’s one radius tall: r. It’s half the edge wide: π times r. The thinner the slices, the closer it gets.</li>
+    <li><b>Area</b> So the area is π r squared!</li>
+    <li><b>The answer</b> For the big pizza, 15 squared is 225. For two small ones, 10 squared, twice, is only 200!</li>
+    <li><b>Remember</b> One circle, many slices, one rectangle. That’s how Tim picked the big pizza!</li>
+  </ol>
+  <p>Build it above, press Run, and the drawing moves with the narrated video: <a href="https://www.youtube.com/shorts/TzpddFSMSAY" target="_blank" rel="noopener">One Big Pizza or Two Small?</a>.</p>
+</section><!--/explain-->
+
+<script src="../assets/engine.js?v=c72d0005"></script>
+<script>
+(function () {
+  const svg = document.getElementById('bench');
+  const $ = (id) => document.getElementById(id);
+  const sm = (t, a, b) => { const x = Math.min(1, Math.max(0, (t - a) / (b - a))); return x * x * (3 - 2 * x); };
+  const mix = (a, b, k) => a + (b - a) * k;
+  const vis = (id, o) => { const e = $(id); e.style.opacity = o; e.style.visibility = o > 0.01 ? '' : 'hidden'; };
+  const txt = (id, s) => { const e = $(id); if (e.textContent !== s) e.textContent = s; };
+  const pts = (list) => list.map((p) => p[0].toFixed(1) + ',' + p[1].toFixed(1)).join(' ');
+  // a straight bar from (x1, y1) to (x2, y2), w wide
+  const bar = (x1, y1, x2, y2, w) => {
+    const l = Math.hypot(x2 - x1, y2 - y1) || 1, nx = -(y2 - y1) / l * w / 2, ny = (x2 - x1) / l * w / 2;
+    return pts([[x1 + nx, y1 + ny], [x2 + nx, y2 + ny], [x2 - nx, y2 - ny], [x1 - nx, y1 - ny]]);
+  };
+  const setP = (id, s) => $(id).setAttribute('points', s);
+  const num = (v, d = 2) => String(+v.toFixed(d));
+
+  // the slider under the drawing: works once everything is built
+  let mode = 'build', K;
+  function knob(x0, x1, y, min, max, step, v) {
+    K = { v, x0, x1, y, min, max, step, held: false };
+    $('track').setAttribute('d', `M${x0} ${y} H${x1}`);
+    const drop = () => { K.held = false; };
+    svg.addEventListener('pointerdown', (e) => {
+      if (!K.on) return;
+      const q = cfg.svgPoint(e);
+      if (Math.abs(q.y - y) > 34 || q.x < x0 - 34 || q.x > x1 + 34) return;
+      K.held = true; svg.setPointerCapture?.(e.pointerId); move(q);
+    });
+    const move = (q) => { K.v = min + Math.round((max - min) * Math.min(1, Math.max(0, (q.x - x0) / (x1 - x0))) / step) * step; };
+    svg.addEventListener('pointermove', (e) => { if (K.held) move(cfg.svgPoint(e)); });
+    svg.addEventListener('pointerup', drop); svg.addEventListener('pointercancel', drop);
+    $('knob').addEventListener('keydown', (e) => {
+      const d = { ArrowRight: 1, ArrowUp: 1, ArrowLeft: -1, ArrowDown: -1 }[e.key];
+      if (d && K.on) { e.preventDefault(); K.v = Math.min(max, Math.max(min, K.v + d * step)); }
+    });
+  }
+  function knobFrame(m) {
+    mode = m; K.on = m === 'ready' || m === 'done';
+    vis('slider', K.on ? 1 : 0);
+    $('knobDot').setAttribute('transform', `translate(${mix(K.x0, K.x1, (K.v - K.min) / (K.max - K.min))} ${K.y})`);
+    $('knob').setAttribute('aria-valuenow', num(K.v)); $('knob').setAttribute('tabindex', K.on ? 0 : -1);
+    return K.on;
+  }
+
+  const NS = 'http://www.w3.org/2000/svg', R = 140, CX = 230, CY = 330, XC = 725;
+  // n slices, f = 0 in the circle, f = 1 side by side in the row
+  function slices(id, n, f) {
+    const g = $(id), h = Math.PI / n, rs = R * Math.sin(h), rc = R * Math.cos(h);
+    if (g.childElementCount !== n) {
+      g.textContent = '';
+      for (let i = 0; i < n; i++) {
+        const p = document.createElementNS(NS, 'path');
+        p.setAttribute('class', 'solid fill'); p.style.strokeWidth = n > 40 ? 0.8 : n > 12 ? 1.3 : 3;
+        p.setAttribute('d', `M0 0 L${-rs} ${rc} A${R} ${R} 0 0 0 ${rs} ${rc} Z`);
+        g.appendChild(p);
+      }
+    }
+    [...g.children].forEach((p, i) => {
+      const up = i % 2 === 0, k = sm(f, i / n * 0.45, i / n * 0.45 + 0.55);
+      let a0 = 360 * (i + 0.5) / n; if (up ? a0 > 180 : false) a0 -= 360;
+      const x = mix(CX, XC + (i - (n - 1) / 2) * rs, k), y = mix(CY, CY + (up ? -rc / 2 : rc / 2), k);
+      p.setAttribute('transform', `translate(${x.toFixed(2)} ${y.toFixed(2)}) rotate(${mix(a0, up ? 0 : 180, k).toFixed(2)})`);
+    });
+  }
+
+  const cfg = {
+    svg,
+    builtViewBox: '20 40 960 620',
+    video: { id: 'TzpddFSMSAY', start: 0.3, end: 57.6, poster: 'poster.jpg' },
+    parts: [
+      { id: 'sA', name: 'Two slices', start: [140, 850], hint: 'Two slices of the circle, one pointing down and one pointing up. They fit together in the row.' },
+      { id: 'sB', name: 'Two slices', start: [330, 850], hint: 'Two more slices, set beside the first two.' },
+      { id: 'sC', name: 'Two slices', start: [520, 850], hint: 'Six of the eight slices are in the row now.' },
+      { id: 'sD', name: 'Two slices', start: [710, 850], hint: 'The last two slices. The whole circle is in the row now: same pieces, same area.' },
+      { id: 'barR', name: 'The radius, r', start: [900, 850], hint: 'The row is one radius tall: r. This bar stands at its left end.' },
+      { id: 'barE', name: 'Half the edge, π r', start: [500, 1010], hint: 'The row is half the circle’s edge wide: π times r. This bar lies under the row.' },
+    ],
+    slots: {
+      p0: { x: 564.27, y: 330, accepts: ['sA', 'sB', 'sC', 'sD'] },
+      p1: { x: 671.42, y: 330, accepts: ['sA', 'sB', 'sC', 'sD'] },
+      p2: { x: 778.58, y: 330, accepts: ['sA', 'sB', 'sC', 'sD'] },
+      p3: { x: 885.73, y: 330, accepts: ['sA', 'sB', 'sC', 'sD'] },
+      r: { x: 462, y: 330, accepts: ['barR'] },
+      edge: { x: 725, y: 440, accepts: ['barE'] },
+    },
+    steps: [
+      { t: 0.3, name: 'Hungry', label: 'The puzzle', caption: 'Tim is hungry.', focus: {} },
+      { t: 2.0, name: 'Which is more?', label: 'The puzzle', caption: 'One big pizza, or two small ones: which is more pizza?', focus: { big: 'red', small: 'gold' } },
+      { t: 7.2, name: '30 cm', label: 'The puzzle', caption: 'The big one is 30 centimetres wide.', focus: { big: 'red' } },
+      { t: 10.7, name: '20 cm', label: 'The puzzle', caption: 'The small ones are 20 each.', focus: { small: 'gold' } },
+      { t: 13.3, name: 'In a circle', label: 'Slices', caption: 'So how much is in a circle?', focus: {} },
+      { t: 15.8, name: '8 slices', label: 'Slices', caption: 'Tim cuts it into 8 slices, and sets them side by side.', focus: {} },
+      { t: 19.9, name: '32 slices', label: 'Slices', caption: 'Now he tries 32 thin slices.', focus: {} },
+      { t: 23.9, name: 'A rectangle', label: 'Rectangle', caption: 'It’s almost a rectangle!', focus: { row: 'green' } },
+      { t: 26.3, name: 'One radius tall', label: 'Rectangle', caption: 'It’s one radius tall: r.', focus: { r: 'red' } },
+      { t: 29.9, name: 'Half the edge', label: 'Rectangle', caption: 'It’s half the edge wide: π times r.', focus: { r: 'red', edge: 'gold' } },
+      { t: 33.4, name: 'Thinner', label: 'Rectangle', caption: 'The thinner the slices, the closer it gets.', focus: { r: 'red', edge: 'gold' } },
+      { t: 37.7, name: 'π r squared', label: 'Area', caption: 'So the area is π r squared!', focus: { row: 'green', r: 'red', edge: 'gold' } },
+      { t: 40.6, name: 'The big pizza', label: 'The answer', caption: 'For the big pizza, 15 squared is 225.', focus: { big: 'red' } },
+      { t: 45.6, name: 'Two small ones', label: 'The answer', caption: 'For two small ones, 10 squared, twice, is only 200!', focus: { big: 'red', small: 'gold' } },
+      { t: 50.6, name: 'Remember', label: 'Remember', caption: 'One circle, many slices, one rectangle.', focus: { row: 'green', r: 'red', edge: 'gold' } },
+      { t: 55.1, name: 'Big wins', label: 'Remember', caption: 'That’s how Tim picked the big pizza!', focus: { big: 'red' } },
+    ],
+    outro: { label: 'Your turn', caption: 'Slide the dot to cut thinner slices. The row gets closer and closer to a rectangle!' },
+
+    animate(t, dt, m) {
+      const live = knobFrame(m), run = m === 'running';
+      const n = live ? K.v : run && t > 20.75 ? 32 : 8;
+      const built = m === 'build' || (m === 'ready' && n === 8);
+      const pizza = run ? 1 - sm(t, 14.9, 15.3) + sm(t, 40.2, 40.6) * (1 - sm(t, 50.3, 50.7)) + sm(t, 54.5, 55) : 0;
+      const row = run ? 1 - pizza : live && !built ? 1 : 0;
+      document.querySelectorAll('#parts .slices').forEach((e) => { e.style.visibility = built ? '' : 'hidden'; });
+      vis('circ', run ? 0 : 1); if (!run) slices('circ', n, 0);
+      vis('anim', row);
+      if (row > 0) slices('anim', n, live ? 1 : t < 20.75 ? sm(t, 15.8, 19) * (1 - sm(t, 19.9, 20.7)) : sm(t, 20.9, 23.4));
+      vis('pz', pizza);
+      vis('wide', run && t < 15 ? sm(t, 7.2, 7.7) : 0); vis('w1', run ? sm(t, 41.6, 42.1) : 0); vis('w2', run ? sm(t, 46.6, 47.1) : 0);
+      const oR = run ? sm(t, 26.2, 26.7) * row : 1, oE = run ? sm(t, 29.9, 30.4) * row : 1;
+      vis('barR', oR); vis('barE', oE); vis('lr', m === 'build' ? 0 : oR); vis('le', m === 'build' ? 0 : oE);
+      txt('ln', live ? `${n} slices` : '');
+      txt('eq', !run ? (live ? 'A = π r²' : '') : t < 30.9 ? '' : t < 38 ? 'A = π r × r' : t < 40.3 ? 'A = π r²' : t < 43 ? '' : t < 50.4 ? '225 π > 200 π' : t < 54.6 ? 'A = π r²' : '225 π > 200 π');
+
+    },
+  };
+  knob(520, 930, 618, 4, 64, 2, 8);
+  SchematicPlay.mount(cfg);
+})();
+</script>
+</body>
+</html>
