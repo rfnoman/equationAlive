@@ -1,5 +1,6 @@
 build_index.py
 site_data.py
+landing.py
 seo.py
 hero_svg.py
 README.md

@@ -9,8 +9,7 @@ function closedPage(slug, t) {
   return `<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="robots" content="noindex"><title>Coming soon | Equation Alive</title><link rel="icon" href="/assets/logo.png">
 <style>body{margin:0;min-height:100vh;display:grid;place-items:center;font-family:"Helvetica Neue",Helvetica,Arial,sans-serif;color:#000;
-background:#fff linear-gradient(rgba(191,191,191,.45) 2px,transparent 2px) 0 0/270px 270px,linear-gradient(90deg,rgba(191,191,191,.45) 2px,transparent 2px) 0 0/270px 270px,
-linear-gradient(rgba(191,191,191,.2) 1px,transparent 1px) 0 0/54px 54px,linear-gradient(90deg,rgba(191,191,191,.2) 1px,transparent 1px) 0 0/54px 54px}
+background:#C9ECFF}
 main{text-align:center;padding:24px;max-width:560px}img{width:64px}h1{font-size:40px;margin:12px 0 8px}p{font-size:20px;line-height:1.4}
 a{display:inline-block;margin-top:12px;padding:12px 20px;border:2px solid #000;border-radius:10px;color:#000;font-weight:700;text-decoration:none}</style></head>
 <body><main><img src="/assets/logo.png" alt=""><h1>Not out yet</h1><p>${TITLE[slug] || 'This equation'} comes out on ${day}. Come back then to build it and run it.</p>

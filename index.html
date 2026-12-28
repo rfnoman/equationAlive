@@ -20,41 +20,43 @@
 <link rel="icon" href="assets/logo.png">
 <link rel="stylesheet" href="assets/style.css?v=6c968727">
 <link rel="stylesheet" href="assets/home.css?v=68edd1a8">
+<link rel="stylesheet" href="assets/game.css?v=3c223953">
 </head>
 <body>
-<!--nav--><nav class="glass-nav" aria-label="Site"><a class="home-link" href="./"><img src="assets/logo.png" alt="" width="34" height="34"><span>Equation Alive</span></a><div class="links"><a href="#equations">All equations</a><a class="cat" href="?cat=geometry#equations">Geometry</a><a class="cat" href="?cat=algebra#equations">Algebra</a><a class="cat" href="?cat=numbers#equations">Numbers</a><a class="yt" href="https://www.youtube.com/@EquationAlive" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="#fff" d="M23 7.2a3 3 0 0 0-2.1-2.1C19 4.6 12 4.6 12 4.6s-7 0-8.9.5A3 3 0 0 0 1 7.2 31 31 0 0 0 .5 12 31 31 0 0 0 1 16.8a3 3 0 0 0 2.1 2.1c1.9.5 8.9.5 8.9.5s7 0 8.9-.5a3 3 0 0 0 2.1-2.1 31 31 0 0 0 .5-4.8 31 31 0 0 0-.5-4.8z"/><path fill="#E63027" d="M9.7 15.1V8.9L15.5 12z"/></svg>YouTube</a></div></nav><!--/nav-->
-<section class="hero">
-  <h1 style="margin:0"><img class="wordmark" src="assets/logo-game.png" alt="Equation Alive" width="592" height="180"></h1>
-  <p class="tagline halo">Equations, drawn to life.</p>
-  <div class="cta">
-    <a class="go" href="#equations">First videos coming soon</a>
-  </div>
-  <p class="note halo">Pick an equation: put its pieces together, press Run and watch why it is true.</p>
-</section>
-
-<section class="catalog" id="equations">
-  <h2 class="halo">The equations</h2>
-  <div class="toolbar" role="search">
-    <label class="search"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5" fill="none" stroke="#000" stroke-width="2.4"/><path d="M15.5 15.5L21 21" stroke="#000" stroke-width="2.4" stroke-linecap="round"/></svg>
-      <input id="q" type="search" placeholder="Search: triangle, circle, pi…" autocomplete="off" aria-label="Search equations"></label>
-    <div class="chips" role="group" aria-label="Filter by group"><button class="chip" data-cat="all" aria-pressed="true">All<span class="n">0</span></button></div>
-    <label class="sort">Sort
-      <select id="sort" aria-label="Sort">
-        <option value="new">Newest first</option>
-        <option value="old">Oldest first</option>
-        <option value="az">A to Z</option>
-        <option value="za">Z to A</option>
-      </select></label>
-  </div>
-  <p class="count" id="count" aria-live="polite"></p>
-  <div class="cards" id="cards">
-
+<!--nav--><nav class="bar" aria-label="Site"><a class="me" href="./"><img src="assets/logo.png" alt="" width="40" height="40"><span>Equation Alive</span></a><a class="lnk" href="#how">How to play</a><a class="lnk" href="#places">Places</a><a class="lnk" href="https://www.youtube.com/@EquationAlive" target="_blank" rel="noopener">YouTube</a><a class="px-btn small" href="play/#go"><i aria-hidden="true"></i>Play</a></nav><!--/nav-->
+<main class="land">
+<section class="start">
+  <div class="sky"><svg class="cloud c1" viewBox="0 0 16 6" aria-hidden="true" shape-rendering="crispEdges"><path fill="#fff" d="M6 0h4v1h3v1h1v1h1v1h1v1H0V4h1V3h1V2h1V1h3z"/><path fill="#9CD4F4" d="M1 5h14v1H1z"/></svg><svg class="cloud c2" viewBox="0 0 16 6" aria-hidden="true" shape-rendering="crispEdges"><path fill="#fff" d="M6 0h4v1h3v1h1v1h1v1h1v1H0V4h1V3h1V2h1V1h3z"/><path fill="#9CD4F4" d="M1 5h14v1H1z"/></svg><svg class="cloud c3" viewBox="0 0 16 6" aria-hidden="true" shape-rendering="crispEdges"><path fill="#fff" d="M6 0h4v1h3v1h1v1h1v1h1v1H0V4h1V3h1V2h1V1h3z"/><path fill="#9CD4F4" d="M1 5h14v1H1z"/></svg><svg class="cloud c4" viewBox="0 0 16 6" aria-hidden="true" shape-rendering="crispEdges"><path fill="#fff" d="M6 0h4v1h3v1h1v1h1v1h1v1H0V4h1V3h1V2h1V1h3z"/><path fill="#9CD4F4" d="M1 5h14v1H1z"/></svg><svg class="cloud c5" viewBox="0 0 16 6" aria-hidden="true" shape-rendering="crispEdges"><path fill="#fff" d="M6 0h4v1h3v1h1v1h1v1h1v1H0V4h1V3h1V2h1V1h3z"/><path fill="#9CD4F4" d="M1 5h14v1H1z"/></svg></div>
+  <img class="town" src="assets/landing/town.webp" alt="" width="2560" height="1440" fetchpriority="high">
+  <div class="logo-box">
+    <h1><img src="assets/logo-game.png" alt="Equation Alive" width="1416" height="528"></h1>
+    <p>Walk Tim's town. Solve its puzzles. See why math works.</p>
+    <a class="px-btn big" href="play/#go"><i aria-hidden="true"></i>Start playing</a>
+    <small>Free. No sign-up. Works on phones and computers.</small>
   </div>
 </section>
+
+<section class="band how" id="how">
+  <h2>How to play</h2>
+  <ol class="three"><li class="card3"><img src="assets/landing/walk.webp" alt="Tim walking down a street, following yellow arrows" width="720" height="540" loading="lazy"><h3>Walk</h3><p>Take Tim round the town. Yellow arrows show the way to the next puzzle.</p></li><li class="card3"><span class="shot"><img src="assets/landing/watch.webp" alt="A video of Tim in his street, with a play button" width="720" height="540" loading="lazy"><i aria-hidden="true"></i></span><h3>Watch</h3><p>A one-minute video shows Tim&#x27;s problem, and why the math solves it.</p></li><li class="card3"><svg class="shot" viewBox="0 0 72 54" role="img" aria-label="Three shapes to move: a red square, a gold circle and a green triangle"><path fill="#6CCB4A" d="M0 0h72v54H0z"/><path fill="#8CDC5C" d="M0 0h18v18H0zM36 0h18v18H36zM18 18h18v18H18zM54 18h18v18H54zM0 36h18v18H0zM36 36h18v18H36z"/><g stroke="#14142B" stroke-width="1.2" stroke-linejoin="round"><path fill="#1F9D4C" d="M8 42h18L8 24z"/><circle fill="#D4A017" cx="52" cy="37" r="9"/><path fill="#E63027" d="M28 9h17v17H28z"/><path fill="#FCFCFC" d="M40 20l10 4-4 1.6 3 4-2.4 1.6-2.8-4-2.8 3z"/></g></svg><h3>Try it</h3><p>Slide, stretch and turn the shapes yourself. Win three stars at every place.</p></li></ol>
+</section>
+
+<section class="band places" id="places">
+  <h2>World 1: Geometry Park</h2>
+  <p class="lead">Six places, six real problems. Each one opens with its video.</p>
+  <ol class="levels"><li><div class="lvl"><span class="pic"><img src="assets/landing/locked-1.webp" alt="" width="560" height="400" loading="lazy"><svg class="lock" viewBox="0 0 11 12" aria-hidden="true" shape-rendering="crispEdges"><path fill="#14142B" d="M3 0h5v1h1v1h1v3h1v7H0V5h1V2h1V1h1z"/><path fill="#FCFCFC" d="M4 1h3v1h1v3H3V2h1z"/><path fill="#14142B" d="M4 2h3v3H4z"/><path fill="#FCC83C" d="M1 6h9v5H1z"/><path fill="#14142B" d="M5 7h1v3H5z"/></svg><b class="num">1</b></span><span class="txt"><b>Triangles</b><em>Coming soon</em></span></div></li><li><div class="lvl"><span class="pic"><img src="assets/landing/locked-2.webp" alt="" width="560" height="400" loading="lazy"><svg class="lock" viewBox="0 0 11 12" aria-hidden="true" shape-rendering="crispEdges"><path fill="#14142B" d="M3 0h5v1h1v1h1v3h1v7H0V5h1V2h1V1h1z"/><path fill="#FCFCFC" d="M4 1h3v1h1v3H3V2h1z"/><path fill="#14142B" d="M4 2h3v3H4z"/><path fill="#FCC83C" d="M1 6h9v5H1z"/><path fill="#14142B" d="M5 7h1v3H5z"/></svg><b class="num">2</b></span><span class="txt"><b>Circles</b><em>Coming soon</em></span></div></li><li><div class="lvl"><span class="pic"><img src="assets/landing/locked-3.webp" alt="" width="560" height="400" loading="lazy"><svg class="lock" viewBox="0 0 11 12" aria-hidden="true" shape-rendering="crispEdges"><path fill="#14142B" d="M3 0h5v1h1v1h1v3h1v7H0V5h1V2h1V1h1z"/><path fill="#FCFCFC" d="M4 1h3v1h1v3H3V2h1z"/><path fill="#14142B" d="M4 2h3v3H4z"/><path fill="#FCC83C" d="M1 6h9v5H1z"/><path fill="#14142B" d="M5 7h1v3H5z"/></svg><b class="num">3</b></span><span class="txt"><b>Shadows</b><em>Coming soon</em></span></div></li><li><div class="lvl"><span class="pic"><img src="assets/landing/locked-4.webp" alt="" width="560" height="400" loading="lazy"><svg class="lock" viewBox="0 0 11 12" aria-hidden="true" shape-rendering="crispEdges"><path fill="#14142B" d="M3 0h5v1h1v1h1v3h1v7H0V5h1V2h1V1h1z"/><path fill="#FCFCFC" d="M4 1h3v1h1v3H3V2h1z"/><path fill="#14142B" d="M4 2h3v3H4z"/><path fill="#FCC83C" d="M1 6h9v5H1z"/><path fill="#14142B" d="M5 7h1v3H5z"/></svg><b class="num">4</b></span><span class="txt"><b>Tiles</b><em>Coming soon</em></span></div></li><li><div class="lvl"><span class="pic"><img src="assets/landing/locked-5.webp" alt="" width="560" height="400" loading="lazy"><svg class="lock" viewBox="0 0 11 12" aria-hidden="true" shape-rendering="crispEdges"><path fill="#14142B" d="M3 0h5v1h1v1h1v3h1v7H0V5h1V2h1V1h1z"/><path fill="#FCFCFC" d="M4 1h3v1h1v3H3V2h1z"/><path fill="#14142B" d="M4 2h3v3H4z"/><path fill="#FCC83C" d="M1 6h9v5H1z"/><path fill="#14142B" d="M5 7h1v3H5z"/></svg><b class="num">5</b></span><span class="txt"><b>Fences</b><em>Coming soon</em></span></div></li><li><div class="lvl"><span class="pic"><img src="assets/landing/locked-6.webp" alt="" width="560" height="400" loading="lazy"><svg class="lock" viewBox="0 0 11 12" aria-hidden="true" shape-rendering="crispEdges"><path fill="#14142B" d="M3 0h5v1h1v1h1v3h1v7H0V5h1V2h1V1h1z"/><path fill="#FCFCFC" d="M4 1h3v1h1v3H3V2h1z"/><path fill="#14142B" d="M4 2h3v3H4z"/><path fill="#FCC83C" d="M1 6h9v5H1z"/><path fill="#14142B" d="M5 7h1v3H5z"/></svg><b class="num">6</b></span><span class="txt"><b>Boxes</b><em>Coming soon</em></span></div></li></ol>
+  <h3 class="next">Next worlds</h3>
+  <ul class="worlds"><li><b>2</b>Number Meadow</li><li><b>3</b>Algebra Town</li><li><b>4</b>Trig Harbour</li><li><b>5</b>Probability Fair</li><li><b>6</b>Calculus River</li></ul>
+</section>
+
+<section class="band last">
+  <h2>Tim is waiting at Home</h2>
+  <a class="px-btn big" href="play/#go"><i aria-hidden="true"></i>Start playing</a>
+</section>
+</main>
+<script>addEventListener("keydown", (e) => { if (e.key === "Enter" && (e.target === document.body || e.target === document.documentElement)) location.href = "play/#go"; });</script>
 
 <footer class="site-foot">Every page is built from a narrated Equation Alive video. <a href="https://www.youtube.com/@EquationAlive" target="_blank" rel="noopener">Subscribe on YouTube</a></footer>
 
-<script id="catalog-data" type="application/json">{"pages":[],"cats":{"geometry":"Geometry","algebra":"Algebra","numbers":"Numbers","calculus":"Calculus","chance":"Probability","other":"Other"},"noun":["equation","equations"]}</script>
-<script src="assets/catalog.js?v=53eeac7b" defer></script>
 </body>
 </html>
