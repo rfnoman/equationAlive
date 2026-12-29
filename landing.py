@@ -13,6 +13,10 @@ URLS = ["play/"]                                  # also in the sitemap
 PLACES = [("Triangles", "Which way is shorter?", "pythagorean-theorem"), ("Circles", "One big pizza or two small?", "circle-area"),
           ("Shadows", "How tall is that tree?", "tree-height"), ("Tiles", "Which tiles leave no gaps?", "tiles-no-gaps"),
           ("Fences", "Same fence, biggest field?", "biggest-field"), ("Boxes", "Will the pole fit in the box?", "pole-in-box")]
+# World 2 lists only its open places: number in the journey, name, question, slug. The others are only counted ("12 more").
+PLACES2 = [(11, "The well", "Where is it fair for all three?", "fair-well"), (12, "The river", "Which way is shortest?", "fetch-water"),
+           (18, "Dots", "How big is this field?", "count-dots")]
+VILLAGE = 15                                      # places in Shape Village (game/plan.md, 007 to 021)
 WORLDS = ["Number Meadow", "Algebra Town", "Trig Harbour", "Probability Fair", "Calculus River"]
 STEPS = [("walk", "Walk", "Take Tim round the town. Yellow arrows show the way to the next puzzle.", "Tim walking down a street, following yellow arrows"),
          ("watch", "Watch", "A one-minute video shows Tim's problem, and why the math solves it.", "A video of Tim in his street, with a play button"),
@@ -59,6 +63,10 @@ def body(pages, released, catalog):
                     f'<span class="txt"><b>{name}</b><span>{e(ask)}</span><em>Open</em></span></a></li>')
         return (f'<li><div class="lvl"><span class="pic"><img src="assets/landing/locked-{n}.webp" alt="" width="560" height="400" loading="lazy">{LOCK}<b class="num">{n}</b></span>'
                 f'<span class="txt"><b>{name}</b><em>Coming soon</em></span></div></li>')
+    two = [p for p in PLACES2 if p[3] in out_now]
+    more = VILLAGE - len(two)
+    village = (f'<h2 class="w2">World 2: Shape Village</h2>\n  <p class="lead">New places open here all the time{f": {len(two)} so far, {more} more on the way" if more else ""}.</p>\n  '
+               f'<ol class="levels">{"".join(place(*p) for p in two)}</ol>\n  ') if two else ""
     return f"""<main class="land">
 <section class="start">
   <div class="sky">{"".join(cloud(k) for k in range(1, 6))}</div>
@@ -80,8 +88,8 @@ def body(pages, released, catalog):
   <h2>World 1: Geometry Park</h2>
   <p class="lead">Six places, six real problems. Each one opens with its video.</p>
   <ol class="levels">{"".join(place(n + 1, *p) for n, p in enumerate(PLACES))}</ol>
-  <h3 class="next">Next worlds</h3>
-  <ul class="worlds">{"".join(f"<li><b>{k + 2}</b>{w}</li>" for k, w in enumerate(WORLDS))}</ul>
+  {village}<h3 class="next">Next worlds</h3>
+  <ul class="worlds">{"".join(f"<li><b>{k + 3}</b>{w}</li>" for k, w in enumerate(WORLDS))}</ul>
 </section>
 {catalog if pages else ""}
 <section class="band last">
