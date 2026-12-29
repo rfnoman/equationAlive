@@ -16,6 +16,7 @@
   .ink, .wl { font-family: var(--pix); color: var(--white); text-shadow: 2px 0 var(--night), -2px 0 var(--night), 0 2px var(--night), 0 -2px var(--night), 2px 2px var(--night), -2px 2px var(--night), 2px -2px var(--night), -2px -2px var(--night), 0 4px var(--night); }
   #labels { position: fixed; inset: 0; pointer-events: none; }
   .wl { position: absolute; left: 0; top: 0; font-size: 16px; white-space: nowrap; transition: opacity .25s; opacity: 0; }
+  .wl, .tag { padding: 16px; will-change: transform; }   /* a layer of its own, with room for the text's edge: nothing is left behind when it moves */
   .btn, #play { display: inline-block; background: var(--sun); border: 4px solid var(--night); border-radius: 0; padding: 12px 24px; font: 24px var(--pix); color: var(--night); cursor: pointer; box-shadow: 0 6px 0 var(--night); }
   #play:active, .btn:active { transform: translateY(4px); box-shadow: 0 2px 0 var(--night); }
   button:focus-visible, input:focus-visible { outline: 4px solid var(--white); outline-offset: 0; }
