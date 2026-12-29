@@ -1,0 +1,350 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<!--seo-->
+<title>Pick’s Theorem: Area by Counting Dots: Animated, Step by Step | Equation Alive</title>
+<meta name="description" content="How big is a field with crooked sides? Count its dots, press Run, then drag the corners: Pick&#x27;s theorem works every time.">
+<link rel="canonical" href="https://equationalive.com/count-dots/">
+<meta name="robots" content="max-image-preview:large, max-video-preview:-1">
+<link rel="icon" href="../assets/logo.png">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Equation Alive">
+<meta property="og:title" content="Pick’s Theorem: Area by Counting Dots: build it, run it, watch it">
+<meta property="og:description" content="How big is a field with crooked sides? Count its dots, press Run, then drag the corners: Pick&#x27;s theorem works every time.">
+<meta property="og:url" content="https://equationalive.com/count-dots/">
+<meta property="og:image" content="https://equationalive.com/count-dots/og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "WebPage",
+   "@id": "https://equationalive.com/count-dots/",
+   "url": "https://equationalive.com/count-dots/",
+   "name": "Pick’s Theorem: Area by Counting Dots: Animated, Step by Step | Equation Alive",
+   "description": "How big is a field with crooked sides? Count its dots, press Run, then drag the corners: Pick's theorem works every time.",
+   "inLanguage": "en",
+   "primaryImageOfPage": "https://equationalive.com/count-dots/og.jpg",
+   "isPartOf": {
+    "@type": "WebSite",
+    "name": "Equation Alive",
+    "url": "https://equationalive.com/"
+   },
+   "breadcrumb": {
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+     {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "Equations",
+      "item": "https://equationalive.com/"
+     },
+     {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "Pick’s Theorem: Area by Counting Dots",
+      "item": "https://equationalive.com/count-dots/"
+     }
+    ]
+   }
+  },
+  {
+   "@type": "LearningResource",
+   "name": "Pick’s Theorem: Area by Counting Dots",
+   "description": "Every dot inside the field counts 1, every dot on the fence counts one half, and the pieces missing at the corners always make exactly 1. So the area is the dots inside, plus half the dots on the fence, minus 1. This is Pick’s theorem.",
+   "url": "https://equationalive.com/count-dots/",
+   "learningResourceType": "Interactive animation",
+   "educationalLevel": "Beginner",
+   "isAccessibleForFree": true,
+   "publisher": {
+    "@type": "Organization",
+    "name": "Equation Alive",
+    "url": "https://equationalive.com/",
+    "logo": "https://equationalive.com/assets/logo.png",
+    "sameAs": [
+     "https://www.youtube.com/@EquationAlive"
+    ]
+   }
+  },
+  {
+   "@type": "VideoObject",
+   "name": "How Big Is This Field? Just Count Dots!",
+   "description": "Every dot inside the field counts 1, every dot on the fence counts one half, and the pieces missing at the corners always make exactly 1. So the area is the dots inside, plus half the dots on the fence, minus 1. This is Pick’s theorem.",
+   "thumbnailUrl": [
+    "https://equationalive.com/count-dots/poster.jpg",
+    "https://equationalive.com/count-dots/og.jpg"
+   ],
+   "uploadDate": "2026-12-29T19:42:00+06:00",
+   "duration": "PT48S",
+   "embedUrl": "https://www.youtube.com/embed/rUy1uyNWCcE",
+   "contentUrl": "https://www.youtube.com/shorts/rUy1uyNWCcE",
+   "publisher": {
+    "@type": "Organization",
+    "name": "Equation Alive",
+    "url": "https://equationalive.com/",
+    "logo": "https://equationalive.com/assets/logo.png",
+    "sameAs": [
+     "https://www.youtube.com/@EquationAlive"
+    ]
+   }
+  }
+ ]
+}
+</script>
+<!--/seo-->
+<link rel="stylesheet" href="../assets/style.css?v=6c968727">
+<link rel="stylesheet" href="../assets/home.css?v=68edd1a8">
+<link rel="stylesheet" href="../assets/game.css?v=f666d99a">
+</head>
+<body>
+<!--nav--><nav class="bar" aria-label="Site"><a class="me" href="../"><img src="../assets/logo.png" alt="" width="40" height="40"><span>Equation Alive</span></a><a class="lnk" href="../#how">How to play</a><a class="lnk" href="../#places">Places</a><a class="lnk" href="https://www.youtube.com/@EquationAlive" target="_blank" rel="noopener">YouTube</a><a class="px-btn small" href="../play/#go"><i aria-hidden="true"></i>Play</a></nav><!--/nav-->
+<header>
+  <h1 class="halo">How Big Is This Field? Count the Dots!</h1>
+  <p class="halo">Build it. Run it. Watch it prove itself.</p>
+</header>
+
+<main>
+  <section class="bench">
+    <svg id="bench" viewBox="0 0 1000 1100" aria-label="How Big Is This Field? Count the Dots! Drag the pieces into place">
+      <g id="tray">
+        <rect class="tray-box" x="20" y="690" width="960" height="390" rx="14"/>
+        <text class="tray-text" x="44" y="726">PIECES</text>
+      </g>
+      <g id="context">
+        <rect x="50" y="140" width="660" height="510" rx="10" style="fill:#fff;stroke:none"/>
+        <g data-f="field"><polygon id="field" class="solid fill" points="110,500 410,600 610,400 510,200 210,200" style="stroke-width:7;stroke:var(--gray-1)"/></g>
+        <g id="dsq" data-f="sq"></g><g id="dhv" data-f="half"></g>
+      </g>
+      <g id="ghosts"></g>
+      <g id="parts">
+        <g id="R1" data-f="sq"><rect class="solid fill" x="-148.0" y="-48" width="96" height="96" style="stroke-width:2"/><circle cx="-100.0" cy="0" r="6"/><rect class="solid fill" x="-48.0" y="-48" width="96" height="96" style="stroke-width:2"/><circle cx="0.0" cy="0" r="6"/><rect class="solid fill" x="52.0" y="-48" width="96" height="96" style="stroke-width:2"/><circle cx="100.0" cy="0" r="6"/></g>
+        <g id="R2" data-f="sq"><rect class="solid fill" x="-198.0" y="-48" width="96" height="96" style="stroke-width:2"/><circle cx="-150.0" cy="0" r="6"/><rect class="solid fill" x="-98.0" y="-48" width="96" height="96" style="stroke-width:2"/><circle cx="-50.0" cy="0" r="6"/><rect class="solid fill" x="2.0" y="-48" width="96" height="96" style="stroke-width:2"/><circle cx="50.0" cy="0" r="6"/><rect class="solid fill" x="102.0" y="-48" width="96" height="96" style="stroke-width:2"/><circle cx="150.0" cy="0" r="6"/></g>
+        <g id="R3" data-f="sq"><rect class="solid fill" x="-198.0" y="-48" width="96" height="96" style="stroke-width:2"/><circle cx="-150.0" cy="0" r="6"/><rect class="solid fill" x="-98.0" y="-48" width="96" height="96" style="stroke-width:2"/><circle cx="-50.0" cy="0" r="6"/><rect class="solid fill" x="2.0" y="-48" width="96" height="96" style="stroke-width:2"/><circle cx="50.0" cy="0" r="6"/><rect class="solid fill" x="102.0" y="-48" width="96" height="96" style="stroke-width:2"/><circle cx="150.0" cy="0" r="6"/></g>
+        <g id="Ht" data-f="half"><path class="solid fill" d="M-150.0 0.0 L-162.0 36.0 A38 38 0 0 0 -112.0 0.0 Z"/><path class="solid fill" d="M-50.0 0.0 L-88.0 -0.0 A38 38 0 0 0 -12.0 0.0 Z"/><path class="solid fill" d="M50.0 0.0 L12.0 -0.0 A38 38 0 0 0 88.0 0.0 Z"/><path class="solid fill" d="M150.0 0.0 L112.0 -0.0 A38 38 0 0 0 167.0 34.0 Z"/></g>
+        <g id="Hv" data-f="half"><path class="solid fill" d="M50.0 100.0 L76.9 73.1 A38 38 0 0 0 14.0 88.0 Z"/><path class="solid fill" d="M-250.0 0.0 L-214.0 12.0 A38 38 0 0 0 -238.0 -36.0 Z"/><path class="solid fill" d="M150.0 0.0 L176.9 -26.9 A38 38 0 0 0 123.1 26.9 Z"/><path class="solid fill" d="M250.0 -100.0 L233.0 -134.0 A38 38 0 0 0 223.1 -73.1 Z"/></g>
+        <g id="Ms" data-f="miss"><path class="solid fill" d="M0.0 0.0 L-19.0 56.9 A60 60 0 0 0 56.9 19.0 Z"/><path class="solid fill" d="M0.0 0.0 L56.9 19.0 A60 60 0 0 0 42.4 -42.4 Z"/><path class="solid fill" d="M0.0 0.0 L42.4 -42.4 A60 60 0 0 0 -26.8 -53.7 Z"/><path class="solid fill" d="M0.0 0.0 L-26.8 -53.7 A60 60 0 0 0 -60.0 -0.0 Z"/><path class="solid fill" d="M0.0 0.0 L-60.0 -0.0 A60 60 0 0 0 -19.0 56.9 Z"/></g>
+      </g>
+      <g id="over">
+        <circle cx="110" cy="600" r="6" pointer-events="none"/>
+        <circle cx="210" cy="600" r="6" pointer-events="none"/>
+        <circle cx="310" cy="600" r="6" pointer-events="none"/>
+        <circle cx="410" cy="600" r="6" pointer-events="none"/>
+        <circle cx="510" cy="600" r="6" pointer-events="none"/>
+        <circle cx="610" cy="600" r="6" pointer-events="none"/>
+        <circle cx="110" cy="500" r="6" pointer-events="none"/>
+        <circle cx="210" cy="500" r="6" pointer-events="none"/>
+        <circle cx="310" cy="500" r="6" pointer-events="none"/>
+        <circle cx="410" cy="500" r="6" pointer-events="none"/>
+        <circle cx="510" cy="500" r="6" pointer-events="none"/>
+        <circle cx="610" cy="500" r="6" pointer-events="none"/>
+        <circle cx="110" cy="400" r="6" pointer-events="none"/>
+        <circle cx="210" cy="400" r="6" pointer-events="none"/>
+        <circle cx="310" cy="400" r="6" pointer-events="none"/>
+        <circle cx="410" cy="400" r="6" pointer-events="none"/>
+        <circle cx="510" cy="400" r="6" pointer-events="none"/>
+        <circle cx="610" cy="400" r="6" pointer-events="none"/>
+        <circle cx="110" cy="300" r="6" pointer-events="none"/>
+        <circle cx="210" cy="300" r="6" pointer-events="none"/>
+        <circle cx="310" cy="300" r="6" pointer-events="none"/>
+        <circle cx="410" cy="300" r="6" pointer-events="none"/>
+        <circle cx="510" cy="300" r="6" pointer-events="none"/>
+        <circle cx="610" cy="300" r="6" pointer-events="none"/>
+        <circle cx="110" cy="200" r="6" pointer-events="none"/>
+        <circle cx="210" cy="200" r="6" pointer-events="none"/>
+        <circle cx="310" cy="200" r="6" pointer-events="none"/>
+        <circle cx="410" cy="200" r="6" pointer-events="none"/>
+        <circle cx="510" cy="200" r="6" pointer-events="none"/>
+        <circle cx="610" cy="200" r="6" pointer-events="none"/>
+        <rect id="osq" class="fine" x="560" y="250" width="100" height="100" style="stroke-width:3"/>
+        <g data-f="poke"><polygon id="poke" class="solid fill" points="560.0,300 560.0,250.0 535.0,250.0"/></g>
+        <g data-f="miss"><path id="m0" class="solid fill" d="M0.0 0.0 L-12.0 36.0 A38 38 0 0 0 36.0 12.0 Z"/></g>
+        <g data-f="miss"><path id="m1" class="solid fill" d="M0.0 0.0 L36.0 12.0 A38 38 0 0 0 26.9 -26.9 Z"/></g>
+        <g data-f="miss"><path id="m2" class="solid fill" d="M0.0 0.0 L26.9 -26.9 A38 38 0 0 0 -17.0 -34.0 Z"/></g>
+        <g data-f="miss"><path id="m3" class="solid fill" d="M0.0 0.0 L-17.0 -34.0 A38 38 0 0 0 -38.0 -0.0 Z"/></g>
+        <g data-f="miss"><path id="m4" class="solid fill" d="M0.0 0.0 L-38.0 -0.0 A38 38 0 0 0 -12.0 36.0 Z"/></g>
+        <text id="one" class="mx" x="840" y="490"></text>
+        <g id="c0" role="button" tabindex="-1" aria-label="Corner 1 of the field: drag it" style="cursor:grab;touch-action:none"><circle r="42" fill="transparent"/><circle class="solid" r="15" style="fill:#fff"/></g>
+        <g id="c1" role="button" tabindex="-1" aria-label="Corner 2 of the field: drag it" style="cursor:grab;touch-action:none"><circle r="42" fill="transparent"/><circle class="solid" r="15" style="fill:#fff"/></g>
+        <g id="c2" role="button" tabindex="-1" aria-label="Corner 3 of the field: drag it" style="cursor:grab;touch-action:none"><circle r="42" fill="transparent"/><circle class="solid" r="15" style="fill:#fff"/></g>
+        <g id="c3" role="button" tabindex="-1" aria-label="Corner 4 of the field: drag it" style="cursor:grab;touch-action:none"><circle r="42" fill="transparent"/><circle class="solid" r="15" style="fill:#fff"/></g>
+        <g id="c4" role="button" tabindex="-1" aria-label="Corner 5 of the field: drag it" style="cursor:grab;touch-action:none"><circle r="42" fill="transparent"/><circle class="solid" r="15" style="fill:#fff"/></g>
+        <text id="eq" class="mx big" x="500" y="96" style="font-size:40px"></text><text id="n1" class="mx" x="850" y="230"></text><text id="n2" class="mx" x="850" y="285"></text><text id="n3" class="mx" x="850" y="340"></text>
+      </g>
+    </svg>
+
+    <div class="panel">
+      <div id="label" class="label"></div>
+      <div id="caption" class="caption"></div>
+      <div id="hint" class="hint"></div>
+      <div class="controls">
+        <button id="run" class="primary" disabled>Run</button>
+        <button id="help">Build it for me</button>
+      </div>
+    </div>
+  </section>
+
+  <aside class="side">
+    <div id="video" class="video"><div id="player"></div></div>
+    <a class="yt-link" href="https://www.youtube.com/shorts/rUy1uyNWCcE" target="_blank" rel="noopener">Watch on YouTube: How Big Is This Field? Just Count Dots!</a>
+    <ol id="steps" class="steps"></ol>
+  </aside>
+</main>
+
+<!--explain--><section class="explain" data-name="How Big Is This Field? Just Count Dots!" data-duration="PT48S">
+  <h2>Pick’s Theorem: Area by Counting Dots, step by step</h2>
+  <p class="summary">Every dot inside the field counts 1, every dot on the fence counts one half, and the pieces missing at the corners always make exactly 1. So the area is the dots inside, plus half the dots on the fence, minus 1. This is Pick’s theorem.</p>
+  <ol>
+    <li><b>The puzzle</b> Tim’s field has crooked sides. How big is it? Just count the dots!</li>
+    <li><b>Inside</b> Put one square metre around every dot. The 11 dots inside make 11.</li>
+    <li><b>In and out</b> Some squares stick out over the fence, but just as much comes in from outside.</li>
+    <li><b>Fence</b> The 8 dots on the fence count only half. That makes 4.</li>
+    <li><b>Corners</b> At every corner, a little piece is missing. Together, the pieces always make exactly 1!</li>
+    <li><b>Add it up</b> So 11 plus 4, minus 1, makes 14 square metres! Now Tim knows the size of the field. That’s how you measure a field by counting dots!</li>
+  </ol>
+  <p>Build it above, press Run, and the drawing moves with the narrated video: <a href="https://www.youtube.com/shorts/rUy1uyNWCcE" target="_blank" rel="noopener">How Big Is This Field? Just Count Dots!</a>.</p>
+</section><!--/explain-->
+
+<script src="../assets/engine.js?v=c72d0005"></script>
+<script>
+(function () {
+  const svg = document.getElementById('bench');
+  const $ = (id) => document.getElementById(id);
+  const sm = (t, a, b) => { const x = Math.min(1, Math.max(0, (t - a) / (b - a))); return x * x * (3 - 2 * x); };
+  const mix = (a, b, k) => a + (b - a) * k;
+  const vis = (id, o) => { const e = $(id); e.style.opacity = o; e.style.visibility = o > 0.01 ? '' : 'hidden'; };
+  const txt = (id, s) => { const e = $(id); if (e.textContent !== s) e.textContent = s; };
+  const pts = (list) => list.map((p) => p[0].toFixed(1) + ',' + p[1].toFixed(1)).join(' ');
+  // a straight bar from (x1, y1) to (x2, y2), w wide
+  const bar = (x1, y1, x2, y2, w) => {
+    const l = Math.hypot(x2 - x1, y2 - y1) || 1, nx = -(y2 - y1) / l * w / 2, ny = (x2 - x1) / l * w / 2;
+    return pts([[x1 + nx, y1 + ny], [x2 + nx, y2 + ny], [x2 - nx, y2 - ny], [x1 - nx, y1 - ny]]);
+  };
+  const setP = (id, s) => $(id).setAttribute('points', s);
+  const num = (v, d = 2) => String(+v.toFixed(d));
+
+
+  // things the visitor can drag once everything is built
+  let mode = 'build', held = null, moved = false;
+  function drags(list, move) {
+    const free = () => mode === 'ready' || mode === 'done';
+    svg.addEventListener('pointerdown', (e) => {
+      if (!free()) return;
+      const q = cfg.svgPoint(e); let best = 42; held = null;
+      list().forEach((p, i) => { const d = Math.hypot(p[0] - q.x, p[1] - q.y); if (d < best) { best = d; held = i; } });
+      if (held !== null) { svg.setPointerCapture?.(e.pointerId); e.preventDefault(); }
+    });
+    svg.addEventListener('pointermove', (e) => { if (held !== null && free()) { const q = cfg.svgPoint(e); move(held, q.x, q.y); moved = true; } });
+    const drop = () => { held = null; };
+    svg.addEventListener('pointerup', drop); svg.addEventListener('pointercancel', drop);
+  }
+  const arrows = (id, i, step, at, move) => $(id).addEventListener('keydown', (e) => {
+    const d = { ArrowRight: [1, 0], ArrowLeft: [-1, 0], ArrowUp: [0, -1], ArrowDown: [0, 1] }[e.key];
+    if (d && (mode === 'ready' || mode === 'done')) { e.preventDefault(); const p = at(i); move(i, p[0] + d[0] * step, p[1] + d[1] * step); moved = true; }
+  });
+  const seg = (id, a, b, w) => setP(id, bar(a[0], a[1], b[0], b[1], w));
+  const go = (id, x, y) => $(id).setAttribute('transform', `translate(${x.toFixed(1)} ${y.toFixed(1)})`);
+  const path = (keys, t) => { for (let i = 1; i < keys.length; i++) if (t <= keys[i][0]) return mix(keys[i - 1][1], keys[i][1], sm(t, keys[i - 1][0], keys[i][0])); return keys[keys.length - 1][1]; };
+
+  const U = 100, P = (p) => [110 + U * p[0], 600 - U * p[1]], F0 = [[0, 1], [3, 0], [5, 2], [4, 4], [1, 4]];
+  let F = F0.map((p) => p.slice()), key = '';
+  const cross = (a, b, p) => (b[0] - a[0]) * (p[1] - a[1]) - (b[1] - a[1]) * (p[0] - a[0]);
+  const onSide = (a, b, p) => cross(a, b, p) === 0 && Math.min(a[0], b[0]) <= p[0] && p[0] <= Math.max(a[0], b[0]) && Math.min(a[1], b[1]) <= p[1] && p[1] <= Math.max(a[1], b[1]);
+  const meet = (a, b, c, d) => onSide(a, b, c) || onSide(a, b, d) || onSide(c, d, a) || onSide(c, d, b) || (Math.sign(cross(a, b, c)) !== Math.sign(cross(a, b, d)) && Math.sign(cross(c, d, a)) !== Math.sign(cross(c, d, b)));
+  // a fence that does not touch or cross itself
+  function simple(f) {
+    const n = f.length, s = (i) => [f[i % n], f[(i + 1) % n]];
+    for (let i = 0; i < n; i++) {
+      if (cross(...s(i), f[(i + 2) % n]) === 0) { const [a, b] = s(i), c = f[(i + 2) % n]; if ((b[0] - a[0]) * (c[0] - b[0]) + (b[1] - a[1]) * (c[1] - b[1]) <= 0) return false; }
+      for (let j = i + 2; j < n; j++) if ((j + 1) % n !== i && meet(...s(i), ...s(j))) return false;
+    }
+    return true;
+  }
+  const sides = (f) => f.map((p, i) => [p, f[(i + 1) % f.length]]);
+  function count(f) {
+    const inn = [], fence = [];
+    for (let x = 0; x < 6; x++) for (let y = 0; y < 5; y++) {
+      const p = [x, y], e = sides(f).find(([a, b]) => onSide(a, b, p));
+      if (e) { fence.push([p, e]); continue; }
+      let c = false; for (const [a, b] of sides(f)) if ((a[1] > y) !== (b[1] > y) && x < (b[0] - a[0]) * (y - a[1]) / (b[1] - a[1]) + a[0]) c = !c;
+      if (c) inn.push(p);
+    }
+    return { inn, fence, area: Math.abs(sides(f).reduce((s, [a, b]) => s + a[0] * b[1] - a[1] * b[0], 0)) / 2 };
+  }
+  function draw(f) {                                                            // only when a corner moved
+    const k = JSON.stringify(f); if (k === key) return; key = k;
+    const c = cfg.c = count(f), way = Math.sign(sides(f).reduce((s, [a, b]) => s + a[0] * b[1] - a[1] * b[0], 0));
+    $('field').setAttribute('points', pts(f.map(P)));
+    $('dsq').innerHTML = c.inn.map((p) => { const [x, y] = P(p); return `<rect class="solid fill" x="${x - 48}" y="${y - 48}" width="96" height="96" style="stroke-width:2"/>`; }).join('');
+    $('dhv').innerHTML = c.fence.map(([p, [a, b]]) => {                          // half a dot each, on the inner side of the fence
+      const [x, y] = P(p), l = Math.hypot(b[0] - a[0], b[1] - a[1]), u = [(b[0] - a[0]) / l * 38, -(b[1] - a[1]) / l * 38];
+      return `<path class="solid fill" d="M${x - u[0]} ${y - u[1]} L${x + u[0]} ${y + u[1]} A38 38 0 0 ${way > 0 ? 0 : 1} ${x - u[0]} ${y - u[1]} Z"/>`; }).join('');
+  }
+
+  const cfg = {
+    svg,
+    builtViewBox: '0 40 1000 620',
+    video: { id: 'rUy1uyNWCcE', start: 0.3, end: 46, poster: 'poster.jpg' },
+    parts: [
+      { id: 'R1', name: '3 squares', start: [200, 905], hint: 'Row 1: 3 dots inside the field, with one square metre around every dot.' },
+      { id: 'R2', name: '4 squares', start: [250, 798], hint: 'Row 2: 4 dots inside the field, with one square metre around every dot.' },
+      { id: 'R3', name: '4 squares', start: [250, 1012], hint: 'Row 3: 4 dots inside the field, with one square metre around every dot.' },
+      { id: 'Ht', name: '4 half dots', start: [740, 728], hint: 'The dots on the fence count only half. These four make 2.' },
+      { id: 'Hv', name: '4 half dots', start: [700, 905], hint: 'Four more dots on the fence, and 2 more. That makes 4.' },
+      { id: 'Ms', name: 'Missing pieces', start: [525, 822], hint: 'At every corner, a little piece of the half dot is missing. Together, the pieces make exactly 1.' },
+    ],
+    slots: { r1: { x: 310.00, y: 500.00, accepts: ['R1'] }, r2: { x: 360.00, y: 400.00, accepts: ['R2'] }, r3: { x: 360.00, y: 300.00, accepts: ['R3'] }, ht: { x: 360.00, y: 200.00, accepts: ['Ht'] }, hv: { x: 360.00, y: 500.00, accepts: ['Hv'] }, ms: { x: 840, y: 480, accepts: ['Ms'] } },
+    steps: [
+      { t: 0.3, name: 'Crooked sides', label: 'The puzzle', caption: 'Tim’s field has crooked sides.', focus: {} },
+      { t: 3.4, name: 'How big?', label: 'The puzzle', caption: 'How big is it? Just count the dots!', focus: {} },
+      { t: 6.8, name: 'Dots inside', label: 'Inside', caption: 'Put one square metre around every dot.', focus: { sq: 'gold' } },
+      { t: 10.6, name: '11 inside', label: 'Inside', caption: 'The 11 dots inside make 11.', focus: { sq: 'gold' } },
+      { t: 13.7, name: 'It sticks out', label: 'In and out', caption: 'Some squares stick out over the fence,', focus: { sq: 'gold', poke: 'red' } },
+      { t: 16.2, name: 'It comes in', label: 'In and out', caption: 'but just as much comes in from outside.', focus: { sq: 'gold', poke: 'red' } },
+      { t: 19.3, name: 'On the fence', label: 'Fence', caption: 'The 8 dots on the fence count only half.', focus: { half: 'gold' } },
+      { t: 22.7, name: 'That is 4', label: 'Fence', caption: 'That makes 4.', focus: { half: 'gold' } },
+      { t: 24.6, name: 'Missing pieces', label: 'Corners', caption: 'At every corner, a little piece is missing.', focus: { half: 'gold', miss: 'red' } },
+      { t: 29.7, name: 'Exactly 1', label: 'Corners', caption: 'Together, the pieces always make exactly 1!', focus: { half: 'gold', miss: 'red' } },
+      { t: 34.1, name: '14 square metres', label: 'Add it up', caption: 'So 11 plus 4, minus 1, makes 14 square metres!', focus: { field: 'green', miss: 'red' } },
+      { t: 39.4, name: 'Tim knows', label: 'Add it up', caption: 'Now Tim knows the size of the field.', focus: { field: 'green' } },
+      { t: 42.8, name: 'Count the dots', label: 'Add it up', caption: 'That’s how you measure a field by counting dots!', focus: { field: 'green' } },
+    ],
+    outro: { label: 'Your turn', caption: 'Drag the corners from dot to dot. Counting the dots always gives the size of the field.' },
+
+    animate(t, dt, m) {
+      mode = m; if (m === 'build') moved = false;
+      const run = m === 'running', free = m === 'ready' || m === 'done', own = m === 'build' || (m === 'ready' && !moved);
+      if (run || m === 'build') F = F0.map((p) => p.slice());
+      draw(F); const c = cfg.c, late = run ? 1 - sm(t, 34, 34.6) : 1;
+      ['R1', 'R2', 'R3', 'Ht', 'Hv', 'Ms'].forEach((id) => vis(id, own ? 1 : 0));
+      vis('dsq', own ? 0 : run ? sm(t, 7, 7.8) * late : 1); vis('dhv', own ? 0 : run ? sm(t, 19.5, 20.2) * late : 1);
+      const red = run ? sm(t, 13.8, 14.2) * (1 - sm(t, 19, 19.3)) : 0; vis('poke', red); vis('osq', run ? sm(t, 15.6, 16) * (1 - sm(t, 19, 19.3)) : 0);
+      const q = P([4.5, 3]); $('poke').setAttribute('transform', `rotate(${run ? -180 * sm(t, 16.3, 17.4) : 0} ${q[0]} ${q[1]})`);
+      F0.forEach((p, i) => {
+        const g = run ? sm(t, 29.4 + 0.16 * i, 30.3 + 0.16 * i) : 1, a = P(p);
+        vis('m' + i, own ? 0 : run ? sm(t, 26.2 + 0.2 * i, 26.6 + 0.2 * i) : 1);
+        $('m' + i).setAttribute('transform', `translate(${mix(a[0], 840, g).toFixed(1)} ${mix(a[1], 480, g).toFixed(1)}) scale(${mix(1, 60 / 38, g).toFixed(3)})`);
+        const b = P(F[i]); go('c' + i, b[0], b[1]); vis('c' + i, free ? 1 : 0); $('c' + i).setAttribute('tabindex', free ? 0 : -1);
+      });
+      const I = c.inn.length, B = c.fence.length, all = I + B / 2 - 1;
+      vis('one', own || (run && t < 30.6) ? (m === 'build' ? 0 : own ? 1 : 0) : 1); txt('one', '1');
+      txt('eq', run ? (t < 34.1 ? '' : t < 36.6 ? '11 + 4 − 1' : '11 + 4 − 1 = 14 m²') : m === 'build' ? '' : `${I} + ${B} ÷ 2 − 1 = ${num(all, 1)} m²`);
+      txt('n1', run ? (t > 10.6 ? '11 inside' : '') : m === 'build' ? '' : `${I} inside`);
+      txt('n2', run ? (t > 22.6 ? '8 ÷ 2 = 4' : '') : m === 'build' ? '' : `${B} on the fence`);
+      txt('n3', free ? `size: ${num(c.area, 1)} m²` : '');                       // measured from the corners, not from the dots
+    },
+  };
+  const put = (i, x, y) => {
+    const p = [Math.min(5, Math.max(0, Math.round((x - 110) / U))), Math.min(4, Math.max(0, Math.round((600 - y) / U)))];
+    const f = F.map((v, j) => (j === i ? p : v)); if (simple(f)) F = f;
+  };
+  drags(() => F.map(P), put); [0, 1, 2, 3, 4].forEach((i) => arrows('c' + i, i, U, (j) => P(F[j]), put));
+  SchematicPlay.mount(cfg);
+})();
+</script>
+</body>
+</html>

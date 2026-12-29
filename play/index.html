@@ -53,7 +53,7 @@
   .jmap .soon .dot { fill: #D8D4E8; } .jmap .soon text { fill: #55556E; } .jmap .done .dot { fill: #58C850; } .jmap .goal .dot { fill: var(--sun); } .jmap .goal text { fill: var(--night); }
   .jmap .pulse { fill: none; stroke: var(--night); stroke-width: .05px; animation: pulse 1.2s ease-in-out infinite alternate; } @keyframes pulse { to { transform: scale(1.18); } }
   @media (prefers-reduced-motion: reduce) { .jmap .pulse { animation: none; } }
-  .jmap .way { fill: none; stroke: var(--sun); stroke-width: .13px; stroke-linejoin: round; stroke-linecap: round; } .jmap.park .way { stroke-width: .1px; } .jmap.town .way { stroke-width: .22px; }
+  .jmap .way { fill: none; stroke: var(--sun); stroke-width: .13px; stroke-linejoin: round; stroke-linecap: round; } .jmap.park .way, .jmap.village .way { stroke-width: .1px; } .jmap.town .way { stroke-width: .22px; }
   .jmap [id$="-me"] path { fill: #2C68D8; stroke: var(--white); stroke-width: .05px; stroke-linejoin: round; }
   .jmap.mini .up { rotate: var(--turn, 0deg); }
   .map #panel { width: min(520px, 100%); max-height: calc(100% - 50px); overflow: auto; padding: 12px; box-sizing: border-box; display: flex; flex-direction: column; gap: 10px; }

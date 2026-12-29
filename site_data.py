@@ -27,6 +27,9 @@ CATEGORY = {
     "tiles-no-gaps": "geometry",
     "biggest-field": "geometry",
     "pole-in-box": "geometry",
+    "fair-well": "geometry",
+    "fetch-water": "geometry",
+    "count-dots": "geometry",
 }
 
 # YouTube publish time (GMT+6, the channel's Studio time): "<video ID>": "YYYY-MM-DDTHH:MM".
@@ -37,4 +40,7 @@ RELEASES = {
     "caxQph0FUDY": "2026-12-29T01:13",   # tiles-no-gaps
     "qJKsDqikMtg": "2026-12-29T01:15",   # biggest-field
     "HFZQpElUgpE": "2026-12-29T01:17",   # pole-in-box
+    "mE-fMkPSbSI": "2026-12-29T19:42",   # fair-well
+    "OFQ2YWU19Q8": "2026-12-29T19:42",   # fetch-water
+    "rUy1uyNWCcE": "2026-12-29T19:42",   # count-dots
 }

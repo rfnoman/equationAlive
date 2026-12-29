@@ -8,6 +8,9 @@ DESC = {
     "tiles-no-gaps": "Why do hexagons fit together and pentagons don't? Fit the tiles round one point, press Run, then try any shape from 3 to 12 sides.",
     "biggest-field": "Same 20 metres of fence: which rectangle is biggest? Build it tile by tile, press Run and watch why the square always wins.",
     "pole-in-box": "Will a 13 metre pole fit in a 12 metre truck? Build the box, press Run and watch the Pythagorean theorem work in 3D.",
+    "fair-well": "Where is a place equally far from three houses? Cross two fair lines, press Run, then drag the houses and watch the well follow.",
+    "fetch-water": "To the river, then home: where should Tim stop? Build the mirror house, press Run, then drag the stop and try to beat 100 metres.",
+    "count-dots": "How big is a field with crooked sides? Count its dots, press Run, then drag the corners: Pick's theorem works every time.",
 }
 
 LONG = {

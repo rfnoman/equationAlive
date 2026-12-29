@@ -1,0 +1,294 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<!--seo-->
+<title>The Circle Through Three Points: Animated, Step by Step | Equation Alive</title>
+<meta name="description" content="Where is a place equally far from three houses? Cross two fair lines, press Run, then drag the houses and watch the well follow.">
+<link rel="canonical" href="https://equationalive.com/fair-well/">
+<meta name="robots" content="max-image-preview:large, max-video-preview:-1">
+<link rel="icon" href="../assets/logo.png">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Equation Alive">
+<meta property="og:title" content="The Circle Through Three Points: build it, run it, watch it">
+<meta property="og:description" content="Where is a place equally far from three houses? Cross two fair lines, press Run, then drag the houses and watch the well follow.">
+<meta property="og:url" content="https://equationalive.com/fair-well/">
+<meta property="og:image" content="https://equationalive.com/fair-well/og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "WebPage",
+   "@id": "https://equationalive.com/fair-well/",
+   "url": "https://equationalive.com/fair-well/",
+   "name": "The Circle Through Three Points: Animated, Step by Step | Equation Alive",
+   "description": "Where is a place equally far from three houses? Cross two fair lines, press Run, then drag the houses and watch the well follow.",
+   "inLanguage": "en",
+   "primaryImageOfPage": "https://equationalive.com/fair-well/og.jpg",
+   "isPartOf": {
+    "@type": "WebSite",
+    "name": "Equation Alive",
+    "url": "https://equationalive.com/"
+   },
+   "breadcrumb": {
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+     {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "Equations",
+      "item": "https://equationalive.com/"
+     },
+     {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "The Circle Through Three Points",
+      "item": "https://equationalive.com/fair-well/"
+     }
+    ]
+   }
+  },
+  {
+   "@type": "LearningResource",
+   "name": "The Circle Through Three Points",
+   "description": "Every place on the line straight across the middle of two houses is equally far from both. Two of these lines cross at one place, and it is equally far from all three houses. It is the centre of the circle through them.",
+   "url": "https://equationalive.com/fair-well/",
+   "learningResourceType": "Interactive animation",
+   "educationalLevel": "Beginner",
+   "isAccessibleForFree": true,
+   "publisher": {
+    "@type": "Organization",
+    "name": "Equation Alive",
+    "url": "https://equationalive.com/",
+    "logo": "https://equationalive.com/assets/logo.png",
+    "sameAs": [
+     "https://www.youtube.com/@EquationAlive"
+    ]
+   }
+  },
+  {
+   "@type": "VideoObject",
+   "name": "Where Should the Well Go?",
+   "description": "Every place on the line straight across the middle of two houses is equally far from both. Two of these lines cross at one place, and it is equally far from all three houses. It is the centre of the circle through them.",
+   "thumbnailUrl": [
+    "https://equationalive.com/fair-well/poster.jpg",
+    "https://equationalive.com/fair-well/og.jpg"
+   ],
+   "uploadDate": "2026-12-29T19:42:00+06:00",
+   "duration": "PT51S",
+   "embedUrl": "https://www.youtube.com/embed/mE-fMkPSbSI",
+   "contentUrl": "https://www.youtube.com/shorts/mE-fMkPSbSI",
+   "publisher": {
+    "@type": "Organization",
+    "name": "Equation Alive",
+    "url": "https://equationalive.com/",
+    "logo": "https://equationalive.com/assets/logo.png",
+    "sameAs": [
+     "https://www.youtube.com/@EquationAlive"
+    ]
+   }
+  }
+ ]
+}
+</script>
+<!--/seo-->
+<link rel="stylesheet" href="../assets/style.css?v=6c968727">
+<link rel="stylesheet" href="../assets/home.css?v=68edd1a8">
+<link rel="stylesheet" href="../assets/game.css?v=f666d99a">
+</head>
+<body>
+<!--nav--><nav class="bar" aria-label="Site"><a class="me" href="../"><img src="../assets/logo.png" alt="" width="40" height="40"><span>Equation Alive</span></a><a class="lnk" href="../#how">How to play</a><a class="lnk" href="../#places">Places</a><a class="lnk" href="https://www.youtube.com/@EquationAlive" target="_blank" rel="noopener">YouTube</a><a class="px-btn small" href="../play/#go"><i aria-hidden="true"></i>Play</a></nav><!--/nav-->
+<header>
+  <h1 class="halo">Where Should the Well Go?</h1>
+  <p class="halo">Build it. Run it. Watch it prove itself.</p>
+</header>
+
+<main>
+  <section class="bench">
+    <svg id="bench" viewBox="0 0 1000 1100" aria-label="Where Should the Well Go? Drag the pieces into place">
+      <g id="tray">
+        <rect class="tray-box" x="20" y="690" width="960" height="390" rx="14"/>
+        <text class="tray-text" x="44" y="726">PIECES</text>
+      </g>
+      <g id="context">
+        <g data-f="circle"><circle id="ring" class="ctx" cx="500" cy="350" r="215" style="stroke-width:3;stroke-dasharray:10 8"/></g>
+        <g data-f="line"><polygon id="d1" class="solid fill"/></g>
+        <g data-f="line"><polygon id="d2" class="solid fill"/></g>
+        <g data-f="walk"><polygon id="w0" class="solid fill"/></g>
+        <g data-f="walk"><polygon id="w1" class="solid fill"/></g>
+        <g data-f="walk"><polygon id="w2" class="solid fill"/></g>
+      </g>
+      <g id="ghosts"></g>
+      <g id="parts">
+        <g id="L1" data-f="line"><polygon class="solid fill" points="39.65,165.37 -48.35,-163.04 -39.65,-165.37 48.35,163.04"/></g>
+        <g id="L2" data-f="line"><polygon class="solid fill" points="-144.97,-88.90 149.47,81.10 144.97,88.90 -149.47,-81.10"/></g>
+        <g id="W0" data-f="walk"><polygon class="solid fill" points="102.86,24.23 -104.94,-12.41 -102.86,-24.23 104.94,12.41"/></g>
+        <g id="W1" data-f="walk"><polygon class="solid fill" points="-84.67,63.22 76.96,-72.41 84.67,-63.22 -76.96,72.41"/></g>
+        <g id="W2" data-f="walk"><polygon class="solid fill" points="24.23,-102.86 -12.41,104.94 -24.23,102.86 12.41,-104.94"/></g>
+        <g id="Well" data-f="well"><circle class="solid fill" r="20"/></g>
+      </g>
+      <g id="over">
+        <g data-f="well"><circle id="dw" class="solid fill" r="20"/></g>
+        <g id="fold" data-f="fold"><g class="fill"><rect class="solid fill" x="-26" y="-8" width="52" height="34"/><polygon class="solid fill" points="-34,-8 0,-36 34,-8"/><rect class="solid fill" x="-7" y="6" width="14" height="20" style="fill:#fff"/></g></g>
+        <g id="h0" role="button" tabindex="-1" aria-label="House A: drag it" style="cursor:grab;touch-action:none"><circle r="42" fill="transparent"/><rect class="solid" x="-26" y="-8" width="52" height="34"/><polygon class="solid" points="-34,-8 0,-36 34,-8"/><rect class="solid" x="-7" y="6" width="14" height="20" style="fill:#fff"/><text class="mx" x="0" y="-46" id="n0">A</text></g>
+        <g id="h1" role="button" tabindex="-1" aria-label="House B: drag it" style="cursor:grab;touch-action:none"><circle r="42" fill="transparent"/><rect class="solid" x="-26" y="-8" width="52" height="34"/><polygon class="solid" points="-34,-8 0,-36 34,-8"/><rect class="solid" x="-7" y="6" width="14" height="20" style="fill:#fff"/><text class="mx" x="0" y="-46" id="n1">B</text></g>
+        <g id="h2" role="button" tabindex="-1" aria-label="House C: drag it" style="cursor:grab;touch-action:none"><circle r="42" fill="transparent"/><rect class="solid" x="-26" y="-8" width="52" height="34"/><polygon class="solid" points="-34,-8 0,-36 34,-8"/><rect class="solid" x="-7" y="6" width="14" height="20" style="fill:#fff"/><text class="mx" x="0" y="-46" id="n2">C</text></g>
+        <text id="q" class="mx big" x="500" y="368">?</text>
+        <text id="eq" class="mx big" x="500" y="92" style="font-size:40px"></text>
+      </g>
+    </svg>
+
+    <div class="panel">
+      <div id="label" class="label"></div>
+      <div id="caption" class="caption"></div>
+      <div id="hint" class="hint"></div>
+      <div class="controls">
+        <button id="run" class="primary" disabled>Run</button>
+        <button id="help">Build it for me</button>
+      </div>
+    </div>
+  </section>
+
+  <aside class="side">
+    <div id="video" class="video"><div id="player"></div></div>
+    <a class="yt-link" href="https://www.youtube.com/shorts/mE-fMkPSbSI" target="_blank" rel="noopener">Watch on YouTube: Where Should the Well Go?</a>
+    <ol id="steps" class="steps"></ol>
+  </aside>
+</main>
+
+<!--explain--><section class="explain" data-name="Where Should the Well Go?" data-duration="PT51S">
+  <h2>The Circle Through Three Points, step by step</h2>
+  <p class="summary">Every place on the line straight across the middle of two houses is equally far from both. Two of these lines cross at one place, and it is equally far from all three houses. It is the centre of the circle through them.</p>
+  <ol>
+    <li><b>The puzzle</b> Tim is digging a well for three houses. Where is it equally far from all of them?</li>
+    <li><b>Two houses</b> Start with two houses. Halfway between them is fair.</li>
+    <li><b>Fair line</b> Every place on this line is fair too, straight across the middle.</li>
+    <li><b>Fold</b> Fold along the line, and one house lands on the other. So both walks are equally long.</li>
+    <li><b>Third house</b> Now take the third house and its neighbour. They have a fair line too.</li>
+    <li><b>All three</b> Where the two lines cross, all three walks are the same!</li>
+    <li><b>Circle</b> So one circle goes through all three houses, and the well is its centre.</li>
+    <li><b>The answer</b> Every house walks 50 metres. That’s how you find the fair place for a well!</li>
+  </ol>
+  <p>Build it above, press Run, and the drawing moves with the narrated video: <a href="https://www.youtube.com/shorts/mE-fMkPSbSI" target="_blank" rel="noopener">Where Should the Well Go?</a>.</p>
+</section><!--/explain-->
+
+<script src="../assets/engine.js?v=c72d0005"></script>
+<script>
+(function () {
+  const svg = document.getElementById('bench');
+  const $ = (id) => document.getElementById(id);
+  const sm = (t, a, b) => { const x = Math.min(1, Math.max(0, (t - a) / (b - a))); return x * x * (3 - 2 * x); };
+  const mix = (a, b, k) => a + (b - a) * k;
+  const vis = (id, o) => { const e = $(id); e.style.opacity = o; e.style.visibility = o > 0.01 ? '' : 'hidden'; };
+  const txt = (id, s) => { const e = $(id); if (e.textContent !== s) e.textContent = s; };
+  const pts = (list) => list.map((p) => p[0].toFixed(1) + ',' + p[1].toFixed(1)).join(' ');
+  // a straight bar from (x1, y1) to (x2, y2), w wide
+  const bar = (x1, y1, x2, y2, w) => {
+    const l = Math.hypot(x2 - x1, y2 - y1) || 1, nx = -(y2 - y1) / l * w / 2, ny = (x2 - x1) / l * w / 2;
+    return pts([[x1 + nx, y1 + ny], [x2 + nx, y2 + ny], [x2 - nx, y2 - ny], [x1 - nx, y1 - ny]]);
+  };
+  const setP = (id, s) => $(id).setAttribute('points', s);
+  const num = (v, d = 2) => String(+v.toFixed(d));
+
+
+  // things the visitor can drag once everything is built
+  let mode = 'build', held = null, moved = false;
+  function drags(list, move) {
+    const free = () => mode === 'ready' || mode === 'done';
+    svg.addEventListener('pointerdown', (e) => {
+      if (!free()) return;
+      const q = cfg.svgPoint(e); let best = 42; held = null;
+      list().forEach((p, i) => { const d = Math.hypot(p[0] - q.x, p[1] - q.y); if (d < best) { best = d; held = i; } });
+      if (held !== null) { svg.setPointerCapture?.(e.pointerId); e.preventDefault(); }
+    });
+    svg.addEventListener('pointermove', (e) => { if (held !== null && free()) { const q = cfg.svgPoint(e); move(held, q.x, q.y); moved = true; } });
+    const drop = () => { held = null; };
+    svg.addEventListener('pointerup', drop); svg.addEventListener('pointercancel', drop);
+  }
+  const arrows = (id, i, step, at, move) => $(id).addEventListener('keydown', (e) => {
+    const d = { ArrowRight: [1, 0], ArrowLeft: [-1, 0], ArrowUp: [0, -1], ArrowDown: [0, 1] }[e.key];
+    if (d && (mode === 'ready' || mode === 'done')) { e.preventDefault(); const p = at(i); move(i, p[0] + d[0] * step, p[1] + d[1] * step); moved = true; }
+  });
+  const seg = (id, a, b, w) => setP(id, bar(a[0], a[1], b[0], b[1], w));
+  const go = (id, x, y) => $(id).setAttribute('transform', `translate(${x.toFixed(1)} ${y.toFixed(1)})`);
+  const path = (keys, t) => { for (let i = 1; i < keys.length; i++) if (t <= keys[i][0]) return mix(keys[i - 1][1], keys[i][1], sm(t, keys[i - 1][0], keys[i][0])); return keys[keys.length - 1][1]; };
+
+  const O = [500, 350], R = 215, M = 4.3;                                    // 4.3 px on the map = 1 metre
+  const home0 = [[288.27, 312.67], [664.70, 211.80], [462.67, 561.73]], H = home0.map((p) => p.slice());
+  const dist = (a, b) => Math.hypot(a[0] - b[0], a[1] - b[1]), half = (a, b) => [(a[0] + b[0]) / 2, (a[1] + b[1]) / 2];
+  // the place that is equally far from three points: where two fair lines cross
+  function centre(a, b, c) {
+    const d = 2 * (a[0] * (b[1] - c[1]) + b[0] * (c[1] - a[1]) + c[0] * (a[1] - b[1])); if (Math.abs(d) < 1) return null;
+    const s = (p) => p[0] * p[0] + p[1] * p[1];
+    return [(s(a) * (b[1] - c[1]) + s(b) * (c[1] - a[1]) + s(c) * (a[1] - b[1])) / d, (s(a) * (c[0] - b[0]) + s(b) * (a[0] - c[0]) + s(c) * (b[0] - a[0])) / d];
+  }
+  const along = (a, b, from, to) => { const m = half(a, b), l = dist(a, b) || 1, u = [-(b[1] - a[1]) / l, (b[0] - a[0]) / l]; return [[m[0] + u[0] * from, m[1] + u[1] * from], [m[0] + u[0] * to, m[1] + u[1] * to]]; };
+
+  const cfg = {
+    svg,
+    builtViewBox: '0 40 1000 620',
+    video: { id: 'mE-fMkPSbSI', start: 0.3, end: 48.5, poster: 'poster.jpg' },
+    parts: [
+      { id: 'L1', name: 'Fair line of A and B', start: [110, 895], hint: 'Every place on this line is equally far from house A and house B. It goes straight across the middle.' },
+      { id: 'L2', name: 'Fair line of B and C', start: [330, 895], hint: 'Every place on this line is equally far from house B and house C.' },
+      { id: 'Well', name: 'The well', start: [505, 800], hint: 'The well goes where the two fair lines cross. There, all three houses are equally far away.' },
+      { id: 'W0', name: 'Walk to house A', start: [650, 800], hint: 'From the well to house A: 50 metres.' },
+      { id: 'W1', name: 'Walk to house B', start: [640, 950], hint: 'From the well to house B: 50 metres, too.' },
+      { id: 'W2', name: 'Walk to house C', start: [860, 900], hint: 'From the well to house C: 50 metres again. All three walks are the same!' },
+    ],
+    slots: { l1: { x: 493.53, y: 325.85, accepts: ['L1'] }, l2: { x: 521.65, y: 362.50, accepts: ['L2'] }, well: { x: 500, y: 350, accepts: ['Well'] },
+      w0: { x: 394.13, y: 331.33, accepts: ['W0'] }, w1: { x: 582.35, y: 280.90, accepts: ['W1'] }, w2: { x: 481.33, y: 455.87, accepts: ['W2'] } },
+    steps: [
+      { t: 0.3, name: 'Three houses', label: 'The puzzle', caption: 'Tim is digging a well for three houses.', focus: {} },
+      { t: 4.3, name: 'Equally far', label: 'The puzzle', caption: 'Where is it equally far from all of them?', focus: {} },
+      { t: 7.2, name: 'Two houses', label: 'Two houses', caption: 'Start with two houses.', focus: {} },
+      { t: 10.2, name: 'Halfway', label: 'Two houses', caption: 'Halfway between them is fair.', focus: { well: 'red' } },
+      { t: 12.8, name: 'The fair line', label: 'Fair line', caption: 'Every place on this line is fair too, straight across the middle.', focus: { well: 'red', line: 'gold' } },
+      { t: 16.9, name: 'Fold it', label: 'Fold', caption: 'Fold along the line, and one house lands on the other.', focus: { well: 'red', line: 'gold', fold: 'green' } },
+      { t: 21.7, name: 'Equally long', label: 'Fold', caption: 'So both walks are equally long.', focus: { well: 'red', line: 'gold', walk: 'green' } },
+      { t: 24.8, name: 'The third house', label: 'Third house', caption: 'Now take the third house and its neighbour.', focus: { well: 'red', line: 'gold' } },
+      { t: 28.4, name: 'Another fair line', label: 'Third house', caption: 'They have a fair line too.', focus: { well: 'red', line: 'gold' } },
+      { t: 30.5, name: 'They cross', label: 'All three', caption: 'Where the two lines cross, all three walks are the same!', focus: { well: 'red', line: 'gold', walk: 'green' } },
+      { t: 36.2, name: 'One circle', label: 'Circle', caption: 'So one circle goes through all three houses,', focus: { well: 'red', line: 'gold', walk: 'green' } },
+      { t: 38.8, name: 'Its centre', label: 'Circle', caption: 'and the well is its centre.', focus: { well: 'red', line: 'gold', walk: 'green' } },
+      { t: 41.5, name: '50 metres', label: 'The answer', caption: 'Every house walks 50 metres.', focus: { well: 'red', walk: 'green' } },
+      { t: 45.2, name: 'The fair place', label: 'The answer', caption: 'That’s how you find the fair place for a well!', focus: { well: 'red', walk: 'green' } },
+    ],
+    outro: { label: 'Your turn', caption: 'Drag a house to a new place. The well moves, and all three walks stay equally long.' },
+
+    animate(t, dt, m) {
+      mode = m; if (m === 'build') moved = false;
+      const run = m === 'running', free = m === 'ready' || m === 'done';
+      if (run || m === 'build') home0.forEach((p, i) => { H[i] = p.slice(); });
+      const own = m === 'build' || (m === 'ready' && !moved);                // the visitor's own pieces are still there
+      const on = (a, b = 0.5) => (run ? sm(t, a, a + b) : own ? 0 : 1);
+      ['L1', 'L2', 'W0', 'W1', 'W2', 'Well'].forEach((id) => vis(id, own ? 1 : 0));
+      H.forEach((p, i) => { go('h' + i, p[0], p[1]); $('h' + i).setAttribute('tabindex', free ? 0 : -1); });
+      const c = centre(...H), at = (s) => { const [p] = along(H[0], H[1], s, 0); return p; }, s1 = c ? dist(c, half(H[0], H[1])) * Math.sign((c[0] - half(H[0], H[1])[0]) * -(H[1][1] - H[0][1]) + (c[1] - half(H[0], H[1])[1]) * (H[1][0] - H[0][0])) : 0;
+      let w = run ? at(path([[12.8, 0], [14.0, s1 + 120], [16.2, 45], [30.4, 45], [31.6, s1]], t)) : c;
+      const inside = c && c[0] > 20 && c[0] < 980 && c[1] > 110 && c[1] < 640, ok = run || inside;
+      vis('d1', on(12.8) * (ok ? 1 : 0)); vis('d2', on(28.3) * (ok ? 1 : 0));
+      if (!own) { seg('d1', ...along(H[0], H[1], -145, 290), 9); seg('d2', ...along(H[1], H[2], -190, 290), 9); }
+      if (!own && w) H.forEach((p, i) => seg('w' + i, w, p, 12));
+      vis('w0', on(10.4) * (ok ? 1 : 0)); vis('w1', on(10.4) * (ok ? 1 : 0)); vis('w2', on(31.8) * (ok ? 1 : 0));
+      vis('dw', on(10.1) * (ok ? 1 : 0)); if (w) go('dw', w[0], w[1]);
+      vis('ring', (run ? sm(t, 36.2, 37.4) : 1) * (ok ? 1 : 0)); if (c) { $('ring').setAttribute('cx', run || !own ? c[0] : 500); $('ring').setAttribute('cy', run || !own ? c[1] : 350); $('ring').setAttribute('r', dist(c, H[0])); }
+      const k = run ? sm(t, 17.4, 20.2) : 0, f = half(H[0], H[1]), q = Math.cos(Math.PI * k);
+      vis('fold', run ? sm(t, 16.9, 17.3) * (1 - sm(t, 21.4, 21.8)) : 0); go('fold', f[0] + (H[0][0] - f[0]) * q, f[1] + (H[0][1] - f[1]) * q);
+      vis('q', run ? sm(t, 5.2, 5.6) * (1 - sm(t, 7.2, 7.5)) : 0);
+      const r = c ? dist(c, H[0]) / M : 0;
+      txt('eq', run ? (t < 31.8 ? '' : t < 41.5 ? 'PA = PB = PC' : 'PA = PB = PC = 50 m') : own ? '' : !c ? 'Three houses in one row: no fair place' : !inside ? 'The fair place is off the map' : `PA = PB = PC ${Math.abs(r - Math.round(r)) < 0.005 ? '=' : '≈'} ${num(r, 1)} m`);
+    },
+  };
+  const put = (i, x, y) => { H[i] = [Math.min(950, Math.max(50, x)), Math.min(620, Math.max(170, y))]; };
+  drags(() => H, put); [0, 1, 2].forEach((i) => arrows('h' + i, i, 12, (j) => H[j], put));
+  SchematicPlay.mount(cfg);
+})();
+</script>
+</body>
+</html>
