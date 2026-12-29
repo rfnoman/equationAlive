@@ -33,6 +33,8 @@
   /* HUD */
   #hud { position: fixed; right: 14px; top: calc(12px + env(safe-area-inset-top)); display: flex; gap: 10px; }
   #hud .btn { font-size: 16px; padding: 10px 14px; box-shadow: 0 4px 0 var(--night); }
+  #sndbtn svg { display: block; width: 28px; height: 20px; fill: var(--night); shape-rendering: crispEdges; }
+  #sndbtn[aria-pressed="true"] .off, #sndbtn[aria-pressed="false"] .wav { display: none; } #sndbtn[aria-pressed="false"] { background: #E4E4F0; }
   #starbtn { background: var(--night); color: var(--sun); }
   #hud { flex-direction: column; align-items: flex-end; }
   #hud #mapbtn { position: relative; width: 124px; height: 124px; padding: 0; overflow: hidden; background: var(--sky); }
@@ -131,7 +133,7 @@
 <canvas id="world" tabindex="-1"></canvas>
 <div id="labels"></div>
 <button id="guide" title="Open the map"><svg viewBox="-20 -20 40 40" aria-hidden="true"><path id="needle" d="M0 -17L14 13L0 6L-14 13Z" fill="#FCC83C" stroke="#14142B" stroke-width="4" stroke-linejoin="round"/></svg><span><span id="gname"></span><small id="ginfo"></small></span></button>
-<div id="hud"><button id="starbtn" class="btn" title="Tim's Notebook"></button><button id="mapbtn" class="btn" title="Map"><div id="mini"></div><span>Map</span></button></div>
+<div id="hud"><button id="starbtn" class="btn" title="Tim's Notebook"></button><button id="mapbtn" class="btn" title="Map"><div id="mini"></div><span>Map</span></button><button id="sndbtn" class="btn" aria-label="Sound"><svg viewBox="0 0 14 10" aria-hidden="true"><path d="M0 3h2v4H0zM2 2h1v6H2zM3 1h1v8H3zM4 0h2v10H4z"/><path class="wav" d="M8 3h1v4H8zM10 1h1v2h1v4h-1v2h-1V7h1V3h-1z"/><path class="off" d="M8 2h1v1h1v1h1V3h1V2h1v1h-1v1h-1v2h1v1h1v1h-1V7h-1V6h-1v1H9v1H8V7h1V6h1V4H9V3H8z"/></svg></button></div>
 <div id="toast" class="ink" role="status"></div>
 <div id="result" class="ink" role="status"></div>
 <div id="hint" class="ink"></div>
