@@ -1,0 +1,337 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<!--seo-->
+<title>What Pi Is: One Turn of a Wheel: Animated, Step by Step | Equation Alive</title>
+<meta name="description" content="A wheel is 1 metre tall. How far does it roll in one turn? Lay out its edge, press Run, then roll the wheel yourself and meet pi.">
+<link rel="canonical" href="https://equationalive.com/one-turn/">
+<meta name="robots" content="max-image-preview:large, max-video-preview:-1">
+<link rel="icon" href="../assets/logo.png">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Equation Alive">
+<meta property="og:title" content="What Pi Is: One Turn of a Wheel: build it, run it, watch it">
+<meta property="og:description" content="A wheel is 1 metre tall. How far does it roll in one turn? Lay out its edge, press Run, then roll the wheel yourself and meet pi.">
+<meta property="og:url" content="https://equationalive.com/one-turn/">
+<meta property="og:image" content="https://equationalive.com/one-turn/og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "WebPage",
+   "@id": "https://equationalive.com/one-turn/",
+   "url": "https://equationalive.com/one-turn/",
+   "name": "What Pi Is: One Turn of a Wheel: Animated, Step by Step | Equation Alive",
+   "description": "A wheel is 1 metre tall. How far does it roll in one turn? Lay out its edge, press Run, then roll the wheel yourself and meet pi.",
+   "inLanguage": "en",
+   "primaryImageOfPage": "https://equationalive.com/one-turn/og.jpg",
+   "isPartOf": {
+    "@type": "WebSite",
+    "name": "Equation Alive",
+    "url": "https://equationalive.com/"
+   },
+   "breadcrumb": {
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+     {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "Equations",
+      "item": "https://equationalive.com/"
+     },
+     {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "What Pi Is: One Turn of a Wheel",
+      "item": "https://equationalive.com/one-turn/"
+     }
+    ]
+   }
+  },
+  {
+   "@type": "LearningResource",
+   "name": "What Pi Is: One Turn of a Wheel",
+   "description": "In one turn, the whole edge of a wheel touches the ground once, so one turn is as long as the edge. Six steps of half a wheel fit inside and a square four wheels long fits outside, so the edge is between 3 and 4 wheels long. Measured, it is about 3.14: the number pi.",
+   "url": "https://equationalive.com/one-turn/",
+   "learningResourceType": "Interactive animation",
+   "educationalLevel": "Beginner",
+   "isAccessibleForFree": true,
+   "publisher": {
+    "@type": "Organization",
+    "name": "Equation Alive",
+    "url": "https://equationalive.com/",
+    "logo": "https://equationalive.com/assets/logo.png",
+    "sameAs": [
+     "https://www.youtube.com/@EquationAlive"
+    ]
+   }
+  },
+  {
+   "@type": "VideoObject",
+   "name": "How Far Does One Turn Go?",
+   "description": "In one turn, the whole edge of a wheel touches the ground once, so one turn is as long as the edge. Six steps of half a wheel fit inside and a square four wheels long fits outside, so the edge is between 3 and 4 wheels long. Measured, it is about 3.14: the number pi.",
+   "thumbnailUrl": [
+    "https://equationalive.com/one-turn/poster.jpg",
+    "https://equationalive.com/one-turn/og.jpg"
+   ],
+   "uploadDate": "2026-12-30T10:51:00+06:00",
+   "duration": "PT56S",
+   "embedUrl": "https://www.youtube.com/embed/rvzMNvfGgZg",
+   "contentUrl": "https://www.youtube.com/shorts/rvzMNvfGgZg",
+   "publisher": {
+    "@type": "Organization",
+    "name": "Equation Alive",
+    "url": "https://equationalive.com/",
+    "logo": "https://equationalive.com/assets/logo.png",
+    "sameAs": [
+     "https://www.youtube.com/@EquationAlive"
+    ]
+   }
+  }
+ ]
+}
+</script>
+<!--/seo-->
+<link rel="stylesheet" href="../assets/style.css?v=6c968727">
+<link rel="stylesheet" href="../assets/home.css?v=68edd1a8">
+<link rel="stylesheet" href="../assets/game.css?v=f666d99a">
+</head>
+<body>
+<!--nav--><nav class="bar" aria-label="Site"><a class="me" href="../"><img src="../assets/logo.png" alt="" width="40" height="40"><span>Equation Alive</span></a><a class="lnk" href="../#how">How to play</a><a class="lnk" href="../#places">Places</a><a class="lnk" href="https://www.youtube.com/@EquationAlive" target="_blank" rel="noopener">YouTube</a><a class="px-btn small" href="../play/#go"><i aria-hidden="true"></i>Play</a></nav><!--/nav-->
+<header>
+  <h1 class="halo">How Far Does One Turn Go?</h1>
+  <p class="halo">Build it. Run it. Watch it prove itself.</p>
+</header>
+
+<main>
+  <section class="bench">
+    <svg id="bench" viewBox="0 0 1000 1100" aria-label="How Far Does One Turn Go? Drag the pieces into place">
+      <g id="tray">
+        <rect class="tray-box" x="20" y="690" width="960" height="390" rx="14"/>
+        <text class="tray-text" x="44" y="726">PIECES</text>
+      </g>
+      <g id="context">
+        <g id="Y_ctx"></g>
+        <g id="Y_sq" data-f="sq"></g>
+        <g id="Y_wheel"></g>
+      </g>
+      <g id="ghosts"></g>
+      <g id="parts">
+        <g id="Wh" data-f="wheel"></g>
+        <g id="Hx" data-f="hex"></g>
+        <g id="Sq" data-f="sq"></g>
+        <g id="Ed" data-f="edge"></g>
+        <g id="Th" data-f="three"></g>
+        <g id="Bi" data-f="hex"></g>
+      </g>
+      <g id="over">
+        <g id="Y_edge" data-f="edge"></g>
+        <g id="Y_hex" data-f="hex"></g>
+        <g id="Y_three"></g>
+        <g id="Y_bit" data-f="hex"></g>
+        <g id="Y_mark" data-f="mark"></g>
+        <g id="Y_txt"></g>
+        <g id="h0" role="button" tabindex="-1" aria-label="The wheel: roll it" style="cursor:grab;touch-action:none;visibility:hidden"><circle r="42" fill="transparent"/><circle class="solid" r="14" style="fill:#fff;stroke-width:4"/></g>
+        <g id="h1" role="button" tabindex="-1" aria-label="Top of the wheel: change its size" style="cursor:grab;touch-action:none;visibility:hidden"><circle r="42" fill="transparent"/><circle class="solid" r="14" style="fill:#fff;stroke-width:4"/></g>
+      </g>
+    </svg>
+
+    <div class="panel">
+      <div id="label" class="label"></div>
+      <div id="caption" class="caption"></div>
+      <div id="hint" class="hint"></div>
+      <div class="controls">
+        <button id="run" class="primary" disabled>Run</button>
+        <button id="help">Build it for me</button>
+      </div>
+    </div>
+  </section>
+
+  <aside class="side">
+    <div id="video" class="video"><div id="player"></div></div>
+    <a class="yt-link" href="https://www.youtube.com/shorts/rvzMNvfGgZg" target="_blank" rel="noopener">Watch on YouTube: How Far Does One Turn Go?</a>
+    <ol id="steps" class="steps"></ol>
+  </aside>
+</main>
+
+<!--explain--><section class="explain" data-name="How Far Does One Turn Go?" data-duration="PT56S">
+  <h2>What Pi Is: One Turn of a Wheel, step by step</h2>
+  <p class="summary">In one turn, the whole edge of a wheel touches the ground once, so one turn is as long as the edge. Six steps of half a wheel fit inside and a square four wheels long fits outside, so the edge is between 3 and 4 wheels long. Measured, it is about 3.14: the number pi.</p>
+  <ol>
+    <li><b>The puzzle</b> Tim’s wheel is 1 metre tall. How far does it roll in one turn?</li>
+    <li><b>One turn</b> He puts a red mark on the edge. One turn later, the mark is down again.</li>
+    <li><b>The edge</b> The whole edge touched the ground once. So one turn is as long as the edge!</li>
+    <li><b>Inside</b> How long is that? Inside, 6 steps of half a wheel go around. That’s 3 wheels.</li>
+    <li><b>Outside</b> A square around it is 4 wheels long. So the edge is between 3 and 4.</li>
+    <li><b>Pi</b> Measure it, and it’s about 3.14. We call that number pi.</li>
+    <li><b>Any wheel</b> Twice as wide means twice as long, so pi works for every wheel.</li>
+    <li><b>The answer</b> One turn takes Tim 3 metres and 14 centimetres. That’s how far a wheel goes!</li>
+  </ol>
+  <p>Build it above, press Run, and the drawing moves with the narrated video: <a href="https://www.youtube.com/shorts/rvzMNvfGgZg" target="_blank" rel="noopener">How Far Does One Turn Go?</a>.</p>
+</section><!--/explain-->
+
+<script src="../assets/engine.js?v=c72d0005"></script>
+<script>
+(function () {
+  const svg = document.getElementById('bench');
+  const $ = (id) => document.getElementById(id);
+  const sm = (t, a, b) => { const x = Math.min(1, Math.max(0, (t - a) / (b - a))); return x * x * (3 - 2 * x); };
+  const mix = (a, b, k) => a + (b - a) * k;
+  const vis = (id, o) => { const e = $(id); e.style.opacity = o; e.style.visibility = o > 0.01 ? '' : 'hidden'; };
+  const txt = (id, s) => { const e = $(id); if (e.textContent !== s) e.textContent = s; };
+  const pts = (list) => list.map((p) => p[0].toFixed(1) + ',' + p[1].toFixed(1)).join(' ');
+  // a straight bar from (x1, y1) to (x2, y2), w wide
+  const bar = (x1, y1, x2, y2, w) => {
+    const l = Math.hypot(x2 - x1, y2 - y1) || 1, nx = -(y2 - y1) / l * w / 2, ny = (x2 - x1) / l * w / 2;
+    return pts([[x1 + nx, y1 + ny], [x2 + nx, y2 + ny], [x2 - nx, y2 - ny], [x1 - nx, y1 - ny]]);
+  };
+  const setP = (id, s) => $(id).setAttribute('points', s);
+  const num = (v, d = 2) => String(+v.toFixed(d));
+
+  // ---- small drawing kit: every layer <g id="Y_name"> is redrawn from the maths
+  const RAD = Math.PI / 180, dist = (a, b) => Math.hypot(a[0] - b[0], a[1] - b[1]), lerp = (a, b, k) => a.map((v, i) => mix(v, b[i], k));
+  const clamp = (v, a, b) => Math.min(b, Math.max(a, v));
+  const poly = (list, c = 'solid fill', st = '') => `<polygon class="${c}" points="${pts(list)}"${st ? ` style="${st}"` : ''}/>`;
+  const line = (a, b, w = 10, c = 'solid fill', st = '') => `<polygon class="${c}" points="${bar(a[0], a[1], b[0], b[1], w)}"${st ? ` style="${st}"` : ''}/>`;
+  const dot = (p, r = 17, c = 'solid fill', st = '') => `<circle class="${c}" cx="${p[0].toFixed(1)}" cy="${p[1].toFixed(1)}" r="${r}"${st ? ` style="${st}"` : ''}/>`;
+  const trace = (list, c = 'ctx', st = '') => `<polyline class="${c}" points="${pts(list)}" style="fill:none;${st}"/>`;
+  const say = (x, y, s, st = '') => `<text class="mx" x="${x.toFixed(1)}" y="${y.toFixed(1)}"${st ? ` style="${st}"` : ''}>${s}</text>`;
+  const big = (x, y, s) => `<text class="mx big" x="${x}" y="${y}">${s}</text>`;
+  const op = (o, s) => (o < 0.01 ? '' : o > 0.99 ? s : `<g opacity="${o.toFixed(2)}">${s}</g>`);
+  const at = (x, y, s, r = 0) => `<g transform="translate(${x.toFixed(1)} ${y.toFixed(1)})${r ? ` rotate(${r.toFixed(1)})` : ''}">${s}</g>`;
+  // the corner at p between the directions to a and b
+  function corner(p, a, b, r = 46, c = 'solid fill') {
+    const u = Math.atan2(a[1] - p[1], a[0] - p[0]), w = Math.atan2(b[1] - p[1], b[0] - p[0]), d = Math.atan2(Math.sin(w - u), Math.cos(w - u));
+    const q = (x) => `${(p[0] + r * Math.cos(x)).toFixed(1)} ${(p[1] + r * Math.sin(x)).toFixed(1)}`;
+    return `<path class="${c}" d="M${p[0].toFixed(1)} ${p[1].toFixed(1)} L${q(u)} A${r} ${r} 0 0 ${d > 0 ? 1 : 0} ${q(u + d)} Z"/>`;
+  }
+  const angle = (p, a, b) => { const u = Math.atan2(a[1] - p[1], a[0] - p[0]), w = Math.atan2(b[1] - p[1], b[0] - p[0]); return Math.abs(Math.atan2(Math.sin(w - u), Math.cos(w - u))) / RAD; };
+  const inBisector = (p, a, b, r) => { const u = lerp([0, 0], [(a[0] - p[0]) / dist(a, p) + (b[0] - p[0]) / dist(b, p), (a[1] - p[1]) / dist(a, p) + (b[1] - p[1]) / dist(b, p)], 1), l = Math.hypot(...u) || 1; return [p[0] + u[0] / l * r, p[1] + u[1] / l * r]; };
+  const path = (keys, t) => { if (t <= keys[0][0]) return keys[0][1]; for (let i = 1; i < keys.length; i++) if (t <= keys[i][0]) return mix(keys[i - 1][1], keys[i][1], sm(t, keys[i - 1][0], keys[i][0])); return keys[keys.length - 1][1]; };
+
+  // ---- the frame of every page: own = the visitor's pieces are still there, free = the visitor can drag the handles
+  let mode = 'build', moved = false, held = null, T = 0;
+  const drawn = {}, fade = (a, d = 0.5) => sm(T, a, a + d), during = (a, b, d = 0.4) => sm(T, a, a + d) * (1 - sm(T, b - 0.3, b));
+  const isFree = () => mode === 'ready' || mode === 'done';
+  function play(t, dt, m) {
+    mode = m; T = t; if (m === 'build') moved = false;
+    const run = m === 'running', own = m === 'build' || (m === 'ready' && !moved);
+    if (run || m === 'build') reset();
+    cfg.parts.forEach((p) => vis(p.id, own ? 1 : 0));
+    const out = scene({ run, own, free: isFree(), t });
+    svg.querySelectorAll('[id^="Y_"]').forEach((g) => { const s = out[g.id.slice(2)] || ''; if (drawn[g.id] !== s) { g.innerHTML = s; drawn[g.id] = s; } });
+    if (isFree()) svg.querySelectorAll('[data-f]').forEach((g) => { const c = cfg.colours[g.dataset.f]; if (c) g.classList.add('f-' + c); });
+    handles().forEach((p, i) => { const h = $('h' + i); h.setAttribute('transform', `translate(${p[0].toFixed(1)} ${p[1].toFixed(1)})`); h.style.visibility = isFree() ? '' : 'hidden'; h.setAttribute('tabindex', isFree() ? 0 : -1); });
+  }
+  function start() {
+    Object.entries(shapes()).forEach(([id, s]) => { $(id).innerHTML = s; });
+    const n = handles().length;
+    svg.addEventListener('pointerdown', (e) => {
+      if (!isFree()) return;
+      const q = cfg.svgPoint(e); let best = 46; held = null;
+      handles().forEach((p, i) => { const d = dist(p, [q.x, q.y]); if (d < best) { best = d; held = i; } });
+      if (held !== null) { svg.setPointerCapture?.(e.pointerId); e.preventDefault(); }
+    });
+    svg.addEventListener('pointermove', (e) => { if (held !== null && isFree()) { const q = cfg.svgPoint(e); move(held, q.x, q.y); moved = true; } });
+    const drop = () => { held = null; }; svg.addEventListener('pointerup', drop); svg.addEventListener('pointercancel', drop);
+    for (let i = 0; i < n; i++) $('h' + i).addEventListener('keydown', (e) => {
+      const d = { ArrowRight: [1, 0], ArrowLeft: [-1, 0], ArrowUp: [0, -1], ArrowDown: [0, 1] }[e.key];
+      if (d && isFree()) { e.preventDefault(); const p = handles()[i], s = typeof STEP === 'number' ? STEP : 10; move(i, p[0] + d[0] * s, p[1] + d[1] * s); moved = true; }
+    });
+  }
+
+  const C = [0.3, 3.8, 6.5, 9.7, 12.9, 16.9, 20.9, 23.7, 27.1, 28.8, 32.3, 36.0, 40.6, 42.7, 44.9, 47.9, 53.0];                                  // when each caption starts in the video
+  const cfg = {
+    svg,
+    builtViewBox: '0 40 1000 620',
+    video: { id: 'rvzMNvfGgZg', start: 0.3, end: 54.8, poster: 'poster.jpg' },
+    parts: [
+      { id: 'Wh', name: 'The wheel', start: [170, 875], hint: 'The wheel is 1 metre tall.' },
+      { id: 'Hx', name: 'Six steps', start: [460, 875], hint: 'Six straight steps go around inside the wheel. Each is half a wheel long, so together they are 3 wheels.' },
+      { id: 'Sq', name: 'The square', start: [750, 875], hint: 'The square around the wheel has 4 sides, each one wheel long. That makes 4 wheels.' },
+      { id: 'Ed', name: 'The edge, laid straight', start: [430, 1020], hint: 'The whole edge of the wheel, laid out straight. One turn is exactly this long.' },
+      { id: 'Th', name: 'Three wheels', start: [430, 1055], hint: 'Three wheels side by side are almost as long as the edge.' },
+      { id: 'Bi', name: 'The last bit', start: [900, 1055], hint: 'A little bit is missing: about 0.14 of a wheel. So the edge is about 3.14 wheels long.' },
+    ],
+    slots: {
+      s0: { x: 500, y: 270, accepts: ['Wh'] },
+      s1: { x: 500, y: 270, accepts: ['Hx'] },
+      s2: { x: 500, y: 270, accepts: ['Sq'] },
+      s3: { x: 500, y: 500, accepts: ['Ed'] },
+      s4: { x: 483, y: 560, accepts: ['Th'] },
+      s5: { x: 860, y: 560, accepts: ['Bi'] },
+    },
+    steps: [
+      { t: 0.3, name: '1 metre tall', label: 'The puzzle', caption: 'Tim’s wheel is 1 metre tall.', focus: {} },
+      { t: 3.8, name: 'How far?', label: 'The puzzle', caption: 'How far does it roll in one turn?', focus: {} },
+      { t: 6.5, name: 'A red mark', label: 'One turn', caption: 'He puts a red mark on the edge.', focus: { mark: 'red' } },
+      { t: 9.7, name: 'One turn later', label: 'One turn', caption: 'One turn later, the mark is down again.', focus: { mark: 'red' } },
+      { t: 12.9, name: 'The whole edge', label: 'The edge', caption: 'The whole edge touched the ground once.', focus: { mark: 'red',  edge: 'gold' } },
+      { t: 16.9, name: 'Edge = turn', label: 'The edge', caption: 'So one turn is as long as the edge!', focus: { mark: 'red',  edge: 'gold' } },
+      { t: 20.9, name: 'How long?', label: 'Inside', caption: 'How long is that?', focus: { edge: 'gold' } },
+      { t: 23.7, name: 'Six steps', label: 'Inside', caption: 'Inside, 6 steps of half a wheel go around.', focus: { edge: 'gold',  hex: 'red' } },
+      { t: 27.1, name: '3 wheels', label: 'Inside', caption: 'That’s 3 wheels.', focus: { edge: 'gold',  hex: 'red' } },
+      { t: 28.8, name: 'A square', label: 'Outside', caption: 'A square around it is 4 wheels long.', focus: { edge: 'gold',  sq: 'red' } },
+      { t: 32.3, name: 'Between', label: 'Outside', caption: 'So the edge is between 3 and 4.', focus: { edge: 'gold',  sq: 'red' } },
+      { t: 36.0, name: 'About 3.14', label: 'Pi', caption: 'Measure it, and it’s about 3.14.', focus: { edge: 'gold',  hex: 'red' } },
+      { t: 40.6, name: 'Pi', label: 'Pi', caption: 'We call that number pi.', focus: { edge: 'gold',  hex: 'red' } },
+      { t: 42.7, name: 'Twice as wide', label: 'Any wheel', caption: 'Twice as wide means twice as long,', focus: { edge: 'gold' } },
+      { t: 44.9, name: 'Every wheel', label: 'Any wheel', caption: 'so pi works for every wheel.', focus: { edge: 'gold' } },
+      { t: 47.9, name: '3.14 metres', label: 'The answer', caption: 'One turn takes Tim 3 metres and 14 centimetres.', focus: { mark: 'red',  edge: 'green' } },
+      { t: 53.0, name: 'That’s how far', label: 'The answer', caption: 'That’s how far a wheel goes!', focus: { mark: 'red',  edge: 'green' } },
+    ],
+    outro: { label: 'Your turn', caption: 'Roll the wheel along the ground, or pull its top to change the size. One turn is always about 3.14 wheels.' },
+    colours: { edge: 'gold',  mark: 'red',  hex: 'red' },
+    animate: play,
+  };
+  const PX = 240, GR = 500, X0 = 123; let roll = 0, size = 1;             // 240 px = 1 metre; roll and size in metres
+  const reset = () => { roll = 0; size = 1; }, STEP = 12, TURN = Math.PI;
+  const handles = () => [[X0 + roll * PX, GR - size * PX / 2], [X0 + roll * PX, GR - size * PX]];
+  function move(i, x, y) { if (i === 0) roll = clamp((x - X0) / PX, 0, TURN); else size = clamp(Math.round((GR - y) / PX * 20) / 20, 0.4, 1); if (i === 0 && Math.abs(roll - TURN * size) < 0.04) roll = TURN * size; }
+  const ring = (c, r, st = 'fill:var(--gray-3);stroke-width:4') => dot(c, r, 'solid', st) + [0, 60, 120].map((a) => trace([[c[0] - r * Math.cos(a * RAD), c[1] - r * Math.sin(a * RAD)], [c[0] + r * Math.cos(a * RAD), c[1] + r * Math.sin(a * RAD)]], 'ctx2')).join('');
+  const hexagon = (c, r, k = 6) => Array.from({ length: Math.ceil(k) }, (_, i) => { const p = (j) => [c[0] + r * Math.cos((180 + 60 * j) * RAD), c[1] + r * Math.sin((180 + 60 * j) * RAD)]; return line(p(i), lerp(p(i), p(i + 1), Math.min(1, k - i)), 9); }).join('');
+  const square = (c, r) => [[-1, -1, 1, -1], [1, -1, 1, 1], [1, 1, -1, 1], [-1, 1, -1, -1]].map((q) => line([c[0] + q[0] * r, c[1] + q[1] * r], [c[0] + q[2] * r, c[1] + q[3] * r], 9)).join('');
+  const three = (x, y) => [0, 1, 2].map((i) => line([x + i * PX, y], [x + (i + 1) * PX, y], 20, 'solid') + say(x + (i + 0.5) * PX, y + 42, `${i + 1}`)).join('');
+  const shapes = () => ({ Wh: ring([0, 0], 120), Hx: hexagon([0, 0], 120), Sq: square([0, 0], 120), Ed: line([-TURN * PX / 2, 0], [TURN * PX / 2, 0], 16), Th: [0, 1, 2].map((i) => line([-1.5 * PX + i * PX, 0], [-0.5 * PX + i * PX, 0], 20, 'solid')).join(''), Bi: line([-(TURN - 3) * PX / 2, 0], [(TURN - 3) * PX / 2, 0], 20) });
+  // a wheel that has rolled s metres: the red mark starts at the bottom; the gold edge still on the wheel, and the part on the ground
+  function wheel(s, d, y = GR, x0 = X0) {
+    const r = d * PX / 2, c = [x0 + s * PX, y - r], a = s / (d / 2), m = [c[0] - (r - 13) * Math.sin(a), c[1] + (r - 13) * Math.cos(a)], left = clamp(2 * Math.PI - a, 0, 2 * Math.PI);
+    const arc = Array.from({ length: 73 }, (_, i) => { const u = left * i / 72; return [c[0] + r * Math.sin(u), c[1] + r * Math.cos(u)]; });
+    const spokes = [0, 60, 120].map((k) => { const u = a + k * RAD; return trace([[c[0] - r * Math.cos(u), c[1] - r * Math.sin(u)], [c[0] + r * Math.cos(u), c[1] + r * Math.sin(u)]], 'ctx2'); }).join('');
+    const edge = left > 0.01 ? trace(arc, '', 'stroke:var(--ink);stroke-width:13') + trace(arc, 'fluid-line', 'stroke-width:8') : '';
+    return { c, body: dot(c, r, 'solid', 'stroke-width:4') + spokes, mark: dot(m, 12), edge, laid: s > 0.002 ? line([x0, y], [x0 + Math.min(s, Math.PI * d) * PX, y], 12) : '' };
+  }
+  function scene({ run, own, t }) {
+    const ground = line([40, GR + 8], [960, GR + 8], 3, 'dark'), mid = [500, 270], marks = [0, 1, 2, 3].map((i) => trace([[X0 + i * PX, GR + 14], [X0 + i * PX, GR + 34]], 'ctx') + say(X0 + i * PX, GR + 66, i + ' m')).join('');
+    if (own) return { txt: mode === 'ready' ? big(500, 92, 'edge ≈ 3.14 wheels') + [0, 1, 2].map((i) => say(X0 + (i + 0.5) * PX, 602, `${i + 1}`)).join('') : '' };
+    if (!run) {
+      const w = wheel(roll, size), n = roll / (Math.PI * size);
+      return { ctx: ground + marks, wheel: w.body, edge: w.edge + w.laid, mark: w.mark, txt: big(500, 100, `One turn: ${Math.PI.toFixed(2)} × ${num(size)} m ≈ ${(Math.PI * size).toFixed(2)} m`) + say(500, 150, `rolled ${roll.toFixed(2)} m, ${Math.abs(n - 1) < 1e-6 ? '1 turn' : n.toFixed(2) + ' turns'}`) };
+    }
+    if (t < C[6] - 0.2 || t >= C[15] - 0.3) {
+      const s = TURN * (t < C[4] - 0.3 ? sm(t, C[2] + 1.6, C[3] + 1.4) : t < C[6] ? sm(t, C[4], C[5] + 0.4) : sm(t, C[15], C[15] + 2.4)), w = wheel(s, 1), gold = t > C[4] - 0.3;
+      return { ctx: ground, wheel: w.body, mark: t > C[2] ? w.mark : '', edge: gold ? w.edge + w.laid : '',
+        txt: t < C[2] ? op(fade(C[1]), big(X0 + TURN * PX, GR - 30, '?')) : t > C[15] + 1.6 ? big(500, 110, '3.14 m') : t > C[5] && t < C[6] ? big(500, 110, 'one turn = edge') : '' };
+    }
+    if (t >= C[13] - 0.2) {                                             // twice as wide, twice as long
+      const s = sm(t, C[13], C[13] + 2), a = wheel(TURN / 2 * s, 0.5, 300), b = wheel(TURN * s, 1, 560);
+      return { ctx: line([40, 308], [960, 308], 3, 'dark') + line([40, 568], [960, 568], 3, 'dark'), wheel: a.body + b.body, edge: a.edge + a.laid + b.edge + b.laid, txt: t > C[14] ? big(500, 100, 'edge = π × width') : '' };
+    }
+    const o = { wheel: ring(mid, 120), txt: '' }, lay = fade(C[11], 1.2);
+    o.edge = trace(Array.from({ length: 73 }, (_, i) => [mid[0] + 120 * Math.cos(i * 5 * RAD), mid[1] + 120 * Math.sin(i * 5 * RAD)]), 'fluid-line', 'stroke-width:8') + (lay > 0 ? line([X0, 500], [X0 + TURN * PX * lay, 500], 16) : '');
+    o.hex = t < C[9] ? hexagon(mid, 120, 6 * sm(t, C[7], C[7] + 2.2)) : ''; o.sq = op(during(C[9], C[11]), square(mid, 124));
+    o.three = op(fade(C[11] + 1.2), three(X0, 560)); o.bit = op(fade(C[11] + 1.8), line([X0 + 3 * PX, 560], [X0 + TURN * PX, 560], 20));
+    o.txt = big(500, 100, t > C[12] ? 'π ≈ 3.14' : t > C[11] + 1.6 ? 'edge ≈ 3.14 wheels' : t > C[10] && t < C[11] ? '3 < edge < 4' : t > C[8] && t < C[9] ? '6 × ½ = 3' : ''); return o;
+  }
+
+  start();
+  SchematicPlay.mount(cfg);
+})();
+</script>
+</body>
+</html>

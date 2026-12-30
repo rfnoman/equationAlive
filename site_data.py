@@ -30,6 +30,16 @@ CATEGORY = {
     "fair-well": "geometry",
     "fetch-water": "geometry",
     "count-dots": "geometry",
+    "missing-corner": "geometry",
+    "one-turn": "geometry",
+    "best-seat": "geometry",
+    "least-road": "geometry",
+    "balance-point": "geometry",
+    "ant-way": "geometry",
+    "more-paint": "geometry",
+    "cones-cup": "geometry",
+    "museum-guards": "geometry",
+    "round-covers": "geometry",
 }
 
 # YouTube publish time (GMT+6, the channel's Studio time): "<video ID>": "YYYY-MM-DDTHH:MM".
@@ -43,4 +53,14 @@ RELEASES = {
     "mE-fMkPSbSI": "2026-12-29T19:42",   # fair-well
     "OFQ2YWU19Q8": "2026-12-29T19:42",   # fetch-water
     "rUy1uyNWCcE": "2026-12-29T19:42",   # count-dots
+    "TmU2l7BzN8I": "2026-12-30T10:51",   # missing-corner
+    "rvzMNvfGgZg": "2026-12-30T10:51",   # one-turn
+    "rkmmvAGhAOk": "2026-12-30T10:51",   # best-seat
+    "mPWwufs81bM": "2026-12-30T10:51",   # least-road
+    "7rbhobzcAtg": "2026-12-30T10:51",   # balance-point
+    "lw3GKHuvk8o": "2026-12-30T10:51",   # ant-way
+    "t3zuQsPx8GU": "2026-12-30T10:51",   # more-paint
+    "fkOs9RzuUyA": "2026-12-30T10:51",   # cones-cup
+    "UzYPP4koqS4": "2026-12-30T10:51",   # museum-guards
+    "9wE7VtymIkc": "2026-12-30T10:51",   # round-covers
 }

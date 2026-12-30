@@ -14,8 +14,19 @@ PLACES = [("Triangles", "Which way is shorter?", "pythagorean-theorem"), ("Circl
           ("Shadows", "How tall is that tree?", "tree-height"), ("Tiles", "Which tiles leave no gaps?", "tiles-no-gaps"),
           ("Fences", "Same fence, biggest field?", "biggest-field"), ("Boxes", "Will the pole fit in the box?", "pole-in-box")]
 # World 2 lists only its open places: number in the journey, name, question, slug. The others are only counted ("12 more").
-PLACES2 = [(11, "The well", "Where is it fair for all three?", "fair-well"), (12, "The river", "Which way is shortest?", "fetch-water"),
-           (18, "Dots", "How big is this field?", "count-dots")]
+PLACES2 = [(7, "The sign", "What was the missing corner?", "missing-corner"),
+           (9, "The wheel", "How far does one turn go?", "one-turn"),
+           (10, "The theatre", "Which seat sees the stage best?", "best-seat"),
+           (11, "The well", "Where is it fair for all three?", "fair-well"),
+           (12, "The river", "Which way is shortest?", "fetch-water"),
+           (13, "Roads", "How do you join 3 villages with the least road?", "least-road"),
+           (14, "Balancing", "Where does a triangle balance?", "balance-point"),
+           (15, "The ant", "What is the ant’s shortest way?", "ant-way"),
+           (16, "Paint", "Twice as tall: how much more paint?", "more-paint"),
+           (17, "Cups", "How many cones fill the cup?", "cones-cup"),
+           (18, "Dots", "How big is this field?", "count-dots"),
+           (19, "Guards", "How many guards does a museum need?", "museum-guards"),
+           (21, "Covers", "Why are manhole covers round?", "round-covers")]
 VILLAGE = 15                                      # places in Shape Village (game/plan.md, 007 to 021)
 WORLDS = ["Number Meadow", "Algebra Town", "Trig Harbour", "Probability Fair", "Calculus River"]
 STEPS = [("walk", "Walk", "Take Tim round the town. Yellow arrows show the way to the next puzzle.", "Tim walking down a street, following yellow arrows"),

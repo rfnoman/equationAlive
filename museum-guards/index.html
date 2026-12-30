@@ -1,0 +1,333 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<!--seo-->
+<title>The Art Gallery Theorem: Animated, Step by Step | Equation Alive</title>
+<meta name="description" content="9 corners and a lot of walls: how many guards can see it all? Place three guards, press Run, then move them and light every room.">
+<link rel="canonical" href="https://equationalive.com/museum-guards/">
+<meta name="robots" content="max-image-preview:large, max-video-preview:-1">
+<link rel="icon" href="../assets/logo.png">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Equation Alive">
+<meta property="og:title" content="The Art Gallery Theorem: build it, run it, watch it">
+<meta property="og:description" content="9 corners and a lot of walls: how many guards can see it all? Place three guards, press Run, then move them and light every room.">
+<meta property="og:url" content="https://equationalive.com/museum-guards/">
+<meta property="og:image" content="https://equationalive.com/museum-guards/og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "WebPage",
+   "@id": "https://equationalive.com/museum-guards/",
+   "url": "https://equationalive.com/museum-guards/",
+   "name": "The Art Gallery Theorem: Animated, Step by Step | Equation Alive",
+   "description": "9 corners and a lot of walls: how many guards can see it all? Place three guards, press Run, then move them and light every room.",
+   "inLanguage": "en",
+   "primaryImageOfPage": "https://equationalive.com/museum-guards/og.jpg",
+   "isPartOf": {
+    "@type": "WebSite",
+    "name": "Equation Alive",
+    "url": "https://equationalive.com/"
+   },
+   "breadcrumb": {
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+     {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "Equations",
+      "item": "https://equationalive.com/"
+     },
+     {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "The Art Gallery Theorem",
+      "item": "https://equationalive.com/museum-guards/"
+     }
+    ]
+   }
+  },
+  {
+   "@type": "LearningResource",
+   "name": "The Art Gallery Theorem",
+   "description": "Cut the museum into triangles, from corner to corner, and colour the corners so that every triangle has all 3 colours. A guard at a corner of a triangle sees all of it. With 9 corners and 3 colours, one colour has 3 corners or fewer, so 3 guards are always enough.",
+   "url": "https://equationalive.com/museum-guards/",
+   "learningResourceType": "Interactive animation",
+   "educationalLevel": "Beginner",
+   "isAccessibleForFree": true,
+   "publisher": {
+    "@type": "Organization",
+    "name": "Equation Alive",
+    "url": "https://equationalive.com/",
+    "logo": "https://equationalive.com/assets/logo.png",
+    "sameAs": [
+     "https://www.youtube.com/@EquationAlive"
+    ]
+   }
+  },
+  {
+   "@type": "VideoObject",
+   "name": "How Many Guards Does a Museum Need?",
+   "description": "Cut the museum into triangles, from corner to corner, and colour the corners so that every triangle has all 3 colours. A guard at a corner of a triangle sees all of it. With 9 corners and 3 colours, one colour has 3 corners or fewer, so 3 guards are always enough.",
+   "thumbnailUrl": [
+    "https://equationalive.com/museum-guards/poster.jpg",
+    "https://equationalive.com/museum-guards/og.jpg"
+   ],
+   "uploadDate": "2026-12-30T10:51:00+06:00",
+   "duration": "PT49S",
+   "embedUrl": "https://www.youtube.com/embed/UzYPP4koqS4",
+   "contentUrl": "https://www.youtube.com/shorts/UzYPP4koqS4",
+   "publisher": {
+    "@type": "Organization",
+    "name": "Equation Alive",
+    "url": "https://equationalive.com/",
+    "logo": "https://equationalive.com/assets/logo.png",
+    "sameAs": [
+     "https://www.youtube.com/@EquationAlive"
+    ]
+   }
+  }
+ ]
+}
+</script>
+<!--/seo-->
+<link rel="stylesheet" href="../assets/style.css?v=6c968727">
+<link rel="stylesheet" href="../assets/home.css?v=68edd1a8">
+<link rel="stylesheet" href="../assets/game.css?v=f666d99a">
+</head>
+<body>
+<!--nav--><nav class="bar" aria-label="Site"><a class="me" href="../"><img src="../assets/logo.png" alt="" width="40" height="40"><span>Equation Alive</span></a><a class="lnk" href="../#how">How to play</a><a class="lnk" href="../#places">Places</a><a class="lnk" href="https://www.youtube.com/@EquationAlive" target="_blank" rel="noopener">YouTube</a><a class="px-btn small" href="../play/#go"><i aria-hidden="true"></i>Play</a></nav><!--/nav-->
+<header>
+  <h1 class="halo">How Many Guards Does a Museum Need?</h1>
+  <p class="halo">Build it. Run it. Watch it prove itself.</p>
+</header>
+
+<main>
+  <section class="bench">
+    <svg id="bench" viewBox="0 0 1000 1100" aria-label="How Many Guards Does a Museum Need? Drag the pieces into place">
+      <g id="tray">
+        <rect class="tray-box" x="20" y="690" width="960" height="390" rx="14"/>
+        <text class="tray-text" x="44" y="726">PIECES</text>
+      </g>
+      <g id="context">
+        <g id="Y_ctx"></g>
+        <g id="Y_lit" data-f="lit"></g>
+        <g id="Y_walls"></g>
+      </g>
+      <g id="ghosts"></g>
+      <g id="parts">
+        <g id="R1" data-f="lit"></g>
+        <g id="R2" data-f="lit"></g>
+        <g id="R3" data-f="lit"></g>
+        <g id="G1" data-f="guard"></g>
+        <g id="G2" data-f="guard"></g>
+        <g id="G3" data-f="guard"></g>
+      </g>
+      <g id="over">
+        <g id="Y_c0" data-f="c0"></g>
+        <g id="Y_c1" data-f="c1"></g>
+        <g id="Y_c2" data-f="c2"></g>
+        <g id="Y_guard" data-f="guard"></g>
+        <g id="Y_txt"></g>
+        <g id="h0" role="button" tabindex="-1" aria-label="Guard 1: drag them" style="cursor:grab;touch-action:none;visibility:hidden"><circle r="42" fill="transparent"/><circle class="solid" r="14" style="fill:#fff;stroke-width:4"/></g>
+        <g id="h1" role="button" tabindex="-1" aria-label="Guard 2: drag them" style="cursor:grab;touch-action:none;visibility:hidden"><circle r="42" fill="transparent"/><circle class="solid" r="14" style="fill:#fff;stroke-width:4"/></g>
+        <g id="h2" role="button" tabindex="-1" aria-label="Guard 3: drag them" style="cursor:grab;touch-action:none;visibility:hidden"><circle r="42" fill="transparent"/><circle class="solid" r="14" style="fill:#fff;stroke-width:4"/></g>
+      </g>
+    </svg>
+
+    <div class="panel">
+      <div id="label" class="label"></div>
+      <div id="caption" class="caption"></div>
+      <div id="hint" class="hint"></div>
+      <div class="controls">
+        <button id="run" class="primary" disabled>Run</button>
+        <button id="help">Build it for me</button>
+      </div>
+    </div>
+  </section>
+
+  <aside class="side">
+    <div id="video" class="video"><div id="player"></div></div>
+    <a class="yt-link" href="https://www.youtube.com/shorts/UzYPP4koqS4" target="_blank" rel="noopener">Watch on YouTube: How Many Guards Does a Museum Need?</a>
+    <ol id="steps" class="steps"></ol>
+  </aside>
+</main>
+
+<!--explain--><section class="explain" data-name="How Many Guards Does a Museum Need?" data-duration="PT49S">
+  <h2>The Art Gallery Theorem, step by step</h2>
+  <p class="summary">Cut the museum into triangles, from corner to corner, and colour the corners so that every triangle has all 3 colours. A guard at a corner of a triangle sees all of it. With 9 corners and 3 colours, one colour has 3 corners or fewer, so 3 guards are always enough.</p>
+  <ol>
+    <li><b>The puzzle</b> Tim’s museum has 9 corners and a lot of walls. How many guards can see it all?</li>
+    <li><b>One guard</b> One guard is not enough. The walls are in the way.</li>
+    <li><b>Triangles</b> So first, cut the museum into triangles, from corner to corner. From any corner of a triangle, a guard can see all of it.</li>
+    <li><b>Colours</b> Now colour the corners, so that every triangle has all 3 colours.</li>
+    <li><b>Guards</b> Put guards on just one colour, and they see every triangle!</li>
+    <li><b>Count</b> With 9 corners and 3 colours, one colour has 3 corners or fewer.</li>
+    <li><b>The answer</b> So 3 guards are always enough! That’s how you guard a museum with 9 corners!</li>
+  </ol>
+  <p>Build it above, press Run, and the drawing moves with the narrated video: <a href="https://www.youtube.com/shorts/UzYPP4koqS4" target="_blank" rel="noopener">How Many Guards Does a Museum Need?</a>.</p>
+</section><!--/explain-->
+
+<script src="../assets/engine.js?v=c72d0005"></script>
+<script>
+(function () {
+  const svg = document.getElementById('bench');
+  const $ = (id) => document.getElementById(id);
+  const sm = (t, a, b) => { const x = Math.min(1, Math.max(0, (t - a) / (b - a))); return x * x * (3 - 2 * x); };
+  const mix = (a, b, k) => a + (b - a) * k;
+  const vis = (id, o) => { const e = $(id); e.style.opacity = o; e.style.visibility = o > 0.01 ? '' : 'hidden'; };
+  const txt = (id, s) => { const e = $(id); if (e.textContent !== s) e.textContent = s; };
+  const pts = (list) => list.map((p) => p[0].toFixed(1) + ',' + p[1].toFixed(1)).join(' ');
+  // a straight bar from (x1, y1) to (x2, y2), w wide
+  const bar = (x1, y1, x2, y2, w) => {
+    const l = Math.hypot(x2 - x1, y2 - y1) || 1, nx = -(y2 - y1) / l * w / 2, ny = (x2 - x1) / l * w / 2;
+    return pts([[x1 + nx, y1 + ny], [x2 + nx, y2 + ny], [x2 - nx, y2 - ny], [x1 - nx, y1 - ny]]);
+  };
+  const setP = (id, s) => $(id).setAttribute('points', s);
+  const num = (v, d = 2) => String(+v.toFixed(d));
+
+  // ---- small drawing kit: every layer <g id="Y_name"> is redrawn from the maths
+  const RAD = Math.PI / 180, dist = (a, b) => Math.hypot(a[0] - b[0], a[1] - b[1]), lerp = (a, b, k) => a.map((v, i) => mix(v, b[i], k));
+  const clamp = (v, a, b) => Math.min(b, Math.max(a, v));
+  const poly = (list, c = 'solid fill', st = '') => `<polygon class="${c}" points="${pts(list)}"${st ? ` style="${st}"` : ''}/>`;
+  const line = (a, b, w = 10, c = 'solid fill', st = '') => `<polygon class="${c}" points="${bar(a[0], a[1], b[0], b[1], w)}"${st ? ` style="${st}"` : ''}/>`;
+  const dot = (p, r = 17, c = 'solid fill', st = '') => `<circle class="${c}" cx="${p[0].toFixed(1)}" cy="${p[1].toFixed(1)}" r="${r}"${st ? ` style="${st}"` : ''}/>`;
+  const trace = (list, c = 'ctx', st = '') => `<polyline class="${c}" points="${pts(list)}" style="fill:none;${st}"/>`;
+  const say = (x, y, s, st = '') => `<text class="mx" x="${x.toFixed(1)}" y="${y.toFixed(1)}"${st ? ` style="${st}"` : ''}>${s}</text>`;
+  const big = (x, y, s) => `<text class="mx big" x="${x}" y="${y}">${s}</text>`;
+  const op = (o, s) => (o < 0.01 ? '' : o > 0.99 ? s : `<g opacity="${o.toFixed(2)}">${s}</g>`);
+  const at = (x, y, s, r = 0) => `<g transform="translate(${x.toFixed(1)} ${y.toFixed(1)})${r ? ` rotate(${r.toFixed(1)})` : ''}">${s}</g>`;
+  // the corner at p between the directions to a and b
+  function corner(p, a, b, r = 46, c = 'solid fill') {
+    const u = Math.atan2(a[1] - p[1], a[0] - p[0]), w = Math.atan2(b[1] - p[1], b[0] - p[0]), d = Math.atan2(Math.sin(w - u), Math.cos(w - u));
+    const q = (x) => `${(p[0] + r * Math.cos(x)).toFixed(1)} ${(p[1] + r * Math.sin(x)).toFixed(1)}`;
+    return `<path class="${c}" d="M${p[0].toFixed(1)} ${p[1].toFixed(1)} L${q(u)} A${r} ${r} 0 0 ${d > 0 ? 1 : 0} ${q(u + d)} Z"/>`;
+  }
+  const angle = (p, a, b) => { const u = Math.atan2(a[1] - p[1], a[0] - p[0]), w = Math.atan2(b[1] - p[1], b[0] - p[0]); return Math.abs(Math.atan2(Math.sin(w - u), Math.cos(w - u))) / RAD; };
+  const inBisector = (p, a, b, r) => { const u = lerp([0, 0], [(a[0] - p[0]) / dist(a, p) + (b[0] - p[0]) / dist(b, p), (a[1] - p[1]) / dist(a, p) + (b[1] - p[1]) / dist(b, p)], 1), l = Math.hypot(...u) || 1; return [p[0] + u[0] / l * r, p[1] + u[1] / l * r]; };
+  const path = (keys, t) => { if (t <= keys[0][0]) return keys[0][1]; for (let i = 1; i < keys.length; i++) if (t <= keys[i][0]) return mix(keys[i - 1][1], keys[i][1], sm(t, keys[i - 1][0], keys[i][0])); return keys[keys.length - 1][1]; };
+
+  // ---- the frame of every page: own = the visitor's pieces are still there, free = the visitor can drag the handles
+  let mode = 'build', moved = false, held = null, T = 0;
+  const drawn = {}, fade = (a, d = 0.5) => sm(T, a, a + d), during = (a, b, d = 0.4) => sm(T, a, a + d) * (1 - sm(T, b - 0.3, b));
+  const isFree = () => mode === 'ready' || mode === 'done';
+  function play(t, dt, m) {
+    mode = m; T = t; if (m === 'build') moved = false;
+    const run = m === 'running', own = m === 'build' || (m === 'ready' && !moved);
+    if (run || m === 'build') reset();
+    cfg.parts.forEach((p) => vis(p.id, own ? 1 : 0));
+    const out = scene({ run, own, free: isFree(), t });
+    svg.querySelectorAll('[id^="Y_"]').forEach((g) => { const s = out[g.id.slice(2)] || ''; if (drawn[g.id] !== s) { g.innerHTML = s; drawn[g.id] = s; } });
+    if (isFree()) svg.querySelectorAll('[data-f]').forEach((g) => { const c = cfg.colours[g.dataset.f]; if (c) g.classList.add('f-' + c); });
+    handles().forEach((p, i) => { const h = $('h' + i); h.setAttribute('transform', `translate(${p[0].toFixed(1)} ${p[1].toFixed(1)})`); h.style.visibility = isFree() ? '' : 'hidden'; h.setAttribute('tabindex', isFree() ? 0 : -1); });
+  }
+  function start() {
+    Object.entries(shapes()).forEach(([id, s]) => { $(id).innerHTML = s; });
+    const n = handles().length;
+    svg.addEventListener('pointerdown', (e) => {
+      if (!isFree()) return;
+      const q = cfg.svgPoint(e); let best = 46; held = null;
+      handles().forEach((p, i) => { const d = dist(p, [q.x, q.y]); if (d < best) { best = d; held = i; } });
+      if (held !== null) { svg.setPointerCapture?.(e.pointerId); e.preventDefault(); }
+    });
+    svg.addEventListener('pointermove', (e) => { if (held !== null && isFree()) { const q = cfg.svgPoint(e); move(held, q.x, q.y); moved = true; } });
+    const drop = () => { held = null; }; svg.addEventListener('pointerup', drop); svg.addEventListener('pointercancel', drop);
+    for (let i = 0; i < n; i++) $('h' + i).addEventListener('keydown', (e) => {
+      const d = { ArrowRight: [1, 0], ArrowLeft: [-1, 0], ArrowUp: [0, -1], ArrowDown: [0, 1] }[e.key];
+      if (d && isFree()) { e.preventDefault(); const p = handles()[i], s = typeof STEP === 'number' ? STEP : 10; move(i, p[0] + d[0] * s, p[1] + d[1] * s); moved = true; }
+    });
+  }
+
+  const C = [0.3, 5.3, 7.4, 9.9, 11.9, 14.7, 16.9, 21.9, 23.4, 28.6, 34.2, 36.9, 40.0, 43.2];                                  // when each caption starts in the video
+  const cfg = {
+    svg,
+    builtViewBox: '180 36 640 440',
+    video: { id: 'UzYPP4koqS4', start: 0.3, end: 48.0, poster: 'poster.jpg' },
+    parts: [
+      { id: 'R1', name: 'What guard 1 sees', start: [324, 908], hint: 'These triangles all meet at one corner. A guard there sees every one of them.' },
+      { id: 'R2', name: 'What guard 2 sees', start: [664, 870], hint: 'This triangle fills the narrow room in the middle.' },
+      { id: 'R3', name: 'What guard 3 sees', start: [838, 908], hint: 'These two triangles meet at the third corner.' },
+      { id: 'G1', name: 'Guard 1', start: [380, 800], hint: 'One guard in the left corner.' },
+      { id: 'G2', name: 'Guard 2', start: [450, 800], hint: 'One guard at the top of the middle room.' },
+      { id: 'G3', name: 'Guard 3', start: [520, 800], hint: 'One guard in the corner on the right. Now every place is seen!' },
+    ],
+    slots: {
+      s0: { x: 500, y: 300, accepts: ['R1'] },
+      s1: { x: 500, y: 232, accepts: ['R2'] },
+      s2: { x: 664, y: 300, accepts: ['R3'] },
+      s3: { x: 226, y: 437, accepts: ['G1'] },
+      s4: { x: 500, y: 130, accepts: ['G2'] },
+      s5: { x: 652, y: 341, accepts: ['G3'] },
+    },
+    steps: [
+      { t: 0.3, name: '9 corners', label: 'The puzzle', caption: 'Tim’s museum has 9 corners and a lot of walls.', focus: {} },
+      { t: 5.3, name: 'How many?', label: 'The puzzle', caption: 'How many guards can see it all?', focus: {} },
+      { t: 7.4, name: 'One guard', label: 'One guard', caption: 'One guard is not enough.', focus: { guard: 'red',  lit: 'gold' } },
+      { t: 9.9, name: 'Walls in the way', label: 'One guard', caption: 'The walls are in the way.', focus: { guard: 'red',  lit: 'gold' } },
+      { t: 11.9, name: 'Cut it', label: 'Triangles', caption: 'So first, cut the museum into triangles,', focus: {} },
+      { t: 14.7, name: 'Corner to corner', label: 'Triangles', caption: 'from corner to corner.', focus: {} },
+      { t: 16.9, name: 'One triangle', label: 'Triangles', caption: 'From any corner of a triangle, a guard can see all of it.', focus: { guard: 'red',  lit: 'gold' } },
+      { t: 21.9, name: 'Three colours', label: 'Colours', caption: 'Now colour the corners,', focus: { c0: 'red',  c1: 'green',  c2: 'gold' } },
+      { t: 23.4, name: 'All 3 colours', label: 'Colours', caption: 'so that every triangle has all 3 colours.', focus: { c0: 'red',  c1: 'green',  c2: 'gold' } },
+      { t: 28.6, name: 'One colour', label: 'Guards', caption: 'Put guards on just one colour, and they see every triangle!', focus: { guard: 'red',  lit: 'gold' } },
+      { t: 34.2, name: '9 and 3', label: 'Count', caption: 'With 9 corners and 3 colours,', focus: { guard: 'red',  lit: 'gold' } },
+      { t: 36.9, name: '3 or fewer', label: 'Count', caption: 'one colour has 3 corners or fewer.', focus: { guard: 'red',  lit: 'gold' } },
+      { t: 40.0, name: '3 are enough', label: 'The answer', caption: 'So 3 guards are always enough!', focus: { guard: 'red',  lit: 'gold' } },
+      { t: 43.2, name: 'Guarded!', label: 'The answer', caption: 'That’s how you guard a museum with 9 corners!', focus: { guard: 'red',  lit: 'gold' } },
+    ],
+    outro: { label: 'Your turn', caption: 'Move the guards around. Can they still see every place? Dark places are not seen.' },
+    colours: { lit: 'gold',  guard: 'red' },
+    animate: play,
+  };
+  const U = 80, P = (p) => [220 + U * p[0], 440 - U * p[1]], Q = (p) => [(p[0] - 220) / U, (440 - p[1]) / U];
+  const M = [[0, 0], [0.7, 4], [1.6, 1.2], [2.9, 1.2], [3.5, 4], [4.1, 1.2], [5.4, 1.2], [6.3, 4], [7, 0]], WALLS = M.map((p, i) => [p, M[(i + 1) % 9]]);
+  const TRI = [[0, 1, 2], [0, 2, 3], [0, 3, 5], [3, 4, 5], [0, 5, 8], [5, 6, 8], [6, 7, 8]], CUTS = [[0, 2], [0, 3], [0, 5], [3, 5], [5, 8], [6, 8]];
+  const COL = (() => { const c = { 0: 0, 1: 1 }; TRI.forEach((t) => t.forEach((v) => { if (c[v] === undefined) c[v] = 3 - t.filter((u) => u !== v).reduce((s, u) => s + c[u], 0); })); return c; })();     // the first triangle leaves only one choice for every next one
+  const RED = [0, 4, 6], ORDER = [0, 1, 2, 3, 5, 4, 8, 6, 7];
+  const inside = (q) => { let c = false; WALLS.forEach(([[a, b], [u, v]]) => { if ((b > q[1]) !== (v > q[1]) && q[0] < (u - a) * (q[1] - b) / (v - b) + a) c = !c; }); return c; };
+  // a little inside a corner, so the guard stands in the museum
+  const nudge = (v) => { const p = M[v], a = M[(v + 8) % 9], b = M[(v + 1) % 9], u = [(a[0] - p[0]) / dist(a, p) + (b[0] - p[0]) / dist(b, p), (a[1] - p[1]) / dist(a, p) + (b[1] - p[1]) / dist(b, p)], l = Math.hypot(...u), s = [1, -1].map((k) => [p[0] + k * u[0] / l * 0.004, p[1] + k * u[1] / l * 0.004]); return s.find(inside); };
+  // the outline of everything a guard sees: rays to every corner, and just beside it
+  function seen(g) {
+    const A = M.flatMap(([x, y]) => [-1e-4, 0, 1e-4].map((d) => Math.atan2(y - g[1], x - g[0]) + d)).map((a) => Math.atan2(Math.sin(a), Math.cos(a))).sort((a, b) => a - b);
+    return A.map((a) => { const c = Math.cos(a), s = Math.sin(a); let best = 99; WALLS.forEach(([[ax, ay], [bx, by]]) => { const dx = bx - ax, dy = by - ay, det = c * dy - s * dx; if (Math.abs(det) < 1e-12) return; const u = ((ax - g[0]) * dy - (ay - g[1]) * dx) / det, v = ((ax - g[0]) * s - (ay - g[1]) * c) / det; if (u > 1e-9 && v >= -1e-9 && v <= 1 + 1e-9) best = Math.min(best, u); }); return [g[0] + c * best, g[1] + s * best]; });
+  }
+  const isIn = (q, l) => { let c = false; for (let i = 0, j = l.length - 1; i < l.length; j = i++) if ((l[i][1] > q[1]) !== (l[j][1] > q[1]) && q[0] < (l[j][0] - l[i][0]) * (q[1] - l[i][1]) / (l[j][1] - l[i][1]) + l[i][0]) c = !c; return c; };
+  // places to check, all over the museum, a little away from the walls
+  const off = (q) => Math.min(...WALLS.map(([a, b]) => { const k = clamp(((q[0] - a[0]) * (b[0] - a[0]) + (q[1] - a[1]) * (b[1] - a[1])) / dist(a, b) ** 2, 0, 1); return dist(q, lerp(a, b, k)); }));
+  const SPOTS = []; for (let x = 0.03; x < 7; x += 0.06) for (let y = 0.03; y < 4; y += 0.06) if (inside([x, y]) && off([x, y]) > 0.025) SPOTS.push([x, y]);
+  const HOME = RED.map(nudge); let G = HOME.map((p) => p.slice()), key = '', view = [], all = 1;
+  const reset = () => { G = HOME.map((p) => p.slice()); };
+  const handles = () => G.map(P);
+  function move(i, x, y) { const q = Q([x, y]), v = M.findIndex((p) => dist(P(p), [x, y]) < 15); const n = v >= 0 ? nudge(v) : q; if (inside(n)) G[i] = n; }
+  function look() { const k = JSON.stringify(G); if (k === key) return; key = k; view = G.map(seen); all = SPOTS.filter((q) => view.some((l) => isIn(q, l))).length / SPOTS.length; }
+  const tris = (list, c = 'solid fill', st = '') => list.map((k) => poly(TRI[k].map((v) => P(M[v])), c, st)).join('');
+  const OWN = [[0, 1, 2, 4], [3], [5, 6]];
+  const shapes = () => { const f = (k, i) => at(-cfg.slots['s' + i].x, -cfg.slots['s' + i].y, tris(OWN[k])); return { R1: f(0, 0), R2: f(1, 1), R3: f(2, 2), G1: dot([0, 0], 15), G2: dot([0, 0], 15), G3: dot([0, 0], 15) }; };
+  const room = (dark) => poly(M.map(P), 'solid', `stroke:none;fill:${dark ? 'var(--gray-2)' : 'var(--gray-3)'}`), walls = trace([...M, M[0]].map(P), '', 'stroke:var(--ink);stroke-width:7;stroke-linejoin:round');
+  const cuts = (n) => CUTS.map(([a, b], i) => op(clamp(n - i, 0, 1), trace([P(M[a]), P(M[b])], '', 'stroke:var(--gray-1);stroke-width:3'))).join('');
+  function scene({ run, own, t }) {
+    if (own) return { ctx: room(), walls, txt: mode === 'ready' ? big(500, 86, '3 guards see it all') : '' };
+    if (!run) { look(); return { ctx: room(true), lit: view.map((l) => poly(l.map(P), 'solid fill', 'stroke:none')).join(''), walls, guard: G.map((p) => dot(P(p), 19)).join(''), txt: big(500, 86, all > 0.9999 ? 'They see every place!' : `They see ${Math.min(99, Math.floor(100 * all))} % of it`) }; }
+    const o = { ctx: room(t > C[2] && t < C[4]), txt: t > C[1] && t < C[2] ? big(500, 86, '?') : '' }, one = [3.5, 0.5]; let lines = '';
+    if (t > C[2] - 0.2 && t < C[4]) { const f = during(C[2], C[4]); o.lit = op(f, poly(seen(one).map(P), 'solid fill', 'stroke-width:1.5')); o.guard = op(f, dot(P(one), 15)); }
+    if (t > C[4]) lines = cuts(6 * sm(t, C[4] + 0.8, C[5] + 1.2));
+    if (t > C[6] && t < C[7] - 0.1) { const T3 = TRI[4], i = Math.min(2, Math.floor((t - C[6]) / 1.6)); o.lit = tris([4]); o.guard = dot(P(M[T3[i]]), 15); }
+    if (t > C[7] && t < C[9]) [0, 1, 2].forEach((c) => { o['c' + c] = ORDER.map((v, i) => (COL[v] === c ? op(fade(C[7] + 0.3 + 0.4 * i, 0.3), dot(P(M[v]), 15)) : '')).join(''); });
+    if (t > C[9] - 0.05) { const n = clamp((t - C[9] - 1.2) / 0.8, 0, 3); o.guard = RED.map((v) => dot(P(M[v]), 15)).join(''); o.lit = [0, 1, 2].map((k) => op(clamp(n - k, 0, 1), tris(OWN[k]))).join(''); }
+    if (t > C[10] + 1.6) o.txt = big(500, 86, t > C[12] ? '3 guards are enough' : '9 ÷ 3 = 3');
+    o.walls = lines + walls; return o;
+  }
+
+  start();
+  SchematicPlay.mount(cfg);
+})();
+</script>
+</body>
+</html>

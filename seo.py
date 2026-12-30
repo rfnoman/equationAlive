@@ -11,6 +11,16 @@ DESC = {
     "fair-well": "Where is a place equally far from three houses? Cross two fair lines, press Run, then drag the houses and watch the well follow.",
     "fetch-water": "To the river, then home: where should Tim stop? Build the mirror house, press Run, then drag the stop and try to beat 100 metres.",
     "count-dots": "How big is a field with crooked sides? Count its dots, press Run, then drag the corners: Pick's theorem works every time.",
+    "missing-corner": "Two corners are 50° and 60°. What was the third? Fit three copies of a triangle, press Run, then drag the tip: it's always 180°.",
+    "one-turn": "A wheel is 1 metre tall. How far does it roll in one turn? Lay out its edge, press Run, then roll the wheel yourself and meet pi.",
+    "best-seat": "Which seat in a round row gets the widest view of the stage? Build the lines of sight, press Run, then slide the seat and see.",
+    "least-road": "Three villages, as little road as possible. Lay the roads in one straight chain, press Run, then drag the crossing and try to beat 130 metres.",
+    "balance-point": "Can you carry a triangle on one finger? Lay the three middle lines, press Run, then drag the corners and watch the balance point.",
+    "ant-way": "An ant on a box wants a crumb at the far corner. Unfold the box, press Run, then drag the crossing and try to beat 10 centimetres.",
+    "more-paint": "Twice as tall, so twice the paint? Cover one side with small squares, press Run, then change the size and count paint and blocks.",
+    "cones-cup": "A cone as wide and as tall as the cup: how many fill it? Build a cube from 3 pyramids, press Run, then move the slice up and down.",
+    "museum-guards": "9 corners and a lot of walls: how many guards can see it all? Place three guards, press Run, then move them and light every room.",
+    "round-covers": "A square cover can fall into its hole, a round one can't. Put three shapes between bars, press Run, then turn them and watch the bars.",
 }
 
 LONG = {
