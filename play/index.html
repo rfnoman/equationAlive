@@ -49,7 +49,7 @@
   body:not(.playing) #hud, body:not(.playing) #guide, .paneled #hud, .paneled #guide { display: none; }
   /* the journey map */
   .jmap text { font-family: var(--pix); text-anchor: middle; fill: var(--night); }
-  .jmap .name { paint-order: stroke; stroke: var(--white); stroke-width: .12px; stroke-linejoin: round; } .jmap.town .name { stroke-width: .24px; pointer-events: none; }
+  .jmap .name { paint-order: stroke; stroke: var(--white); stroke-width: .12px; stroke-linejoin: round; } .jmap.town .name { stroke-width: .24px; pointer-events: none; } .jmap .dname[data-v] { cursor: pointer; } .jmap.town .dname[data-v] .name { pointer-events: all; }
   .jmap .dot { fill: var(--white); stroke: var(--night); stroke-width: .06px; }
   .jmap .soon .dot { fill: #D8D4E8; } .jmap .soon text { fill: #55556E; } .jmap .done .dot { fill: #58C850; } .jmap .goal .dot { fill: var(--sun); } .jmap .goal text { fill: var(--night); }
   .jmap .pulse { fill: none; stroke: var(--night); stroke-width: .05px; animation: pulse 1.2s ease-in-out infinite alternate; } @keyframes pulse { to { transform: scale(1.18); } }
