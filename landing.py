@@ -13,6 +13,8 @@ URLS = ["play/"]                                  # also in the sitemap
 PLACES = [("Triangles", "Which way is shorter?", "pythagorean-theorem"), ("Circles", "One big pizza or two small?", "circle-area"),
           ("Shadows", "How tall is that tree?", "tree-height"), ("Tiles", "Which tiles leave no gaps?", "tiles-no-gaps"),
           ("Fences", "Same fence, biggest field?", "biggest-field"), ("Boxes", "Will the pole fit in the box?", "pole-in-box")]
+# Places added to World 1 later (52 to 57), once their Short is out: number, name, question, slug.
+PLACES1 = []
 # World 2 lists only its open places: number in the journey, name, question, slug. The others are only counted ("12 more").
 PLACES2 = [(7, "The sign", "What was the missing corner?", "missing-corner"),
            (9, "The wheel", "How far does one turn go?", "one-turn"),
@@ -74,6 +76,7 @@ def body(pages, released, catalog):
                     f'<span class="txt"><b>{name}</b><span>{e(ask)}</span><em>Open</em></span></a></li>')
         return (f'<li><div class="lvl"><span class="pic"><img src="assets/landing/locked-{n}.webp" alt="" width="560" height="400" loading="lazy">{LOCK}<b class="num">{n}</b></span>'
                 f'<span class="txt"><b>{name}</b><em>Coming soon</em></span></div></li>')
+    count1 = ("Six", "Seven", "Eight", "Nine", "Ten", "Eleven", "Twelve")[sum(p[3] in out_now for p in PLACES1)]
     two = [p for p in PLACES2 if p[3] in out_now]
     more = VILLAGE - len(two)
     village = (f'<h2 class="w2">World 2: Shape Village</h2>\n  <p class="lead">New places open here all the time{f": {len(two)} so far, {more} more on the way" if more else ""}.</p>\n  '
@@ -97,8 +100,8 @@ def body(pages, released, catalog):
 
 <section class="band places" id="places">
   <h2>World 1: Geometry Park</h2>
-  <p class="lead">Six places, six real problems. Each one opens with its video.</p>
-  <ol class="levels">{"".join(place(n + 1, *p) for n, p in enumerate(PLACES))}</ol>
+  <p class="lead">{count1} places, {count1.lower()} real problems. Each one opens with its video.</p>
+  <ol class="levels">{"".join(place(n + 1, *p) for n, p in enumerate(PLACES))}{"".join(place(*p) for p in PLACES1 if p[3] in out_now)}</ol>
   {village}<h3 class="next">Next worlds</h3>
   <ul class="worlds">{"".join(f"<li><b>{k + 3}</b>{w}</li>" for k, w in enumerate(WORLDS))}</ul>
 </section>
