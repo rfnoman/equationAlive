@@ -884,8 +884,8 @@ var Vector2 = class _Vector2 {
     if (w0 !== w1 || x03 !== x1 || y03 !== y1 || z0 !== z1) {
       let s = 1 - t, cos = x03 * x1 + y03 * y1 + z0 * z1 + w0 * w1, dir = cos >= 0 ? 1 : -1, sqrSin = 1 - cos * cos;
       if (sqrSin > Number.EPSILON) {
-        let sin = Math.sqrt(sqrSin), len2 = Math.atan2(sin, cos * dir);
-        s = Math.sin(s * len2) / sin, t = Math.sin(t * len2) / sin;
+        let sin = Math.sqrt(sqrSin), len3 = Math.atan2(sin, cos * dir);
+        s = Math.sin(s * len3) / sin, t = Math.sin(t * len3) / sin;
       }
       let tDir = t * dir;
       if (x03 = x03 * s + x1 * tDir, y03 = y03 * s + y1 * tDir, z0 = z0 * s + z1 * tDir, w0 = w0 * s + w1 * tDir, s === 1 - t) {
@@ -8871,8 +8871,8 @@ function splitEarcut(start, triangles, dim, minX, minY, invSize) {
 }
 function eliminateHoles(data, holeIndices, outerNode, dim) {
   let queue = [];
-  for (let i = 0, len2 = holeIndices.length; i < len2; i++) {
-    let start = holeIndices[i] * dim, end = i < len2 - 1 ? holeIndices[i + 1] * dim : data.length, list2 = linkedList(data, start, end, dim, !1);
+  for (let i = 0, len3 = holeIndices.length; i < len3; i++) {
+    let start = holeIndices[i] * dim, end = i < len3 - 1 ? holeIndices[i + 1] * dim : data.length, list2 = linkedList(data, start, end, dim, !1);
     list2 === list2.next && (list2.steiner = !0), queue.push(getLeftmost(list2));
   }
   queue.sort(compareXYSlope);
@@ -10282,8 +10282,8 @@ var LoadingManager = class {
    * @param {string} path - The base path.
    * @return {Loader} A reference to this instance.
    */
-  setPath(path) {
-    return this.path = path, this;
+  setPath(path2) {
+    return this.path = path2, this;
   }
   /**
    * Sets the base path for dependent resources like textures.
@@ -10318,9 +10318,9 @@ Loader.DEFAULT_MATERIAL_NAME = "__DEFAULT";
 var _RESERVED_CHARS_RE = "\\[\\]\\.:\\/", _reservedRe = new RegExp("[" + _RESERVED_CHARS_RE + "]", "g"), _wordChar = "[^" + _RESERVED_CHARS_RE + "]", _wordCharOrDot = "[^" + _RESERVED_CHARS_RE.replace("\\.", "") + "]", _directoryRe = /* @__PURE__ */ /((?:WC+[\/:])*)/.source.replace("WC", _wordChar), _nodeRe = /* @__PURE__ */ /(WCOD+)?/.source.replace("WCOD", _wordCharOrDot), _objectRe = /* @__PURE__ */ /(?:\.(WC+)(?:\[(.+)\])?)?/.source.replace("WC", _wordChar), _propertyRe = /* @__PURE__ */ /\.(WC+)(?:\[(.+)\])?/.source.replace("WC", _wordChar), _trackRe = new RegExp(
   "^" + _directoryRe + _nodeRe + _objectRe + _propertyRe + "$"
 ), _supportedObjectNames = ["material", "materials", "bones", "map"], Composite = class {
-  constructor(targetGroup, path, optionalParsedPath) {
-    let parsedPath = optionalParsedPath || PropertyBinding.parseTrackName(path);
-    this._targetGroup = targetGroup, this._bindings = targetGroup.subscribe_(path, parsedPath);
+  constructor(targetGroup, path2, optionalParsedPath) {
+    let parsedPath = optionalParsedPath || PropertyBinding.parseTrackName(path2);
+    this._targetGroup = targetGroup, this._bindings = targetGroup.subscribe_(path2, parsedPath);
   }
   getValue(array, offset) {
     this.bind();
@@ -10350,8 +10350,8 @@ var _RESERVED_CHARS_RE = "\\[\\]\\.:\\/", _reservedRe = new RegExp("[" + _RESERV
    * @param {string} path - The path.
    * @param {?Object} [parsedPath] - The parsed path.
    */
-  constructor(rootNode, path, parsedPath) {
-    this.path = path, this.parsedPath = parsedPath || _PropertyBinding.parseTrackName(path), this.node = _PropertyBinding.findNode(rootNode, this.parsedPath.nodeName), this.rootNode = rootNode, this.getValue = this._getValue_unbound, this.setValue = this._setValue_unbound;
+  constructor(rootNode, path2, parsedPath) {
+    this.path = path2, this.parsedPath = parsedPath || _PropertyBinding.parseTrackName(path2), this.node = _PropertyBinding.findNode(rootNode, this.parsedPath.nodeName), this.rootNode = rootNode, this.getValue = this._getValue_unbound, this.setValue = this._setValue_unbound;
   }
   /**
    * Factory method for creating a property binding from the given parameters.
@@ -10362,8 +10362,8 @@ var _RESERVED_CHARS_RE = "\\[\\]\\.:\\/", _reservedRe = new RegExp("[" + _RESERV
    * @param {?Object} [parsedPath] - The parsed path.
    * @return {PropertyBinding|Composite} The created property binding or composite.
    */
-  static create(root, path, parsedPath) {
-    return root && root.isAnimationObjectGroup ? new _PropertyBinding.Composite(root, path, parsedPath) : new _PropertyBinding(root, path, parsedPath);
+  static create(root, path2, parsedPath) {
+    return root && root.isAnimationObjectGroup ? new _PropertyBinding.Composite(root, path2, parsedPath) : new _PropertyBinding(root, path2, parsedPath);
   }
   /**
    * Replaces spaces with underscores and removes unsupported characters from
@@ -15514,7 +15514,7 @@ var CHEVRON = (() => {
 }), ...[-0.034, 0.034].map((x) => bx(0.04, 0.012, 4e-3, x, 0, -0.012, PAL.lamp))), ROOFGARDEN = join(bx(0.1, 0.014, 0.05, 0, 0, 0, PAL.bench), ball(0.02, -0.03, 0.022, 0, PAL.leaves[0]), ball(0.024, 4e-3, 0.026, 2e-3, PAL.leaves[2]), ball(0.018, 0.034, 0.02, -3e-3, PAL.leaves[1]), ball(6e-3, -0.02, 0.04, 0.01, PAL.flowers[0]), ball(6e-3, 0.016, 0.046, 0.012, PAL.flowers[1])), CAR = (() => {
   let body = bx(0.15, 0.026, 0.066, 0, 0.012, 0, WHITE2), s = new Shape([new Vector2(-0.052, 0), new Vector2(-0.036, 0.026), new Vector2(0.018, 0.026), new Vector2(0.04, 0)]), cab = new ExtrudeGeometry(s, { depth: 0.056, bevelEnabled: !1 });
   cab.translate(0, 0.038, -0.028);
-  let wheel = (x, z) => {
+  let wheel2 = (x, z) => {
     let g = new CylinderGeometry(0.0145, 0.0145, 0.012, 14);
     return g.rotateX(Math.PI / 2), g.translate(x, 0.0145, z), paint(g, DARK);
   }, hub = (x, z) => {
@@ -15528,7 +15528,7 @@ var CHEVRON = (() => {
     body,
     paint(cab, WHITE2),
     bx(0.05, 3e-3, 0.05, -9e-3, 0.0635, 0, WHITE2),
-    ...[-0.045, 0.045].flatMap((x) => [-0.029, 0.029].flatMap((z) => [wheel(x, z), hub(x, z)])),
+    ...[-0.045, 0.045].flatMap((x) => [-0.029, 0.029].flatMap((z) => [wheel2(x, z), hub(x, z)])),
     ...side2(0.0285, 1),
     ...side2(-0.0285, -1),
     bx(3e-3, 8e-3, 0.014, 0.0755, 0.026, 0.02, "#FFF6C0"),
@@ -15589,7 +15589,10 @@ var TURN = { s: 0, n: Math.PI, e: Math.PI / 2, w: -Math.PI / 2 };
 
 // .src-public/chapters/kit.ts
 var gcd = (a, b) => b ? gcd(b, a % b) : a;
-var ngon = (n, side2, x, y, turn) => {
+var slice = (x, y, r, a, b, n = 6) => [[x, y], ...Array.from({ length: n + 1 }, (_, k) => {
+  let t = a + (b - a) * k / n;
+  return [x + r * Math.cos(t), y + r * Math.sin(t)];
+})], ngon = (n, side2, x, y, turn) => {
   let r = side2 / (2 * Math.sin(Math.PI / n));
   return Array.from({ length: n }, (_, k) => [x + r * Math.cos(turn + 2 * Math.PI * k / n), y + r * Math.sin(turn + 2 * Math.PI * k / n)]);
 };
@@ -15793,81 +15796,373 @@ var G = gateOf("m1"), ROCK2 = "#D8D0E8", WATER = "#A8DCFC", STICK = 2, STICK_SHA
   ]
 }, m1_tower_default = mission;
 
+// .src-public/missions/m2-vault.ts
+var G2 = gateOf("m2"), ROCK3 = "#D8D0E8", RAD = Math.PI / 180, WALLS = 8, STEP = 0.5, A3 = sheet(G2, 1, -0.25, -1), path = (a) => {
+  let p = [[0, 0]];
+  for (let k = 0; k < WALLS; k++) {
+    let t = a * k * RAD, q = p[k];
+    p.push([q[0] + STEP * Math.cos(t), q[1] + STEP * Math.sin(t)]);
+  }
+  return p;
+}, walk = {
+  kind: "play",
+  name: "Mission",
+  ask: "The vault has 8 equal walls and 8 equal corners. Tim walks round it, and every corner needs the same turn. Pull the second wall. How far does he turn each time?",
+  start: [70],
+  view: () => A3.view(),
+  draw: ([a], pen, won, [r]) => {
+    A3.paper(pen);
+    let p = path(a), q = path(r), c = won ? GREEN : GOLD;
+    won && A3.shape(pen, p.slice(0, 8), "#D9F2C4"), p.slice(1).forEach((b, k) => A3.rod(pen, p[k], b, c, 0.06)), p.slice(1, 8).forEach((b) => A3.disc(pen, b, 0.035, INK, 0.05, 0.02)), A3.rod(pen, [STEP, 0], [STEP + 0.4, 0], GRAY1, 0.02), A3.disc(pen, p[0], 0.06, INK, 0.05, 0.03), A3.disc(pen, p[8], 0.06, RED, 0.07, 0.03), A3.say(pen, "start", [0, -0.17]), won || pen.grip({ name: "The second wall", look: "xy", at: A3.at(p[2], 0.1), home: A3.at(q[2], 0.1), by: 0.06, move: (w) => {
+      let [x, y] = A3.back(w);
+      return [clamp2(snap(Math.atan2(y, x - STEP) / RAD, 5), 30, 100)];
+    } });
+  },
+  line: ([a]) => `each turn: ${a * WALLS === 360 ? green(`${a}\xB0`) : gold(`${a}\xB0`)}`,
+  check: ([a]) => a * WALLS === 360 ? yes("45\xB0! Once round is always 360\xB0 of turning, and 360\xB0 \xF7 8 = 45\xB0.") : no(`8 turns of ${a}\xB0 make ${a * 8}\xB0. ${a * 8 < 360 ? "Tim hasn't turned all the way round yet." : "That is more than once round."}`),
+  right: [[45]],
+  wrong: [[70], [40], [60], [90]]
+}, COIN = 3, B3 = sheet(G2, 0.28), seal = pull({
+  ask: "The door has a round seal. One coin lies in the middle and six lie round it, all touching. Every coin is 3 cm wide. Pull the ring. How wide is the smallest ring round all seven?",
+  start: 5,
+  lo: 4,
+  hi: 11,
+  by: 0.5,
+  want: 3 * COIN,
+  grip: "The edge of the ring",
+  look: "x",
+  view: B3.view(),
+  at: (v) => B3.at([v / 2, 0], 0.16),
+  read: (p) => B3.back(p)[0] * 2,
+  draw: (v, pen, won) => {
+    if (B3.paper(pen), B3.disc(pen, [-4.9, 3.6], COIN / 2, GOLD), B3.say(pen, "3 cm", [-4.9, 3.6]), won) for (let k = 0; k < 7; k++) B3.disc(pen, k ? [COIN * Math.cos(k * 60 * RAD), COIN * Math.sin(k * 60 * RAD)] : [0, 0], COIN / 2, GOLD);
+    else B3.disc(pen, [0, 0], COIN / 2, GOLD);
+    pen.hoop([G2.x, G2.y, HOV], v / 2 * 0.28, 0, v / 2 * 0.28, 0.1, won ? GREEN : RED);
+  },
+  line: (v) => `the ring: ${v === 9 ? green(`${v} cm wide`) : gold(`${v} cm wide`)}`,
+  won: "9 cm! Six coins fit exactly round one, so straight across there are always three coins: 3 \xD7 3 cm.",
+  why: (v) => `Count the coins straight across the middle: one, the middle one, and one more. They need ${v < 9 ? "more" : "less"} than ${v} cm.`,
+  wrong: [6, 7.5, 10.5]
+}), PLANK = 10, C2 = sheet(G2, 0.27, -1.3, -1.25), HALF2 = PLANK / 2, lamp = {
+  kind: "play",
+  name: "Mission",
+  ask: "A 10 m plank slides down the wall, with a lamp in its middle. A chain from the corner must reach the lamp, wherever the plank is. Slide the plank and pull the chain. How long must the chain be?",
+  start: [4, 3],
+  view: () => C2.view(4.1, 3.4),
+  draw: ([f, c], pen, won, [rf, rc]) => {
+    let up = Math.sqrt(PLANK * PLANK - f * f), m = [f / 2, up / 2], t = Math.atan2(up, f), end = [c * Math.cos(t), c * Math.sin(t)], rt = Math.acos(rf / PLANK);
+    C2.paper(pen, 4, 3.4), C2.shape(pen, rect2(-0.7, -0.6, 0, 10.6), ROCK3), C2.shape(pen, rect2(0, -0.6, 11.4, 0), ROCK3), C2.rod(pen, [f, 0], [0, up], GRAY1, 0.06), C2.disc(pen, m, 0.42, won ? GREEN : GOLD, 0.03, 0.05), C2.rod(pen, [0, 0], end, won ? GREEN : RED, 0.035, 0.1), won || (pen.grip({ name: "The end of the chain", look: "xy", at: C2.at(end, 0.14), home: C2.at([rc * Math.cos(rt), rc * Math.sin(rt)], 0.14), by: 0.2, move: (p, s) => {
+      let [x, y] = C2.back(p);
+      return [s[0], clamp2(snap(x * Math.cos(rt) + y * Math.sin(rt), 0.5), 2, 8)];
+    } }), pen.grip({ name: "The foot of the plank", look: "x", at: C2.at([f, -0.1], 0.1), home: C2.at([rf, -0.1], 0.1), by: 0.135, move: (p, s) => [clamp2(snap(C2.back(p)[0], 0.5), 2, 9.5), s[1]] }));
+  },
+  line: ([, c]) => `plank: 10 m \xB7 chain: ${c === HALF2 ? green(`${c} m`) : gold(`${c} m`)}`,
+  check: ([, c]) => c === HALF2 ? yes("5 m, half the plank! The middle stays 5 m from the corner all the way down, so its path is part of a circle.") : no(`A ${c} m chain ${c < HALF2 ? "ends before the lamp" : "hangs loose"}. Slide the plank: does the lamp ever come closer to the corner?`),
+  right: [[4, 5], [8, 5]],
+  wrong: [[4, 3], [6, 6], [6, 4], [8, 7]]
+}, H = 12, S3 = Math.sqrt(3), D2 = sheet(G2, 0.2, -6.93 * 0.2, -1.25), HALL = [[0, 0], [2 * H / S3, 0], [H / S3, H]], OPT = [2, 4, 6, 9], spot = (a, b) => {
+  let y = H - a - b;
+  return [(2 * a + y) / S3, y];
+}, throne = {
+  kind: "play",
+  name: "Mission",
+  ask: "Inside, the hall has three equal walls and is 12 m high. Put the throne 5 m from the left wall and 3 m from the right wall. How far is it from the bottom wall?",
+  start: [3, 7, -1],
+  jump: [2],
+  view: () => D2.view(4.1, 3.2),
+  buttons: ([a, b, k]) => OPT.map((v, j) => ({ text: `${v} m`, to: [a, b, j], on: j === k })),
+  draw: ([a, b], pen, won, [ra, rb]) => {
+    let p = spot(a, b);
+    D2.paper(pen), D2.shape(pen, HALL, "#FFF0B0"), HALL.forEach((q, k) => D2.rod(pen, q, HALL[(k + 1) % 3], INK, 0.05)), D2.rod(pen, p, [p[0] - a * S3 / 2, p[1] + a / 2], GOLD, 0.045), D2.rod(pen, p, [p[0] + b * S3 / 2, p[1] + b / 2], GREEN, 0.045), D2.rod(pen, p, [p[0], 0], RED, 0.045), D2.say(pen, won ? "4 m" : "?", [p[0] + 0.8, p[1] / 2]), D2.rod(pen, [15.4, 0], [15.4, H], GRAY1, 0.02), D2.say(pen, "12 m", [15.4, 6]), D2.disc(pen, p, 0.5, INK, 0.05, 0.05), won || pen.grip({ name: "The throne", look: "xy", at: D2.at(p, 0.12), home: D2.at(spot(ra, rb), 0.12), by: 0.2, move: (w, s) => {
+      let [x, y] = D2.back(w), a1 = clamp2(snap((S3 * x - y) / 2), 1, 10), b1 = clamp2(snap((S3 * (2 * H / S3 - x) - y) / 2), 1, 11 - a1);
+      return [a1, b1, s[2]];
+    } });
+  },
+  line: ([a, b], won) => `left: ${gold(`${a} m`)} \xB7 right: ${green(`${b} m`)} \xB7 bottom: <b class="red">${won ? "4 m" : "?"}</b>`,
+  check: ([a, b, k]) => a !== 5 || b !== 3 ? no(`The throne is ${a} m from the left wall and ${b} m from the right wall. Pull it to 5 m and 3 m first.`) : k < 0 ? no("The throne is in place. Now pick the distance to the bottom wall.") : OPT[k] === H - a - b ? yes("4 m! In a hall with three equal walls, the three distances always add up to its height: 5 + 3 + 4 = 12.") : no(`5 + 3 + ${OPT[k]} = ${8 + OPT[k]} m. Is that the height of the hall?`),
+  right: [[5, 3, 1]],
+  wrong: [[3, 7, -1], [5, 3, -1], [5, 3, 0], [5, 3, 2], [3, 5, 1]]
+}, SWORD = 7, CW = 2, CD = 3, TALL2 = Math.sqrt(SWORD * SWORD - CW * CW - CD * CD), U = 0.27, F = { x: G2.x - CW * U / 2, y: G2.y - CD * U / 2 }, at3 = (x, y, h) => [F.x + x * U, F.y + y * U, HOV + h * U], chest = pull({
+  ask: "The sword! It is 7 dm long, and the lid must close. The chest is 2 dm wide and 3 dm deep, and the sword goes from corner to corner. Pull the chest up. How high must it be?",
+  start: 3,
+  lo: 2,
+  hi: 8,
+  by: 0.5,
+  want: TALL2,
+  grip: "The top of the chest",
+  look: "y",
+  plane: "front",
+  view: { x: G2.x, y: G2.y, h: HOV + 1, w: 2.6, t: 2.7, az: -0.5, el: 0.5 },
+  at: (v) => at3(CW, 0, v),
+  read: (p) => (p[2] - HOV) / U,
+  draw: (v, pen, won) => {
+    pen.tile([[G2.x - 1.2, G2.y - 0.9], [G2.x + 1.2, G2.y - 0.9], [G2.x + 1.2, G2.y + 0.9], [G2.x - 1.2, G2.y + 0.9]], HOV - 0.06, WHITE, 0.04), pen.tile([[F.x, F.y], [F.x + CW * U, F.y], [F.x + CW * U, F.y + CD * U], [F.x, F.y + CD * U]], HOV - 0.015, "#E0B080", 0.02);
+    for (let [x, y] of [[0, 0], [CW, 0], [CW, CD], [0, CD]]) pen.rod(at3(x, y, 0), at3(x, y, v), "#B86C30", 0.028);
+    for (let h of [0, v]) [[0, 0], [CW, 0], [CW, CD], [0, CD]].forEach(([x, y], k, c2) => {
+      let q = c2[(k + 1) % 4];
+      pen.rod(at3(x, y, h), at3(q[0], q[1], h), "#B86C30", 0.028);
+    });
+    let l = Math.hypot(CW, CD, v), d = [CW / l, CD / l, v / l], on2 = (t) => at3(d[0] * t, d[1] * t, d[2] * t), c = won ? GREEN : RED;
+    pen.rod(on2(0.05), on2(SWORD - 0.05), c, 0.045), pen.ball(on2(0.1), 0.045, GOLD), pen.rod([on2(1.3)[0] - 0.1, on2(1.3)[1], on2(1.3)[2]], [on2(1.3)[0] + 0.1, on2(1.3)[1], on2(1.3)[2]], GOLD, 0.04), pen.label("2 dm", at3(CW / 2, -0.5, 0)), pen.label("3 dm", at3(CW + 0.75, CD / 2, 0));
+  },
+  line: (v) => `chest: 2 \xD7 3 \xD7 ${v === TALL2 ? green(v) : gold(v)} dm \xB7 sword: 7 dm`,
+  won: "6 dm! 2\xB2 + 3\xB2 + 6\xB2 = 4 + 9 + 36 = 49, and that is 7\xB2. The lid closes.",
+  why: (v) => `From corner to corner this chest is ${Math.hypot(CW, CD, v).toFixed(1)} dm. ${v < TALL2 ? "The sword sticks out." : "The sword has room to spare, so a lower chest would do."}`,
+  wrong: [2, 5, 7]
+}), mission2 = {
+  id: "m2",
+  title: "The Hexed Vault",
+  nick: "Hexorcist",
+  story: "A hex lies on the old vault, and the town's sword is locked inside. Only someone who thinks in shapes can break it. Five puzzles guard the sword.",
+  end: "The hex is broken, and the sword is back in its chest.",
+  steps: [
+    { uses: "053", hint: "However many corners there are, once round is 360\xB0 of turning.", level: walk },
+    { uses: "055", hint: "How many coins fit round one, and how many then lie in one straight line?", level: seal },
+    { uses: "052", hint: "The middle of a sliding ladder always stays half a ladder from the corner.", level: lamp },
+    { uses: "054", hint: "With three equal sides, the three distances always add up to the same number.", level: throne },
+    { uses: "006", hint: "In a box, add three squares: width, depth and height.", level: chest }
+  ],
+  badge: [
+    "................",
+    "......PPPP......",
+    "....PPVVVVPP....",
+    "..PPVVVSSVVVPP..",
+    "..PVVVVSSVVVVP..",
+    "..PVVVVSSVVVVP..",
+    "..PVVVVSSVVVVP..",
+    "..PVVVVSSVVVVP..",
+    "..PVVVVSSVVVVP..",
+    "..PVVVYYYYVVVP..",
+    "..PVVVVKKVVVVP..",
+    "..PPVVVKKVVVPP..",
+    "....PPVYYVPP....",
+    "......PPPP......",
+    "................",
+    "................"
+  ]
+}, m2_vault_default = mission2;
+
+// .src-public/missions/m3-parade.ts
+var G3 = gateOf("m3"), RAD2 = Math.PI / 180;
+var A4 = sheet(G3, 0.3, 0, 0.35), Q = [[-3, 0], [-0.5, 2.2], [3, 0], [0.5, 2.2 - Math.sqrt(15)]], MID = Q.map((p, k) => [(p[0] + Q[(k + 1) % 4][0]) / 2, (p[1] + Q[(k + 1) % 4][1]) / 2]), len = (a, b) => Math.hypot(a[0] - b[0], a[1] - b[1]), ROUND = Math.round(MID.reduce((s, p, k) => s + len(p, MID[(k + 1) % 4]), 0) * 1e6) / 1e6, ribbon = pull({
+  ask: "The parade banner is a wonky shape, 6 m and 4 m across. A gold ribbon goes round it, from the middle of each side to the next. Pull the ribbon off the roll. How many metres does Tim need?",
+  start: 4,
+  lo: 2,
+  hi: 12,
+  by: 0.5,
+  want: ROUND,
+  grip: "The end of the ribbon",
+  look: "x",
+  view: A4.view(),
+  at: (v) => A4.at([-6 + v, -3.6], 0.1),
+  read: (p) => A4.back(p)[0] + 6,
+  draw: (v, pen, won) => {
+    A4.paper(pen), A4.shape(pen, Q, "#FCC8E0"), A4.rod(pen, Q[0], Q[2], GRAY1, 0.03), A4.rod(pen, Q[1], Q[3], GRAY1, 0.03, 0.05), A4.say(pen, "6 m", [1.7, 0.3]), A4.say(pen, "4 m", [-0.75, 1.15]), MID.forEach((p, k) => {
+      won && A4.rod(pen, p, MID[(k + 1) % 4], GREEN, 0.06, 0.07), A4.disc(pen, p, 0.13, INK, 0.06, 0.03);
+    }), A4.disc(pen, [-6, -3.3], 0.42, GOLD), A4.rod(pen, [-6, -3.6], [-6 + v, -3.6], won ? GREEN : RED, 0.06);
+  },
+  line: (v) => `the ribbon: ${v === ROUND ? green(`${v} m`) : gold(`${v} m`)}`,
+  won: "10 m! Each piece of ribbon is half of a line across: 3 + 2 + 3 + 2. Together that is 6 + 4.",
+  why: (v) => `${v} m is too ${v < ROUND ? "short" : "long"}. Every piece of the ribbon runs beside one of the lines across, and is half as long.`,
+  wrong: [5, 8, 12]
+}), POLE = 4, CLOTH = 6, B4 = sheet(G3, 0.42, -1.3, 0), flag = {
+  kind: "play",
+  name: "Mission",
+  ask: "Now a three-cornered flag. One side is 4 m, along the pole. Tim has exactly 6 square metres of cloth. Pull the tip. How far from the pole must it be?",
+  start: [5, 1],
+  view: () => B4.view(),
+  draw: ([h, y], pen, won, [rh, ry]) => {
+    B4.paper(pen), B4.rod(pen, [-0.1, -3.4], [-0.1, 3], "#B86C30", 0.07), B4.shape(pen, [[0, -POLE / 2], [h, y], [0, POLE / 2]], won ? GREEN : GOLD), B4.say(pen, "4 m", [-0.75, 0]), B4.rod(pen, [0, y], [h, y], RED, 0.03, 0.05), won || pen.grip({ name: "The tip of the flag", look: "xy", at: B4.at([h, y], 0.1), home: B4.at([rh, ry], 0.1), by: 0.21, move: (p) => {
+      let [x, w] = B4.back(p);
+      return [clamp2(snap(x, 0.5), 1, 7), clamp2(snap(w, 0.5), -3, 3)];
+    } });
+  },
+  line: ([h]) => `tip: ${h * POLE / 2 === CLOTH ? green(`${h} m`) : gold(`${h} m`)} from the pole`,
+  check: ([h]) => h * POLE / 2 === CLOTH ? yes("3 m! \xBD \xD7 4 \xD7 3 = 6 square metres. Up or down makes no difference, only how far the tip is from the pole.") : no(`\xBD \xD7 4 \xD7 ${h} = ${2 * h} square metres of cloth. Tim has 6.`),
+  right: [[3, 1], [3, 0]],
+  wrong: [[5, 1], [1.5, 0], [2, 1], [6, 0]]
+}, KNOWN = [80, 120, 100], LAST = 360 - KNOWN.reduce((a, b) => a + b), C3 = sheet(G3, 1, -1.65, -1.1), S = [[0, 0], [1.2, 0], [1.8, 1.0392], [0.3915, 2.2201]], cut = (a, b, t) => [a[0] + (b[0] - a[0]) * t, a[1] + (b[1] - a[1]) * t], shield = {
+  kind: "play",
+  name: "Mission",
+  ask: "The knight's shield has four corners, and one broke off. The others are 80\xB0, 120\xB0 and 100\xB0. Turn the arm to make the missing corner. How many degrees is it?",
+  start: [100],
+  view: () => C3.view(),
+  draw: ([a], pen, won, [r]) => {
+    C3.paper(pen);
+    let o = [2.45, 0.45], R3 = 0.95, c = won ? GREEN : GOLD;
+    C3.shape(pen, won ? S : [S[0], S[1], S[2], cut(S[2], S[3], 0.62), cut(S[0], S[3], 0.72)], "#A8DCFC"), KNOWN.forEach((d, k) => C3.say(pen, `${d}\xB0`, cut(S[k], [0.9, 0.95], 0.3))), won && C3.say(pen, "60\xB0", cut(S[3], [0.9, 0.95], 0.3)), C3.shape(pen, slice(o[0], o[1], R3 * 0.8, 0, a * RAD2, 20), c), C3.rod(pen, o, [o[0] + R3, o[1]], INK, 0.05, 0.04), C3.rod(pen, o, [o[0] + R3 * Math.cos(a * RAD2), o[1] + R3 * Math.sin(a * RAD2)], won ? GREEN : RED, 0.05, 0.04), won || pen.grip({ name: "The turning arm", look: "xy", at: C3.at([o[0] + R3 * Math.cos(a * RAD2), o[1] + R3 * Math.sin(a * RAD2)], 0.1), home: C3.at([o[0] + R3 * Math.cos(r * RAD2), o[1] + R3 * Math.sin(r * RAD2)], 0.1), by: 0.12, move: (p) => {
+      let [x, y] = C3.back(p);
+      return [clamp2(snap(Math.atan2(y - o[1], x - o[0]) / RAD2, 5), 20, 160)];
+    } });
+  },
+  line: ([a]) => `the missing corner: ${a === LAST ? green(`${a}\xB0`) : gold(`${a}\xB0`)}`,
+  check: ([a]) => a === LAST ? yes("60\xB0! Cut the shield from corner to corner: two triangles, so 2 \xD7 180\xB0 = 360\xB0 for its four corners. 360 \u2212 300 = 60.") : no(`80 + 120 + 100 + ${a} = ${300 + a}\xB0. Cut the shield into two triangles: how many degrees do they have together?`),
+  right: [[60]],
+  wrong: [[100], [45], [80], [120]]
+}, D3 = sheet(G3, 1), DR = 0.42, DOME = 2, NEED = DOME + 1, dome = pull({
+  ask: "The dragon sleeps in a dome tent, half a ball with a round floor. One bag of cloth covers exactly one circle as wide as the tent. Pull out the bags. How many cover the dome and the floor?",
+  start: 1,
+  lo: 1,
+  hi: 5,
+  by: 1,
+  want: NEED,
+  grip: "The bags of cloth",
+  look: "x",
+  view: { ...D3.view(4.1, 3), el: 0.95 },
+  at: (v) => D3.at([-1.68 + 0.84 * (v - 1) + 0.3, -0.85], 0.1),
+  read: (p) => (D3.back(p)[0] + 1.38) / 0.84 + 1,
+  draw: (v, pen, won) => {
+    D3.paper(pen, 4.2, 3);
+    let n = 8, c = won ? GREEN : "#DCC4FC";
+    D3.disc(pen, [0, 0.55], 0.62, GRAY3, -0.07, 0.03);
+    for (let k = 0; k < n; k++) {
+      let a = k * 90 / n * RAD2, b = (k + 1) * 90 / n * RAD2;
+      pen.hoop([G3.x, G3.y + 0.55, HOV], 0.6 * Math.cos(a), 0.6 * Math.sin(a), 0.6 * Math.cos(b) + 1e-3, 0.6 * Math.sin(b), c);
+    }
+    let full = Math.floor(v + 0.02);
+    for (let k = 0; k < 5; k++) {
+      let x = -1.68 + 0.84 * k;
+      k < full ? D3.disc(pen, [x, -0.85], DR * 0.96, won ? GREEN : GOLD) : pen.hoop([G3.x + x, G3.y - 0.85, HOV - 0.05], DR * 0.94, 0, DR * 0.94, 0.02, GRAY1);
+    }
+  },
+  line: (v) => `${v === NEED ? green(v) : gold(v)} bag${v === 1 ? "" : "s"} of cloth`,
+  won: "3 bags! A whole ball has the area of 4 of its circles, so half a ball takes 2. The floor is 1 more.",
+  why: (v) => v === 2 ? "2 bags cover the dome. But the tent has a floor, too." : v < 2 ? "1 bag only covers the flat floor. A round dome needs more than a flat circle." : `${v} bags are too many. ${v === 4 ? "4 circles would cover a whole ball." : "Even a whole ball needs only 4."}`,
+  wrong: [2, 4, 5]
+}), STREET = 22, TURNS = 10, E2 = sheet(G3, 1, 0, 0.1), wheel = pull({
+  ask: "Last, the cart. The street is 22 m long, and every wheel must turn exactly 10 times, or the music is over too soon. Pull the wheel wider. How wide must it be?",
+  start: 1.1,
+  lo: 0.3,
+  hi: 1.6,
+  by: 0.05,
+  want: 0.7,
+  grip: "The edge of the wheel",
+  look: "x",
+  view: E2.view(),
+  at: (v) => E2.at([v, 0.25], 0.12),
+  read: (p) => E2.back(p)[0],
+  draw: (v, pen, won) => {
+    E2.paper(pen);
+    let c = won ? GREEN : RED;
+    E2.disc(pen, [v / 2, 0.25], v / 2, c), E2.disc(pen, [v / 2, 0.25], v * 0.4, WHITE, 5e-3, 0.01);
+    for (let k = 0; k < 4; k++) {
+      let a = k * Math.PI / 4, r = v * 0.42;
+      E2.rod(pen, [v / 2 - r * Math.cos(a), 0.25 - r * Math.sin(a)], [v / 2 + r * Math.cos(a), 0.25 + r * Math.sin(a)], GRAY1, 0.025, 0.03);
+    }
+    if (E2.disc(pen, [v / 2, 0.25], 0.05, INK, 0.05, 0.02), E2.rod(pen, [-1.75, -1.2], [1.75, -1.2], GRAY1, 0.05), E2.say(pen, "22 m", [0, -1.42]), won) for (let k = 0; k <= 10; k++) E2.rod(pen, [-1.75 + 0.35 * k, -1.27], [-1.75 + 0.35 * k, -1.13], GREEN, 0.03, 0.05);
+  },
+  line: (v) => `the wheel: ${v === 0.7 ? green("0.7 m wide") : gold(`${v} m wide`)} \xB7 10 turns`,
+  won: "0.7 m! One turn goes \u03C0 \xD7 0.7 = 2.2 m, so ten turns go 22 m. The parade can start!",
+  why: (v) => `One turn of this wheel goes \u03C0 \xD7 ${v} = ${(Math.PI * v).toFixed(2)} m, so 10 turns go ${(Math.PI * v * TURNS).toFixed(1)} m. The street is ${STREET} m.`,
+  wrong: [0.5, 0.75, 1.6]
+}), mission3 = {
+  id: "m3",
+  title: "The Dragon Parade",
+  nick: "Mid-Evil Knight",
+  story: "Tonight the whole town walks with its dragon. But the banner, the flag, the shield, the tent and the cart are not ready. Can Tim finish all five in time?",
+  end: "The drums start, and the dragon leads the way.",
+  steps: [
+    { uses: "056", hint: "A rope from middle to middle is half as long as the line across.", level: ribbon },
+    { uses: "008", hint: "A triangle is half of its box: \xBD \xD7 base \xD7 height.", level: flag },
+    { uses: "007", hint: "The three corners of a triangle make 180\xB0. How many triangles are in the shield?", level: shield },
+    { uses: "057", hint: "The peel of a whole orange fills four of its own circles.", level: dome },
+    { uses: "009", hint: "In one turn, a wheel goes \u03C0 times its width.", level: wheel }
+  ],
+  badge: [
+    "................",
+    ".......RR.......",
+    "......RRRR......",
+    "....KKKRRKKK....",
+    "...KSSSSSSSSK...",
+    "..KSSSSSSSSSSK..",
+    "..KSSSSWWSSSSK..",
+    "..KSSSSWWSSSSK..",
+    "..KKKKKWWKKKKK..",
+    "..KYYKKWWKKYYK..",
+    "..KKKKKWWKKKKK..",
+    "..KSSSSWWSSSSK..",
+    "..KSSKSWWSKSSK..",
+    "...KSSSWWSSSK...",
+    "....KKKKKKKK....",
+    "................"
+  ]
+}, m3_parade_default = mission3;
+
 // .src-public/missions/m4-map.ts
-var G2 = gateOf("m4"), RAD = Math.PI / 180, WATER2 = "#A8DCFC", len = (a, b) => Math.hypot(a[0] - b[0], a[1] - b[1]), same = (a, b) => len(a, b) < 1e-6, A3 = sheet(G2, 0.3, -0.9, -1.2), TOWERS = [[0, 0], [6, 0], [0, 8]], NAME = ["red", "gold", "green"], COL = [RED, GOLD, GREEN], tint = [red, gold, green], camp = {
+var G4 = gateOf("m4"), RAD3 = Math.PI / 180, WATER2 = "#A8DCFC", len2 = (a, b) => Math.hypot(a[0] - b[0], a[1] - b[1]), same = (a, b) => len2(a, b) < 1e-6, A5 = sheet(G4, 0.3, -0.9, -1.2), TOWERS = [[0, 0], [6, 0], [0, 8]], NAME = ["red", "gold", "green"], COL = [RED, GOLD, GREEN], tint = [red, gold, green], camp = {
   kind: "play",
   name: "Mission",
   ask: "The old map says: the centaur camps where all three towers are equally far away. Pull the tent. Where is the camp?",
   start: [1, 1],
-  view: () => A3.view(),
+  view: () => A5.view(),
   draw: (s, pen, won, r) => {
-    A3.paper(pen);
+    A5.paper(pen);
     let c = [s[0], s[1]];
-    A3.rod(pen, TOWERS[0], TOWERS[1], GRAY2, 0.025, 0), A3.rod(pen, TOWERS[1], TOWERS[2], GRAY2, 0.025, 0), A3.rod(pen, TOWERS[2], TOWERS[0], GRAY2, 0.025, 0), TOWERS.forEach((t, k) => {
-      A3.rod(pen, c, t, won ? GREEN : COL[k], 0.045), pen.tile([[-0.4, -0.4], [0.4, -0.4], [0.4, 0.4], [-0.4, 0.4]].map(([x, y]) => A3.m([t[0] + x, t[1] + y])), A3.at([0, 0])[2], "#D8D0E8", 0.16);
-    }), A3.disc(pen, c, 0.28, INK, 0.06, 0.04), won || pen.grip({ name: "The tent", look: "xy", at: A3.at(c, 0.12), home: A3.at([r[0], r[1]], 0.12), by: 0.15, move: (p) => {
-      let [x, y] = A3.back(p);
+    A5.rod(pen, TOWERS[0], TOWERS[1], GRAY2, 0.025, 0), A5.rod(pen, TOWERS[1], TOWERS[2], GRAY2, 0.025, 0), A5.rod(pen, TOWERS[2], TOWERS[0], GRAY2, 0.025, 0), TOWERS.forEach((t, k) => {
+      A5.rod(pen, c, t, won ? GREEN : COL[k], 0.045), pen.tile([[-0.4, -0.4], [0.4, -0.4], [0.4, 0.4], [-0.4, 0.4]].map(([x, y]) => A5.m([t[0] + x, t[1] + y])), A5.at([0, 0])[2], "#D8D0E8", 0.16);
+    }), A5.disc(pen, c, 0.28, INK, 0.06, 0.04), won || pen.grip({ name: "The tent", look: "xy", at: A5.at(c, 0.12), home: A5.at([r[0], r[1]], 0.12), by: 0.15, move: (p) => {
+      let [x, y] = A5.back(p);
       return [clamp2(snap(x, 0.5), -2.5, 7.5), clamp2(snap(y, 0.5), -0.5, 8.5)];
     } });
   },
-  line: (s) => TOWERS.map((t, k) => tint[k](`${len([s[0], s[1]], t).toFixed(1)} m`)).join(" \xB7 "),
+  line: (s) => TOWERS.map((t, k) => tint[k](`${len2([s[0], s[1]], t).toFixed(1)} m`)).join(" \xB7 "),
   check: (s) => {
-    let d = TOWERS.map((t) => len([s[0], s[1]], t)), i = d.indexOf(Math.min(...d)), j = d.indexOf(Math.max(...d));
+    let d = TOWERS.map((t) => len2([s[0], s[1]], t)), i = d.indexOf(Math.min(...d)), j = d.indexOf(Math.max(...d));
     return d[j] - d[i] < 1e-6 ? yes("5 m from every tower! One circle round the camp goes through all three. Here it is the middle of the longest side, because the towers stand in a right triangle.") : no(`The ${NAME[j]} way is ${(d[j] - d[i]).toFixed(1)} m longer than the ${NAME[i]} way. Move the tent towards the far tower.`);
   },
   right: [[3, 4]],
   wrong: [[1, 1], [2, 3], [3, 3], [2, 2.5]]
-}, B3 = sheet(G2, 1, 0, 0.05), R2 = 1.15, WIDE = 100, E1 = [R2 * Math.cos((270 - WIDE / 2) * RAD), R2 * Math.sin((270 - WIDE / 2) * RAD)], E2 = [-E1[0], E1[1]], OPT = [25, 50, 100, 200], seat = (t) => [R2 * Math.cos(t * RAD), R2 * Math.sin(t * RAD)], look = {
+}, B5 = sheet(G4, 1, 0, 0.05), R2 = 1.15, WIDE = 100, E1 = [R2 * Math.cos((270 - WIDE / 2) * RAD3), R2 * Math.sin((270 - WIDE / 2) * RAD3)], E22 = [-E1[0], E1[1]], OPT2 = [25, 50, 100, 200], seat = (t) => [R2 * Math.cos(t * RAD3), R2 * Math.sin(t * RAD3)], look = {
   kind: "play",
   name: "Mission",
   ask: "Seen from the camp, the castle gate is 100\xB0 wide. Tim walks round the circle to see it from the back. Pull him along. How wide is the gate for him?",
   start: [20, 0, -1],
   jump: [1, 2],
-  view: () => B3.view(),
-  buttons: ([t, m, k]) => OPT.map((v, j) => ({ text: `${v}\xB0`, to: [t, m, j], on: j === k })),
+  view: () => B5.view(),
+  buttons: ([t, m, k]) => OPT2.map((v, j) => ({ text: `${v}\xB0`, to: [t, m, j], on: j === k })),
   draw: ([t], pen, won, [rt]) => {
-    B3.paper(pen);
+    B5.paper(pen);
     let p = seat(t);
-    for (let k = 0; k < 60; k++) B3.rod(pen, seat(k * 6), seat(k * 6 + 6), GRAY2, 0.02, 0);
-    B3.rod(pen, E1, E2, GOLD, 0.09), B3.say(pen, "gate", [0, E1[1] - 0.2]);
-    for (let e2 of [E1, E2])
-      B3.rod(pen, [0, 0], e2, GRAY1, 0.022, 0.01), B3.rod(pen, p, e2, won ? GREEN : RED, 0.035);
-    B3.disc(pen, [0, 0], 0.05, INK, 0.05, 0.02), B3.say(pen, "100\xB0", [0, -0.24]), B3.say(pen, won ? `${WIDE / 2}\xB0` : "?", [p[0] * 0.72, p[1] * 0.72 - 0.03]), won || pen.grip({ name: "Tim on the circle", look: "xy", at: B3.at(p, 0.1), home: B3.at(seat(rt), 0.1), by: 0.2, move: (w, s) => {
-      let [x, y] = B3.back(w), a = Math.atan2(y, x) / RAD;
+    for (let k = 0; k < 60; k++) B5.rod(pen, seat(k * 6), seat(k * 6 + 6), GRAY2, 0.02, 0);
+    B5.rod(pen, E1, E22, GOLD, 0.09), B5.say(pen, "gate", [0, E1[1] - 0.2]);
+    for (let e2 of [E1, E22])
+      B5.rod(pen, [0, 0], e2, GRAY1, 0.022, 0.01), B5.rod(pen, p, e2, won ? GREEN : RED, 0.035);
+    B5.disc(pen, [0, 0], 0.05, INK, 0.05, 0.02), B5.say(pen, "100\xB0", [0, -0.24]), B5.say(pen, won ? `${WIDE / 2}\xB0` : "?", [p[0] * 0.72, p[1] * 0.72 - 0.03]), won || pen.grip({ name: "Tim on the circle", look: "xy", at: B5.at(p, 0.1), home: B5.at(seat(rt), 0.1), by: 0.2, move: (w, s) => {
+      let [x, y] = B5.back(w), a = Math.atan2(y, x) / RAD3;
       return a < -90 && (a += 360), a = clamp2(a, -25, 205), Math.abs(a - s[0]) < 1e-6 ? [...s] : [a, s[1] + Math.abs(a - s[0]), s[2]];
     } });
   },
   line: (_, won) => `from the camp: ${gold("100\xB0")} \xB7 from Tim: ${won ? green("50\xB0") : red("?")}`,
-  check: ([, m, k]) => m < 40 ? no("Pull Tim to a few places on the circle first. Does the gate get wider or narrower for him?") : k < 0 ? no("It stays the same all the way round. Now pick how wide it is.") : OPT[k] * 2 === WIDE ? yes("50\xB0! From the circle, the gate always looks half as wide as from its centre, wherever Tim stands.") : no(OPT[k] < WIDE / 2 ? "That is too narrow. Put Tim right at the back, and compare with the angle at the camp." : "He stands further away than the camp, so the gate looks narrower to him, not wider."),
+  check: ([, m, k]) => m < 40 ? no("Pull Tim to a few places on the circle first. Does the gate get wider or narrower for him?") : k < 0 ? no("It stays the same all the way round. Now pick how wide it is.") : OPT2[k] * 2 === WIDE ? yes("50\xB0! From the circle, the gate always looks half as wide as from its centre, wherever Tim stands.") : no(OPT2[k] < WIDE / 2 ? "That is too narrow. Put Tim right at the back, and compare with the angle at the camp." : "He stands further away than the camp, so the gate looks narrower to him, not wider."),
   right: [[90, 70, 1]],
   wrong: [[20, 0, -1], [20, 0, 1], [90, 70, -1], [90, 70, 0], [90, 70, 2], [90, 70, 3]]
-}, C2 = sheet(G2, 0.38, -1.7, -0.55), FROM = [0, 2], TO = [9, 4], AT = FROM[1] * TO[0] / (FROM[1] + TO[1]), ang = (x) => [Math.atan2(FROM[1], x - FROM[0]), Math.atan2(TO[1], TO[0] - x)].map((a) => Math.round(a / RAD)), river = {
+}, C4 = sheet(G4, 0.38, -1.7, -0.55), FROM = [0, 2], TO = [9, 4], AT = FROM[1] * TO[0] / (FROM[1] + TO[1]), ang = (x) => [Math.atan2(FROM[1], x - FROM[0]), Math.atan2(TO[1], TO[0] - x)].map((a) => Math.round(a / RAD3)), river = {
   kind: "play",
   name: "Mission",
   ask: "Tim must fill his bottle at the river and go on to the village. Pull the place where he touches the water. Which way is the shortest?",
   start: [6.5],
-  view: () => C2.view(),
+  view: () => C4.view(),
   draw: ([x], pen, won, [r]) => {
-    C2.paper(pen), C2.shape(pen, [[-0.6, -1.9], [9.7, -1.9], [9.7, 0], [-0.6, 0]], WATER2), C2.disc(pen, FROM, 0.22, INK, 0.03, 0.04), C2.say(pen, "camp", [0.2, 2.6]), C2.disc(pen, TO, 0.22, INK, 0.03, 0.04), C2.say(pen, "village", [8.6, 4.55]), C2.say(pen, "2", [-0.35, 1]), C2.say(pen, "4", [9.35, 2]), C2.say(pen, "9", [4.5, -1.3]), C2.rod(pen, FROM, [0, 0], GRAY2, 0.02, 0), C2.rod(pen, TO, [9, 0], GRAY2, 0.02, 0);
-    for (let e2 of [FROM, TO]) C2.rod(pen, [x, 0], e2, won ? GREEN : RED, 0.05);
-    won || pen.grip({ name: "The place at the river", look: "x", at: C2.at([x, 0], 0.12), home: C2.at([r, 0], 0.12), by: 0.19, move: (p) => [clamp2(snap(C2.back(p)[0], 0.5), 0, 9)] });
+    C4.paper(pen), C4.shape(pen, [[-0.6, -1.9], [9.7, -1.9], [9.7, 0], [-0.6, 0]], WATER2), C4.disc(pen, FROM, 0.22, INK, 0.03, 0.04), C4.say(pen, "camp", [0.2, 2.6]), C4.disc(pen, TO, 0.22, INK, 0.03, 0.04), C4.say(pen, "village", [8.6, 4.55]), C4.say(pen, "2", [-0.35, 1]), C4.say(pen, "4", [9.35, 2]), C4.say(pen, "9", [4.5, -1.3]), C4.rod(pen, FROM, [0, 0], GRAY2, 0.02, 0), C4.rod(pen, TO, [9, 0], GRAY2, 0.02, 0);
+    for (let e2 of [FROM, TO]) C4.rod(pen, [x, 0], e2, won ? GREEN : RED, 0.05);
+    won || pen.grip({ name: "The place at the river", look: "x", at: C4.at([x, 0], 0.12), home: C4.at([r, 0], 0.12), by: 0.19, move: (p) => [clamp2(snap(C4.back(p)[0], 0.5), 0, 9)] });
   },
-  line: ([x]) => `the whole way: ${(x === AT ? green : gold)(`${(len([x, 0], FROM) + len([x, 0], TO)).toFixed(1)} blocks`)}`,
+  line: ([x]) => `the whole way: ${(x === AT ? green : gold)(`${(len2([x, 0], FROM) + len2([x, 0], TO)).toFixed(1)} blocks`)}`,
   check: ([x]) => {
     let [a, b] = ang(x);
     return Math.abs(x - AT) < 1e-6 ? yes(`The shortest way! It meets the water at ${a}\xB0 and leaves it at ${b}\xB0, just like light on a mirror.`) : no(`This way meets the water at ${a}\xB0 and leaves it at ${b}\xB0. On the shortest way, both are the same.`);
   },
   right: [[3]],
   wrong: [[6.5], [4.5], [2.5], [3.5]]
-}, D2 = sheet(G2, 1, 0, -0.05), PLACES = [[-1.5, -0.7], [1.45, -1], [0.3, 1.15]], BEST = (() => {
+}, D4 = sheet(G4, 1, 0, -0.05), PLACES = [[-1.5, -0.7], [1.45, -1], [0.3, 1.15]], BEST = (() => {
   let p = [0, 0];
   for (let k = 0; k < 4e3; k++) {
-    let w = PLACES.map((q) => 1 / len(p, q)), s = w.reduce((a, b) => a + b);
+    let w = PLACES.map((q) => 1 / len2(p, q)), s = w.reduce((a, b) => a + b);
     p = [PLACES.reduce((a, q, i) => a + q[0] * w[i], 0) / s, PLACES.reduce((a, q, i) => a + q[1] * w[i], 0) / s];
   }
   return p;
 })(), corners = (p) => {
-  let a = PLACES.map((q) => Math.atan2(q[1] - p[1], q[0] - p[0]) / RAD);
+  let a = PLACES.map((q) => Math.atan2(q[1] - p[1], q[0] - p[0]) / RAD3);
   return [0, 1, 2].map((k) => {
     let d = Math.abs(a[k] - a[(k + 1) % 3]);
     return Math.round(Math.min(d, 360 - d));
@@ -15877,25 +16172,25 @@ var G2 = gateOf("m4"), RAD = Math.PI / 180, WATER2 = "#A8DCFC", len = (a, b) => 
   name: "Mission",
   ask: "The centaur wants one crossing that joins the camp, the village and the castle with as little road as possible. Pull the crossing. Where does it go?",
   start: [0.9, -0.5],
-  view: () => D2.view(),
+  view: () => D4.view(),
   draw: (s, pen, won, r) => {
-    D2.paper(pen);
+    D4.paper(pen);
     let p = [s[0], s[1]];
     PLACES.forEach((q, k) => {
-      D2.rod(pen, p, q, won ? GREEN : GOLD, 0.07), D2.disc(pen, q, 0.1, INK, 0.03, 0.04), D2.say(pen, ["camp", "village", "castle"][k], [q[0], q[1] + (k === 2 ? 0.22 : -0.24)]);
-    }), won && D2.say(pen, "3 \xD7 120\xB0", [p[0] + 0.45, p[1] + 0.15]), won || pen.grip({ name: "The crossing", look: "xy", at: D2.at(p, 0.1), home: D2.at([r[0], r[1]], 0.1), by: 0.06, move: (w) => {
-      let [x, y] = D2.back(w);
+      D4.rod(pen, p, q, won ? GREEN : GOLD, 0.07), D4.disc(pen, q, 0.1, INK, 0.03, 0.04), D4.say(pen, ["camp", "village", "castle"][k], [q[0], q[1] + (k === 2 ? 0.22 : -0.24)]);
+    }), won && D4.say(pen, "3 \xD7 120\xB0", [p[0] + 0.45, p[1] + 0.15]), won || pen.grip({ name: "The crossing", look: "xy", at: D4.at(p, 0.1), home: D4.at([r[0], r[1]], 0.1), by: 0.06, move: (w) => {
+      let [x, y] = D4.back(w);
       return [clamp2(x, -1.4, 1.4), clamp2(y, -0.95, 1.05)];
-    }, drop: (q) => len([q[0], q[1]], BEST) < 0.09 ? [...BEST] : q });
+    }, drop: (q) => len2([q[0], q[1]], BEST) < 0.09 ? [...BEST] : q });
   },
-  line: (s) => `all three roads: ${(same([s[0], s[1]], BEST) ? green : gold)(`${(PLACES.reduce((a, q) => a + len([s[0], s[1]], q), 0) * 100).toFixed(0)} m`)}`,
+  line: (s) => `all three roads: ${(same([s[0], s[1]], BEST) ? green : gold)(`${(PLACES.reduce((a, q) => a + len2([s[0], s[1]], q), 0) * 100).toFixed(0)} m`)}`,
   check: (s) => {
     let p = [s[0], s[1]], c = corners(p);
     return same(p, BEST) ? yes("The least road there can be! The three roads meet at 120\xB0, 120\xB0 and 120\xB0.") : no(`The roads meet at ${c[0]}\xB0, ${c[1]}\xB0 and ${c[2]}\xB0. With the least road, all three are the same.`);
   },
   right: [[...BEST]],
   wrong: [[0.9, -0.5], [0, 0.6], [-0.6, -0.3]]
-}, E3 = sheet(G2, 0.36, -1.45, -1.3), TABLE = [[1, 1], [7, 2], [4, 6]], PIN = [TABLE.reduce((a, p) => a + p[0], 0) / 3, TABLE.reduce((a, p) => a + p[1], 0) / 3], table = {
+}, E3 = sheet(G4, 0.36, -1.45, -1.3), TABLE = [[1, 1], [7, 2], [4, 6]], PIN = [TABLE.reduce((a, p) => a + p[0], 0) / 3, TABLE.reduce((a, p) => a + p[1], 0) / 3], table = {
   kind: "play",
   name: "Mission",
   ask: "Dinner! The centaur's stone table has three corners and only one leg. Pull the leg to the dot where the table balances. Which dot is it?",
@@ -15916,7 +16211,7 @@ var G2 = gateOf("m4"), RAD = Math.PI / 180, WATER2 = "#A8DCFC", len = (a, b) => 
   },
   right: [[4, 3]],
   wrong: [[3, 4], [4, 4], [4, 2], [5, 3]]
-}, mission2 = {
+}, mission4 = {
   id: "m4",
   title: "The Centaur\u2019s Map",
   nick: "Centaur of Mass",
@@ -15947,7 +16242,7 @@ var G2 = gateOf("m4"), RAD = Math.PI / 180, WATER2 = "#A8DCFC", len = (a, b) => 
     "..O.O...O.O.....",
     "..K.K...K.K....."
   ]
-}, m4_map_default = mission2;
+}, m4_map_default = mission4;
 
 // .src-public/chapters/018-count-dots.ts
 var place = stopOf("018"), need = (say) => ({ ok: !1, say }), X = place.x, Y = place.y, area2 = (p) => Math.abs(p.reduce((s, [a, b], k) => {
@@ -15976,7 +16271,7 @@ var place = stopOf("018"), need = (say) => ({ ok: !1, say }), X = place.x, Y = p
   }
   return area2(p) > 0;
 };
-var U = 0.46, x0 = X - 2.5 * U, y0 = Y - 2 * U, P3 = ([x, y], h = 0) => [x0 + x * U, y0 + y * U, HOV + h], M2 = ([x, y]) => [x0 + x * U, y0 + y * U], board = (pen) => pen.tile([M2([-0.45, -0.45]), M2([5.45, -0.45]), M2([5.45, 4.45]), M2([-0.45, 4.45])], HOV - 0.05, WHITE, 0.05), field = (pen, p, fill, fence) => {
+var U2 = 0.46, x0 = X - 2.5 * U2, y0 = Y - 2 * U2, P3 = ([x, y], h = 0) => [x0 + x * U2, y0 + y * U2, HOV + h], M2 = ([x, y]) => [x0 + x * U2, y0 + y * U2], board = (pen) => pen.tile([M2([-0.45, -0.45]), M2([5.45, -0.45]), M2([5.45, 4.45]), M2([-0.45, 4.45])], HOV - 0.05, WHITE, 0.05), field = (pen, p, fill, fence) => {
   area2(p) > 0.05 && pen.tile(p.map(M2), HOV + 5e-3, fill, 0.02), p.forEach((a, k) => pen.rod(P3(a, 0.045), P3(p[(k + 1) % p.length], 0.045), fence, 0.035));
 }, dots = (pen, col) => DOTS.forEach((q) => pen.ball(P3(q, 0.06), 0.032, col(q))), snap2 = (s) => s.map((v) => Math.round(v) + 0), count2 = (p, ok) => {
   let i = inside(p), b = onFence(p);
@@ -15986,8 +16281,8 @@ var U = 0.46, x0 = X - 2.5 * U, y0 = Y - 2 * U, P3 = ([x, y], h = 0) => [x0 + x 
   look: "xy",
   at: P3([s[k], s[k + 1]], 0.12),
   home: P3([real[k], real[k + 1]], 0.12),
-  by: U,
-  move: ([x, y], q) => q.map((v, m) => m === k ? clamp2((x - x0) / U, 0, 5) : m === k + 1 ? clamp2((y - y0) / U, 0, 4) : v),
+  by: U2,
+  move: ([x, y], q) => q.map((v, m) => m === k ? clamp2((x - x0) / U2, 0, 5) : m === k + 1 ? clamp2((y - y0) / U2, 0, 4) : v),
   drop: snap2
 }), view = () => ({ x: X, y: Y, h: HOV, w: 2.9, t: 2.5, az: 0, el: 1.3 }), pairs = (s) => Array.from({ length: s.length / 2 }, (_, k) => [s[2 * k], s[2 * k + 1]]), make = (name, ask, base, start, names, good, won, hint, right, wrong) => ({
   kind: "play",
@@ -16034,7 +16329,7 @@ var U = 0.46, x0 = X - 2.5 * U, y0 = Y - 2 * U, P3 = ([x, y], h = 0) => [x0 + x 
   },
   [[2, 2, 0, 2], [4, 2, 2, 2]],
   [[4, 3, 1, 3], [4, 2, 0, 2], [3, 2, 1, 2], [0, 2, 4, 2]]
-), F = [[0, 1], [3, 0], [5, 2], [4, 4], [1, 4]], POSTS = DOTS.filter((q) => within(q, F));
+), F2 = [[0, 1], [3, 0], [5, 2], [4, 4], [1, 4]], POSTS = DOTS.filter((q) => within(q, F2));
 
 // .src-public/chapters/019-museum-guards.ts
 var place2 = stopOf("019"), need2 = (say) => ({ ok: !1, say }), X2 = place2.x, Y2 = place2.y, cross = (a, b, c) => (b[0] - a[0]) * (c[1] - a[1]) - (b[1] - a[1]) * (c[0] - a[0]), area3 = (p) => Math.abs(p.reduce((s, [a, b], k) => {
@@ -16079,7 +16374,7 @@ var place2 = stopOf("019"), need2 = (say) => ({ ok: !1, say }), X2 = place2.x, Y
   }), s;
 }, share = (gs, p, all) => all.filter((q) => gs.some((g) => sees(g, q, p))).length / all.length;
 var COMB = [[0, 0], [7, 0], [6.3, 4], [5.4, 1.2], [4.1, 1.2], [3.5, 4], [2.9, 1.2], [1.6, 1.2], [0.7, 4]];
-var U2 = 0.4, x02 = X2 - 3.5 * U2, y02 = Y2 - 2 * U2, P32 = ([x, y], h = 0) => [x02 + x * U2, y02 + y * U2, HOV + h], M22 = ([x, y]) => [x02 + x * U2, y02 + y * U2], view2 = () => ({ x: X2, y: Y2, h: HOV, w: 3.1, t: 2.4, az: 0, el: 1.25 }), walls = (pen, p, floor) => {
+var U3 = 0.4, x02 = X2 - 3.5 * U3, y02 = Y2 - 2 * U3, P32 = ([x, y], h = 0) => [x02 + x * U3, y02 + y * U3, HOV + h], M22 = ([x, y]) => [x02 + x * U3, y02 + y * U3], view2 = () => ({ x: X2, y: Y2, h: HOV, w: 3.1, t: 2.4, az: 0, el: 1.25 }), walls = (pen, p, floor) => {
   pen.tile(p.map(M22), HOV - 0.05, floor, 0.05), p.forEach((a, k) => {
     pen.rod(P32(a, 0.04), P32(p[(k + 1) % p.length], 0.04), INK, 0.045), pen.ball(P32(a, 0.05), 0.035, INK);
   });
@@ -16101,9 +16396,9 @@ var U2 = 0.4, x02 = X2 - 3.5 * U2, y02 = Y2 - 2 * U2, P32 = ([x, y], h = 0) => [
         look: "xy",
         at: P32(g, 0.12),
         home: P32([real[2 * k], real[2 * k + 1]], 0.12),
-        by: 0.25 * U2,
+        by: 0.25 * U3,
         move: ([x, y], q) => {
-          let m = [(x - x02) / U2, (y - y02) / U2];
+          let m = [(x - x02) / U3, (y - y02) / U3];
           return within2(m, p) ? q.map((v, j) => j === 2 * k ? m[0] : j === 2 * k + 1 ? m[1] : v) : void 0;
         }
       }));
@@ -16122,7 +16417,7 @@ var U2 = 0.4, x02 = X2 - 3.5 * U2, y02 = Y2 - 2 * U2, P32 = ([x, y], h = 0) => [
 }, ROOM = [[0, 0], [6.5, 0], [6, 1.8], [2.6, 1.8], [2.2, 4], [0.4, 4]], first2 = guards("Beginner", "A guard sees along straight lines, but not through walls. Pull the guard to a place that lights up the whole museum. Where is it?", ROOM, [5, 1], "The whole museum! Seen from here, no wall is in the way.", [[1.4, 0.9], [1.2, 1.2]], [[5, 1], [1.2, 3.4], [6, 0.4]]), second2 = guards("Intermediate", "This is the museum of the Short, with 9 corners. Can you light up every room with 3 guards?", COMB, [2.6, 0.4, 3.5, 0.8, 4.4, 0.4], "3 guards see it all: 9 \xF7 3 = 3. One for each deep room, so here 2 would not do.", [[0.8, 0.6, 3.5, 0.8, 6.2, 0.6], [0.7, 1.2, 3.5, 1.5, 6.3, 1.2]], [[2.6, 0.4, 3.5, 0.8, 4.4, 0.4], [0.8, 0.6, 3.5, 0.8, 3.8, 0.4], [0.8, 0.6, 1, 0.8, 6.2, 0.6]]);
 
 // .src-public/missions/m5-hoard.ts
-var G3 = gateOf("m5"), LONG = 6, H1 = 5, H2 = 3, A4 = sheet(G3, 0.36, -1.08, -1.42), FOLD = LONG * H1 / (H1 + H2), BEST2 = Math.hypot(LONG, H1 + H2), way = (x) => Math.hypot(x, H1) + Math.hypot(LONG - x, H2), thread = pull({
+var G5 = gateOf("m5"), LONG = 6, H1 = 5, H2 = 3, A6 = sheet(G5, 0.36, -1.08, -1.42), FOLD = LONG * H1 / (H1 + H2), BEST2 = Math.hypot(LONG, H1 + H2), way = (x) => Math.hypot(x, H1) + Math.hypot(LONG - x, H2), thread = pull({
   ask: "The dragon's hoard is in a chest, tied with one thread from corner to corner. Tim unfolds its front and its lid. Pull the thread along the fold. Where does the shortest thread cross it?",
   start: 1,
   lo: 0,
@@ -16131,37 +16426,37 @@ var G3 = gateOf("m5"), LONG = 6, H1 = 5, H2 = 3, A4 = sheet(G3, 0.36, -1.08, -1.
   want: FOLD,
   grip: "The thread at the fold",
   look: "x",
-  view: A4.view(4.1, 3.2),
-  at: (v) => A4.at([v, H1], 0.12),
-  read: (p) => A4.back(p)[0],
+  view: A6.view(4.1, 3.2),
+  at: (v) => A6.at([v, H1], 0.12),
+  read: (p) => A6.back(p)[0],
   draw: (v, pen, won) => {
-    A4.paper(pen, 4, 3.2), A4.shape(pen, rect2(0, 0, LONG, H1), "#E0B080"), A4.shape(pen, rect2(0, H1, LONG, H1 + H2), "#F0CCA0"), A4.say(pen, "6 m", [3, 0.45]), A4.say(pen, "5 m", [-0.9, 2.5]), A4.say(pen, "3 m", [-0.9, 6.5]), A4.say(pen, "front", [5, 1.6]), A4.say(pen, "lid", [0.9, 7.1]), A4.rod(pen, [0, 0], [v, H1], won ? GREEN : RED, 0.05), A4.rod(pen, [v, H1], [LONG, H1 + H2], won ? GREEN : RED, 0.05);
-    for (let p of [[0, 0], [LONG, H1 + H2]]) A4.disc(pen, p, 0.2, INK, 0.04, 0.04);
+    A6.paper(pen, 4, 3.2), A6.shape(pen, rect2(0, 0, LONG, H1), "#E0B080"), A6.shape(pen, rect2(0, H1, LONG, H1 + H2), "#F0CCA0"), A6.say(pen, "6 m", [3, 0.45]), A6.say(pen, "5 m", [-0.9, 2.5]), A6.say(pen, "3 m", [-0.9, 6.5]), A6.say(pen, "front", [5, 1.6]), A6.say(pen, "lid", [0.9, 7.1]), A6.rod(pen, [0, 0], [v, H1], won ? GREEN : RED, 0.05), A6.rod(pen, [v, H1], [LONG, H1 + H2], won ? GREEN : RED, 0.05);
+    for (let p of [[0, 0], [LONG, H1 + H2]]) A6.disc(pen, p, 0.2, INK, 0.04, 0.04);
   },
   line: (v) => `the thread: ${Math.abs(way(v) - BEST2) < 1e-9 ? green(`${BEST2} m`) : gold(`${way(v).toFixed(2)} m`)}`,
   won: "10 m! On the unfolded chest, the shortest way is a straight line: 6\xB2 + 8\xB2 = 100 = 10\xB2.",
   why: (v) => `This thread bends at the fold and is ${way(v).toFixed(2)} m long. Without a bend it would be shorter.`,
   wrong: [0, 3, 4]
-}), OPT2 = [3, 9, 27, 81], BIG2 = 3, B4 = sheet(G3, 1), statue = {
+}), OPT3 = [3, 9, 27, 81], BIG2 = 3, B6 = sheet(G5, 1), statue = {
   kind: "play",
   name: "Mission",
   ask: "The first treasure is a cube made of 1 kg of gold. Beside it stands one that is 3 times as tall, in the same shape. Pull the cube up to its size. How heavy is it?",
   start: [1, -1],
   jump: [1],
-  view: () => ({ x: G3.x, y: G3.y, h: HOV + 0.55, w: 3.2, t: 2.3, az: -0.5, el: 0.55 }),
-  buttons: ([n, k]) => OPT2.map((v, j) => ({ text: `${v} kg`, to: [n, j], on: j === k })),
+  view: () => ({ x: G5.x, y: G5.y, h: HOV + 0.55, w: 3.2, t: 2.3, az: -0.5, el: 0.55 }),
+  buttons: ([n, k]) => OPT3.map((v, j) => ({ text: `${v} kg`, to: [n, j], on: j === k })),
   draw: ([n], pen, won, [r]) => {
-    B4.paper(pen, 3, 2), pen.tile([[-1.15, -0.5], [-1.15 + 0.38, -0.5], [-1.15 + 0.38, -0.5 + 0.38], [-1.15, -0.5 + 0.38]].map(([x, y]) => B4.m([x, y])), HOV - 0.05, GOLD, 0.38), B4.say(pen, "1 kg", [-0.96, -0.31], 0.52);
+    B6.paper(pen, 3, 2), pen.tile([[-1.15, -0.5], [-1.15 + 0.38, -0.5], [-1.15 + 0.38, -0.5 + 0.38], [-1.15, -0.5 + 0.38]].map(([x, y]) => B6.m([x, y])), HOV - 0.05, GOLD, 0.38), B6.say(pen, "1 kg", [-0.96, -0.31], 0.52);
     let w = n * 0.38, x03 = -0.35, y03 = -0.5, c = won ? GREEN : RED;
-    pen.tile(rect2(x03, y03, x03 + w, y03 + w).map(B4.m), HOV - 0.05, c, w);
+    pen.tile(rect2(x03, y03, x03 + w, y03 + w).map(B6.m), HOV - 0.05, c, w);
     for (let k = 1; k < n - 0.01; k++) {
       let d = k * 0.38, h = -0.05, e2 = 4e-3;
-      pen.line(B4.at([x03 + d, y03 - e2], h), B4.at([x03 + d, y03 - e2], h + w)), pen.line(B4.at([x03, y03 - e2], h + d), B4.at([x03 + w, y03 - e2], h + d)), pen.line(B4.at([x03 - e2, y03 + d], h), B4.at([x03 - e2, y03 + d], h + w)), pen.line(B4.at([x03 - e2, y03], h + d), B4.at([x03 - e2, y03 + w], h + d)), pen.line(B4.at([x03 + d, y03], h + w + e2), B4.at([x03 + d, y03 + w], h + w + e2)), pen.line(B4.at([x03, y03 + d], h + w + e2), B4.at([x03 + w, y03 + d], h + w + e2));
+      pen.line(B6.at([x03 + d, y03 - e2], h), B6.at([x03 + d, y03 - e2], h + w)), pen.line(B6.at([x03, y03 - e2], h + d), B6.at([x03 + w, y03 - e2], h + d)), pen.line(B6.at([x03 - e2, y03 + d], h), B6.at([x03 - e2, y03 + d], h + w)), pen.line(B6.at([x03 - e2, y03], h + d), B6.at([x03 - e2, y03 + w], h + d)), pen.line(B6.at([x03 + d, y03], h + w + e2), B6.at([x03 + d, y03 + w], h + w + e2)), pen.line(B6.at([x03, y03 + d], h + w + e2), B6.at([x03 + w, y03 + d], h + w + e2));
     }
-    won || pen.grip({ name: "The top of the cube", look: "y", plane: "front", at: B4.at([x03 + w, y03], w), home: B4.at([x03 + r * 0.38, y03], r * 0.38), by: 0.38, move: (p, s) => [clamp2(snap((p[2] - HOV) / 0.38), 1, 4), s[1]] });
+    won || pen.grip({ name: "The top of the cube", look: "y", plane: "front", at: B6.at([x03 + w, y03], w), home: B6.at([x03 + r * 0.38, y03], r * 0.38), by: 0.38, move: (p, s) => [clamp2(snap((p[2] - HOV) / 0.38), 1, 4), s[1]] });
   },
   line: ([n], won) => `${n === BIG2 ? green(`${n} times`) : gold(`${n} time${n === 1 ? "" : "s"}`)} as tall \xB7 weight: <b class="red">${won ? "27 kg" : "?"}</b>`,
-  check: ([n, k]) => n !== BIG2 ? no(`This cube is ${n} time${n === 1 ? "" : "s"} as tall. Pull it to 3 times first.`) : k < 0 ? no("That is the right size. Count the small cubes inside, and pick the weight.") : OPT2[k] === BIG2 ** 3 ? yes("27 kg! It is 3 times as wide, as deep and as tall: 3 \xD7 3 \xD7 3 = 27 small cubes.") : no(OPT2[k] === 9 ? "9 cubes are only one layer. How many layers are there?" : OPT2[k] === 3 ? "3 cubes are only one tower. The big cube is wider and deeper, too." : "That is too many. Count one layer, then the layers."),
+  check: ([n, k]) => n !== BIG2 ? no(`This cube is ${n} time${n === 1 ? "" : "s"} as tall. Pull it to 3 times first.`) : k < 0 ? no("That is the right size. Count the small cubes inside, and pick the weight.") : OPT3[k] === BIG2 ** 3 ? yes("27 kg! It is 3 times as wide, as deep and as tall: 3 \xD7 3 \xD7 3 = 27 small cubes.") : no(OPT3[k] === 9 ? "9 cubes are only one layer. How many layers are there?" : OPT3[k] === 3 ? "3 cubes are only one tower. The big cube is wider and deeper, too." : "That is too many. Count one layer, then the layers."),
   right: [[3, 2]],
   wrong: [[1, -1], [3, -1], [3, 0], [3, 1], [3, 3], [2, 2]]
 }, CONE = 12, UC = 0.085, WIDE2 = 0.46, potion = pull({
@@ -16174,30 +16469,30 @@ var G3 = gateOf("m5"), LONG = 6, H1 = 5, H2 = 3, A4 = sheet(G3, 0.36, -1.08, -1.
   grip: "The mark on the tin",
   look: "y",
   plane: "front",
-  view: { x: G3.x, y: G3.y, h: HOV + 0.5, w: 3.1, t: 2, az: 0, el: 0.45 },
-  at: (v) => [G3.x + 0.75 + WIDE2 + 0.12, G3.y, HOV + v * UC],
+  view: { x: G5.x, y: G5.y, h: HOV + 0.5, w: 3.1, t: 2, az: 0, el: 0.45 },
+  at: (v) => [G5.x + 0.75 + WIDE2 + 0.12, G5.y, HOV + v * UC],
   read: (p) => (p[2] - HOV) / UC,
   draw: (v, pen, won) => {
-    B4.paper(pen, 3, 1.5);
-    let R3 = (x, r) => Array.from({ length: 40 }, (_, k) => B4.m([x + r * Math.cos(k * Math.PI / 20), r * Math.sin(k * Math.PI / 20)]));
-    pen.hoop([G3.x - 0.75, G3.y, HOV], 0.02, 0, WIDE2, CONE * UC, GRAY3, 0, Math.PI), pen.solid(Array.from({ length: 28 }, (_, k) => [G3.x - 0.75 + WIDE2 * 0.96 * Math.cos(-k * Math.PI / 14), G3.y + WIDE2 * 0.96 * Math.sin(-k * Math.PI / 14), HOV + CONE * UC * 0.98]), [G3.x - 0.75, G3.y, HOV], won ? GRAY3 : "#B878F8"), pen.label("12 cm", [G3.x - 0.75, G3.y - 0.35, HOV - 0.02]), pen.hoop([G3.x + 0.75, G3.y, HOV - 0.05], WIDE2 + 0.02, 0, WIDE2 + 0.02, CONE * UC + 0.05, GRAY3, 0, Math.PI), pen.tile(R3(0.75, WIDE2), HOV - 0.05, won ? GREEN : WHITE, 0.05 + (won ? v * UC : 0)), won || pen.hoop([G3.x + 0.75, G3.y, HOV + v * UC - 0.012], WIDE2 + 0.045, 0, WIDE2 + 0.045, 0.024, RED);
+    B6.paper(pen, 3, 1.5);
+    let R3 = (x, r) => Array.from({ length: 40 }, (_, k) => B6.m([x + r * Math.cos(k * Math.PI / 20), r * Math.sin(k * Math.PI / 20)]));
+    pen.hoop([G5.x - 0.75, G5.y, HOV], 0.02, 0, WIDE2, CONE * UC, GRAY3, 0, Math.PI), pen.solid(Array.from({ length: 28 }, (_, k) => [G5.x - 0.75 + WIDE2 * 0.96 * Math.cos(-k * Math.PI / 14), G5.y + WIDE2 * 0.96 * Math.sin(-k * Math.PI / 14), HOV + CONE * UC * 0.98]), [G5.x - 0.75, G5.y, HOV], won ? GRAY3 : "#B878F8"), pen.label("12 cm", [G5.x - 0.75, G5.y - 0.35, HOV - 0.02]), pen.hoop([G5.x + 0.75, G5.y, HOV - 0.05], WIDE2 + 0.02, 0, WIDE2 + 0.02, CONE * UC + 0.05, GRAY3, 0, Math.PI), pen.tile(R3(0.75, WIDE2), HOV - 0.05, won ? GREEN : WHITE, 0.05 + (won ? v * UC : 0)), won || pen.hoop([G5.x + 0.75, G5.y, HOV + v * UC - 0.012], WIDE2 + 0.045, 0, WIDE2 + 0.045, 0.024, RED);
   },
   line: (v) => `in the tin: ${v === CONE / 3 ? green(`${v} cm`) : gold(`${v} cm`)} high`,
   won: "4 cm! A cone holds a third of a tin with the same width and height: 12 \xF7 3 = 4.",
   why: (v) => `${v} cm would be ${v === 6 ? "half" : `${v} twelfths`} of a 12 cm tin. ${v > 4 ? "A pointed cone holds less than that." : "The cone holds more than that."}`,
   wrong: [6, 3, 12]
-}), U3 = 0.46, D3 = sheet(G3, U3, -2.5 * U3, -2 * U3), BASE = [[0, 1], [3, 0]], KG = [3, 4, 5, 7], poly = (s) => [...BASE, [s[0], s[1]], [s[2], s[3]]], dig = {
+}), U4 = 0.46, D5 = sheet(G5, U4, -2.5 * U4, -2 * U4), BASE = [[0, 1], [3, 0]], KG = [3, 4, 5, 7], poly = (s) => [...BASE, [s[0], s[1]], [s[2], s[3]]], dig = {
   kind: "play",
   name: "Mission",
   ask: "The map shows a field with 3 dots inside, and only its 4 corners on the fence. Pull the two corners until it fits. How many square metres must Tim dig?",
   start: [5, 2, 2, 4, -1],
   jump: [4],
-  view: () => ({ ...D3.view(3, 2.6), el: 1.3 }),
+  view: () => ({ ...D5.view(3, 2.6), el: 1.3 }),
   buttons: (s) => KG.map((v, j) => ({ text: `${v} m\xB2`, to: [...s.slice(0, 4), j], on: j === s[4] })),
   draw: (s, pen, won, real) => {
     let p = poly(s), r = poly(real);
-    D3.shape(pen, rect2(-0.45, -0.45, 5.45, 4.45), WHITE), area2(p) > 0.05 && D3.shape(pen, p, won ? "#D9F2C4" : "#DCDCDC", 5e-3, 0.02), p.forEach((a, k) => D3.rod(pen, a, p[(k + 1) % 4], won ? GREEN : GOLD, 0.035, 0.045)), DOTS.forEach((q) => pen.ball(D3.at(q, 0.06), 0.032, within(q, r) ? RED : INK)), won || [0, 2].forEach((k) => pen.grip({ name: k ? "The second corner" : "The first corner", look: "xy", at: D3.at([s[k], s[k + 1]], 0.12), home: D3.at([real[k], real[k + 1]], 0.12), by: U3, move: (w, q) => {
-      let [x, y] = D3.back(w);
+    D5.shape(pen, rect2(-0.45, -0.45, 5.45, 4.45), WHITE), area2(p) > 0.05 && D5.shape(pen, p, won ? "#D9F2C4" : "#DCDCDC", 5e-3, 0.02), p.forEach((a, k) => D5.rod(pen, a, p[(k + 1) % 4], won ? GREEN : GOLD, 0.035, 0.045)), DOTS.forEach((q) => pen.ball(D5.at(q, 0.06), 0.032, within(q, r) ? RED : INK)), won || [0, 2].forEach((k) => pen.grip({ name: k ? "The second corner" : "The first corner", look: "xy", at: D5.at([s[k], s[k + 1]], 0.12), home: D5.at([real[k], real[k + 1]], 0.12), by: U4, move: (w, q) => {
+      let [x, y] = D5.back(w);
       return q.map((v, m) => m === k ? clamp2(snap(x), 0, 5) : m === k + 1 ? clamp2(snap(y), 0, 4) : v);
     } }));
   },
@@ -16213,19 +16508,19 @@ var G3 = gateOf("m5"), LONG = 6, H1 = 5, H2 = 3, A4 = sheet(G3, 0.36, -1.08, -1.
   },
   right: [[4, 1, 1, 2, 1], [5, 3, 4, 2, 1]],
   wrong: [[5, 2, 2, 4, -1], [4, 1, 1, 2, -1], [4, 1, 1, 2, 0], [4, 1, 1, 2, 2], [5, 2, 2, 4, 1]]
-}, CAVE = [[0, 0], [7, 0], [6.6, 4], [5.7, 1.2], [4.9, 1.2], [4.4, 4], [3.9, 1.2], [3.1, 1.2], [2.6, 4], [2.1, 1.2], [1.3, 1.2], [0.4, 4]], F2 = sheet(G3, 0.42, -3.5 * 0.42, -0.84), ALL = spots(CAVE), pairs2 = (s) => Array.from({ length: s.length / 2 }, (_, k) => [s[2 * k], s[2 * k + 1]]), pct2 = (v) => v === 1 ? 100 : Math.min(99, Math.floor(v * 100)), cave = {
+}, CAVE = [[0, 0], [7, 0], [6.6, 4], [5.7, 1.2], [4.9, 1.2], [4.4, 4], [3.9, 1.2], [3.1, 1.2], [2.6, 4], [2.1, 1.2], [1.3, 1.2], [0.4, 4]], F3 = sheet(G5, 0.42, -3.5 * 0.42, -0.84), ALL = spots(CAVE), pairs2 = (s) => Array.from({ length: s.length / 2 }, (_, k) => [s[2 * k], s[2 * k + 1]]), pct2 = (v) => v === 1 ? 100 : Math.min(99, Math.floor(v * 100)), cave = {
   kind: "play",
   name: "Mission",
   ask: "The dragon's cave has 12 corners, and it is dark. A lamp shines along straight lines, not through walls. Tim has 12 \xF7 3 = 4 lamps. Can you light up the whole hoard?",
   start: [2, 0.4, 3, 0.4, 4, 0.4, 5, 0.4],
-  view: () => F2.view(4.1, 3),
+  view: () => F3.view(4.1, 3),
   draw: (s, pen, won, real) => {
-    F2.shape(pen, CAVE, won ? GREEN : "#8E8E9A"), CAVE.forEach((a, k) => F2.rod(pen, a, CAVE[(k + 1) % 12], INK, 0.045, 0.04)), won || pairs2(s).forEach((g, k) => {
+    F3.shape(pen, CAVE, won ? GREEN : "#8E8E9A"), CAVE.forEach((a, k) => F3.rod(pen, a, CAVE[(k + 1) % 12], INK, 0.045, 0.04)), won || pairs2(s).forEach((g, k) => {
       if (!within2(inward(g, CAVE), CAVE)) return;
       let v = seen(g, CAVE);
-      area3(v) > 0.02 && F2.shape(pen, v, "#FFF3C4", 4e-3 + 3e-3 * k, 2e-3);
-    }), won && pairs2(s).forEach((g) => pen.ball(F2.at(g, 0.1), 0.085, GOLD)), won || pairs2(s).forEach((g, k) => pen.grip({ name: `Lamp ${k + 1}`, look: "xy", at: F2.at(g, 0.12), home: F2.at([real[2 * k], real[2 * k + 1]], 0.12), by: 0.1, move: (p, q) => {
-      let m = F2.back(p);
+      area3(v) > 0.02 && F3.shape(pen, v, "#FFF3C4", 4e-3 + 3e-3 * k, 2e-3);
+    }), won && pairs2(s).forEach((g) => pen.ball(F3.at(g, 0.1), 0.085, GOLD)), won || pairs2(s).forEach((g, k) => pen.grip({ name: `Lamp ${k + 1}`, look: "xy", at: F3.at(g, 0.12), home: F3.at([real[2 * k], real[2 * k + 1]], 0.12), by: 0.1, move: (p, q) => {
+      let m = F3.back(p);
       return within2(m, CAVE) ? q.map((v, j) => j === 2 * k ? m[0] : j === 2 * k + 1 ? m[1] : v) : void 0;
     } }));
   },
@@ -16239,7 +16534,7 @@ var G3 = gateOf("m5"), LONG = 6, H1 = 5, H2 = 3, A4 = sheet(G3, 0.36, -1.08, -1.
   },
   right: [[0.75, 0.9, 2.6, 1, 4.4, 1, 6.2, 0.9]],
   wrong: [[2, 0.4, 3, 0.4, 4, 0.4, 5, 0.4], [0.75, 0.9, 2.6, 1, 4.4, 1, 3.5, 0.4], [0.75, 0.9, 0.9, 0.9, 4.4, 1, 6.2, 0.9]]
-}, mission3 = {
+}, mission5 = {
   id: "m5",
   title: "The Dragon\u2019s Hoard",
   nick: "Full-Scale Dragon",
@@ -16270,10 +16565,10 @@ var G3 = gateOf("m5"), LONG = 6, H1 = 5, H2 = 3, A4 = sheet(G3, 0.36, -1.08, -1.
     "......VVV.......",
     "................"
   ]
-}, m5_hoard_default = mission3;
+}, m5_hoard_default = mission5;
 
 // .src-public/missions/list.ts
-var MISSIONS = [m1_tower_default, m4_map_default, m5_hoard_default];
+var MISSIONS = [m1_tower_default, m2_vault_default, m3_parade_default, m4_map_default, m5_hoard_default];
 
 // .src-public/server/names.ts
 var list = (s) => atob(s).split(" "), WHOLE = new Set(list("YXNzIGFuYWwgYW51cyBjdW0gY29jayBkaWNrIHRpdCB0aXRzIHNleCBzZXh5IGZhZyBob2Uga2trIG5hemkgaGl0bGVyIHJhcGUgcmFwaXN0IHBvcm4gamV3IHNsdXQgcGVkbyB0d2F0IHdhbmsgY3JhcCBkYW1uIGhlbGwgYXJzZSBwcmljayBwaXNzIGNvb24gc3BpYyBnb29rIGR5a2UgdHJhbm55IGhvbW8gc2F0YW4geHh4IHBlbmlzIHZhZ2luYSBib29iIGJvb2JzIHBvb3A=")), PART = list("ZnVjayBzaGl0IGJpdGNoIGN1bnQgbmlnZ2VyIG5pZ2dhIGZhZ2dvdCB3aG9yZSBhc3Nob2xlIGJhc3RhcmQgbW90aGVyZiBwdXNzeSBkaWxkbyBibG93am9iIHdhbmtlciBoaXRsZXIgcmV0YXJkIHBlbmlzIHZhZ2luYSBwb3JuIG1vbGVzdCBwZWRvcGhpbA=="), LOOKS = { 0: "o", 1: "i", 3: "e", 4: "a", 5: "s", 7: "t", 8: "b", "@": "a", $: "s", "!": "i", "|": "i" }, isRude = (name) => {
@@ -16314,8 +16609,8 @@ var json = (o, status = 200) => new Response(JSON.stringify(o), { status, header
   if (!name || isRude(name)) return json({ error: "name" }, 422);
   let old = await verify(env, d.code), now = Date.now(), today = new Date(now).toISOString().slice(0, 10), near = typeof d.day == "string" && /^\d{4}-\d\d-\d\d$/.test(d.day) && Math.abs(Date.parse(d.day) + 432e5 - now) < 36 * 36e5, l = { mission: numberOf(m.id), name, ...old?.legend.mission === numberOf(m.id) ? { day: old.legend.day, salt: old.legend.salt } : { day: near ? d.day : today, salt: [...crypto.getRandomValues(new Uint8Array(4))] } }, body = pack(l);
   return json({ code: toCode(new Uint8Array([...body, ...await signature(env, body)])) });
-}, e = (s) => s.replace(/[&<>"']/g, (c) => `&#${c.charCodeAt(0)};`), svg = (rows) => `<svg class="seal" viewBox="0 0 16 16" role="img" aria-label="The seal of this card" shape-rendering="crispEdges">${rows.flatMap((r, y) => [...r].map((k, x) => INKS[k] ? `<path fill="${INKS[k]}" d="M${x} ${y}h1v1h-1z"/>` : "")).join("")}</svg>`, page = async (env, url, path, status, change = (h) => h) => {
-  let r = await env.ASSETS.fetch(new Request(new URL(path, url)));
+}, e = (s) => s.replace(/[&<>"']/g, (c) => `&#${c.charCodeAt(0)};`), svg = (rows) => `<svg class="seal" viewBox="0 0 16 16" role="img" aria-label="The seal of this card" shape-rendering="crispEdges">${rows.flatMap((r, y) => [...r].map((k, x) => INKS[k] ? `<path fill="${INKS[k]}" d="M${x} ${y}h1v1h-1z"/>` : "")).join("")}</svg>`, page = async (env, url, path2, status, change = (h) => h) => {
+  let r = await env.ASSETS.fetch(new Request(new URL(path2, url)));
   return r.ok ? new Response(change(await r.text()), { status, headers: { "content-type": "text/html; charset=utf-8", "cache-control": "no-store", "x-robots-tag": "noindex" } }) : new Response("Not found", { status: 404 });
 }, show = async (env, url, slug, code) => {
   let r = await verify(env, code), m = r && missionNo(r.legend.mission);

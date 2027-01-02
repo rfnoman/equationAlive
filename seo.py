@@ -21,6 +21,15 @@ DESC = {
     "cones-cup": "A cone as wide and as tall as the cup: how many fill it? Build a cube from 3 pyramids, press Run, then move the slice up and down.",
     "museum-guards": "9 corners and a lot of walls: how many guards can see it all? Place three guards, press Run, then move them and light every room.",
     "round-covers": "A square cover can fall into its hole, a round one can't. Put three shapes between bars, press Run, then turn them and watch the bars.",
+    "sail-cloth": "Same width, same height, different tip: which sail needs more cloth? Fill both boxes, press Run, then slide the tip and see.",
+    "seven-bridges": "Can you cross all 7 bridges in one walk, each only once? Build them, press Run, then try your own walk, with 7 bridges or with 8.",
+    "log-pile": "Count a pile of logs without counting. Put the rows in place, press Run to fit in an upside-down twin, then pull the pile to any height.",
+    "ladder-cat": "A cat sits on the middle step of a sliding ladder. Build it, press Run, then pull the ladder's foot: the cat rides along a quarter circle.",
+    "round-trips": "Walk once round a lawn with three corners. How much do you turn? Fit the turns, press Run, then shrink the lawn: they always make 360°.",
+    "picnic-spot": "A park has three equal sides. From which spot is the walk to all three sides shortest? Fit the triangles, press Run, then move the blanket.",
+    "coin-ring": "How many coins fit round one of the same size, if they all touch it? Push them in, press Run and see why, then make the middle coin bigger.",
+    "garden-middles": "Tie a rope round the middles of a wonky field's four sides. What shape does it make? Put it together, press Run, then pull any corner.",
+    "orange-peel": "Draw round an orange and fill the circle with its peel. How many circles can you fill? Put it together, press Run, then change the size.",
 }
 
 LONG = {

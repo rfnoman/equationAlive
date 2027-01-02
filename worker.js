@@ -7,22 +7,31 @@ const RELEASE = {
  "best-seat": "2026-12-30T10:51:00+06:00",
  "biggest-field": "2026-12-29T01:15:00+06:00",
  "circle-area": "2026-12-29T01:10:00+06:00",
+ "coin-ring": "2027-01-02T14:10:00+06:00",
  "cones-cup": "2026-12-30T10:51:00+06:00",
  "count-dots": "2026-12-29T19:42:00+06:00",
  "fair-well": "2026-12-29T19:42:00+06:00",
  "fetch-water": "2026-12-29T19:42:00+06:00",
+ "garden-middles": "2027-01-02T14:10:00+06:00",
+ "ladder-cat": "2027-01-02T14:10:00+06:00",
  "least-road": "2026-12-30T10:51:00+06:00",
+ "log-pile": "2027-01-02T14:10:00+06:00",
  "missing-corner": "2026-12-30T10:51:00+06:00",
  "more-paint": "2026-12-30T10:51:00+06:00",
  "museum-guards": "2026-12-30T10:51:00+06:00",
  "one-turn": "2026-12-30T10:51:00+06:00",
+ "orange-peel": "2027-01-02T14:10:00+06:00",
+ "picnic-spot": "2027-01-02T14:10:00+06:00",
  "pole-in-box": "2026-12-29T01:17:00+06:00",
  "pythagorean-theorem": "2026-12-29T01:08:00+06:00",
  "round-covers": "2026-12-30T10:51:00+06:00",
+ "round-trips": "2027-01-02T14:10:00+06:00",
+ "sail-cloth": "2027-01-02T14:10:00+06:00",
+ "seven-bridges": "2027-01-02T14:10:00+06:00",
  "tiles-no-gaps": "2026-12-29T01:13:00+06:00",
  "tree-height": "2026-12-29T01:12:00+06:00"
 };
-const TITLE = {"ant-way": "What’s the Ant’s Shortest Way?", "balance-point": "Where Does a Triangle Balance?", "best-seat": "Which Seat Sees the Stage Best?", "biggest-field": "Same Fence, Biggest Field?", "circle-area": "One Big Pizza or Two Small?", "cones-cup": "How Many Cones Fill the Cup?", "count-dots": "How Big Is This Field? Count the Dots!", "fair-well": "Where Should the Well Go?", "fetch-water": "Fetch Water: Which Way Is Shortest?", "least-road": "Join 3 Villages With the Least Road", "missing-corner": "What Was the Missing Corner?", "more-paint": "Twice as Tall: How Much More Paint?", "museum-guards": "How Many Guards Does a Museum Need?", "one-turn": "How Far Does One Turn Go?", "pole-in-box": "Will the Pole Fit in the Box?", "pythagorean-theorem": "Which Way Is Shorter?", "round-covers": "Why Are Manhole Covers Round?", "tiles-no-gaps": "Which Tiles Leave No Gaps?", "tree-height": "How Tall Is That Tree?"};
+const TITLE = {"ant-way": "What’s the Ant’s Shortest Way?", "balance-point": "Where Does a Triangle Balance?", "best-seat": "Which Seat Sees the Stage Best?", "biggest-field": "Same Fence, Biggest Field?", "circle-area": "One Big Pizza or Two Small?", "coin-ring": "How Many Coins Fit Round One?", "cones-cup": "How Many Cones Fill the Cup?", "count-dots": "How Big Is This Field? Count the Dots!", "fair-well": "Where Should the Well Go?", "fetch-water": "Fetch Water: Which Way Is Shortest?", "garden-middles": "Can Any Field Hold This Garden?", "ladder-cat": "Ladder Slides: Where Does the Cat Go?", "least-road": "Join 3 Villages With the Least Road", "log-pile": "How Many Logs in the Pile?", "missing-corner": "What Was the Missing Corner?", "more-paint": "Twice as Tall: How Much More Paint?", "museum-guards": "How Many Guards Does a Museum Need?", "one-turn": "How Far Does One Turn Go?", "orange-peel": "How Much Peel Is on an Orange?", "picnic-spot": "Where Is the Best Picnic Spot?", "pole-in-box": "Will the Pole Fit in the Box?", "pythagorean-theorem": "Which Way Is Shorter?", "round-covers": "Why Are Manhole Covers Round?", "round-trips": "How Much Do You Turn?", "sail-cloth": "Which Sail Needs More Cloth?", "seven-bridges": "Can You Cross Every Bridge Once?", "tiles-no-gaps": "Which Tiles Leave No Gaps?", "tree-height": "How Tall Is That Tree?"};
 
 function closedPage(slug, t) {
   const day = new Date(t).toLocaleDateString('en-US', { month: 'long', day: 'numeric', year: 'numeric', timeZone: 'Asia/Dhaka' });

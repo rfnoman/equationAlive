@@ -14,9 +14,15 @@ PLACES = [("Triangles", "Which way is shorter?", "pythagorean-theorem"), ("Circl
           ("Shadows", "How tall is that tree?", "tree-height"), ("Tiles", "Which tiles leave no gaps?", "tiles-no-gaps"),
           ("Fences", "Same fence, biggest field?", "biggest-field"), ("Boxes", "Will the pole fit in the box?", "pole-in-box")]
 # Places added to World 1 later (52 to 57), once their Short is out: number, name, question, slug.
-PLACES1 = []
+PLACES1 = [(52, "Ladders", "The ladder slides: where does the cat go?", "ladder-cat"),
+           (53, "Round trips", "Once round the lawn: how much do you turn?", "round-trips"),
+           (54, "Picnics", "Where is the best picnic spot?", "picnic-spot"),
+           (55, "Coins", "How many coins fit round one?", "coin-ring"),
+           (56, "Middles", "Can any field hold this garden?", "garden-middles"),
+           (57, "Oranges", "How much peel is on an orange?", "orange-peel")]
 # World 2 lists only its open places: number in the journey, name, question, slug. The others are only counted ("12 more").
 PLACES2 = [(7, "The sign", "What was the missing corner?", "missing-corner"),
+           (8, "Sails", "Which sail needs more cloth?", "sail-cloth"),
            (9, "The wheel", "How far does one turn go?", "one-turn"),
            (10, "The theatre", "Which seat sees the stage best?", "best-seat"),
            (11, "The well", "Where is it fair for all three?", "fair-well"),
@@ -28,8 +34,12 @@ PLACES2 = [(7, "The sign", "What was the missing corner?", "missing-corner"),
            (17, "Cups", "How many cones fill the cup?", "cones-cup"),
            (18, "Dots", "How big is this field?", "count-dots"),
            (19, "Guards", "How many guards does a museum need?", "museum-guards"),
+           (20, "Bridges", "Can you cross every bridge once?", "seven-bridges"),
            (21, "Covers", "Why are manhole covers round?", "round-covers")]
+# World 3 (022 to 027), the same way.
+PLACES3 = [(22, "Adding up", "How many logs are in the pile?", "log-pile")]
 VILLAGE = 15                                      # places in Shape Village (game/plan.md, 007 to 021)
+MEADOW = 6                                        # places in Number Meadow (022 to 027)
 WORLDS = ["Number Meadow", "Algebra Town", "Trig Harbour", "Probability Fair", "Calculus River"]
 STEPS = [("walk", "Walk", "Take Tim round the town. Yellow arrows show the way to the next puzzle.", "Tim walking down a street, following yellow arrows"),
          ("watch", "Watch", "A one-minute video shows Tim's problem, and why the math solves it.", "A video of Tim in his street, with a play button"),
@@ -77,10 +87,15 @@ def body(pages, released, catalog):
         return (f'<li><div class="lvl"><span class="pic"><img src="assets/landing/locked-{n}.webp" alt="" width="560" height="400" loading="lazy">{LOCK}<b class="num">{n}</b></span>'
                 f'<span class="txt"><b>{name}</b><em>Coming soon</em></span></div></li>')
     count1 = ("Six", "Seven", "Eight", "Nine", "Ten", "Eleven", "Twelve")[sum(p[3] in out_now for p in PLACES1)]
-    two = [p for p in PLACES2 if p[3] in out_now]
-    more = VILLAGE - len(two)
-    village = (f'<h2 class="w2">World 2: Shape Village</h2>\n  <p class="lead">New places open here all the time{f": {len(two)} so far, {more} more on the way" if more else ""}.</p>\n  '
-               f'<ol class="levels">{"".join(place(*p) for p in two)}</ol>\n  ') if two else ""
+
+    def world(k, name, places, total):
+        """a later world: nothing until its first place is open"""
+        here = [p for p in places if p[3] in out_now]
+        more = total - len(here)
+        lead = f"New places open here all the time: {len(here)} so far, {more} more on the way." if more else f"All {total} places are open. Each one opens with its video."
+        return (f'<h2 class="w2">World {k}: {name}</h2>\n  <p class="lead">{lead}</p>\n  <ol class="levels">{"".join(place(*p) for p in here)}</ol>\n  ') if here else ""
+    later = world(2, "Shape Village", PLACES2, VILLAGE) + world(3, "Number Meadow", PLACES3, MEADOW)
+    opened = any(p[3] in out_now for p in PLACES3)
     return f"""<main class="land">
 <section class="start">
   <div class="sky">{"".join(cloud(k) for k in range(1, 6))}</div>
@@ -102,8 +117,8 @@ def body(pages, released, catalog):
   <h2>World 1: Geometry Park</h2>
   <p class="lead">{count1} places, {count1.lower()} real problems. Each one opens with its video.</p>
   <ol class="levels">{"".join(place(n + 1, *p) for n, p in enumerate(PLACES))}{"".join(place(*p) for p in PLACES1 if p[3] in out_now)}</ol>
-  {village}<h3 class="next">Next worlds</h3>
-  <ul class="worlds">{"".join(f"<li><b>{k + 3}</b>{w}</li>" for k, w in enumerate(WORLDS))}</ul>
+  {later}<h3 class="next">Next worlds</h3>
+  <ul class="worlds">{"".join(f"<li><b>{k + 3}</b>{w}</li>" for k, w in enumerate(WORLDS) if k or not opened)}</ul>
 </section>
 {catalog if pages else ""}
 <section class="band last">

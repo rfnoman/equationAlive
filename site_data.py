@@ -40,6 +40,15 @@ CATEGORY = {
     "cones-cup": "geometry",
     "museum-guards": "geometry",
     "round-covers": "geometry",
+    "sail-cloth": "geometry",
+    "seven-bridges": "geometry",
+    "log-pile": "algebra",
+    "ladder-cat": "geometry",
+    "round-trips": "geometry",
+    "picnic-spot": "geometry",
+    "coin-ring": "geometry",
+    "garden-middles": "geometry",
+    "orange-peel": "geometry",
 }
 
 # YouTube publish time (GMT+6, the channel's Studio time): "<video ID>": "YYYY-MM-DDTHH:MM".
@@ -63,4 +72,13 @@ RELEASES = {
     "fkOs9RzuUyA": "2026-12-30T10:51",   # cones-cup
     "UzYPP4koqS4": "2026-12-30T10:51",   # museum-guards
     "9wE7VtymIkc": "2026-12-30T10:51",   # round-covers
+    "Q9XNYfbYIV4": "2027-01-02T14:10",   # sail-cloth
+    "Pqlp60I0l0s": "2027-01-02T14:10",   # seven-bridges
+    "Ie8kfAaoe1s": "2027-01-02T14:10",   # log-pile
+    "kZvQHcOQY0o": "2027-01-02T14:10",   # ladder-cat
+    "zlcd7hkg6-Q": "2027-01-02T14:10",   # round-trips
+    "skt1NPJ13Zs": "2027-01-02T14:10",   # picnic-spot
+    "ov017v9lGZs": "2027-01-02T14:10",   # coin-ring
+    "WKB55jqwPYo": "2027-01-02T14:10",   # garden-middles
+    "HB3dxFImXVM": "2027-01-02T14:10",   # orange-peel
 }
